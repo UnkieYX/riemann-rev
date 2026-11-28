@@ -173,7 +173,7 @@
 \newcommand{\sP}{\mathsf{P}}
 \newcommand{\sA}{\mathsf{A}}
 \newcommand{\sB}{\mathsf{B}}
-\newcommand{\sC}{\mathsf{C}}
+\newcommand{\sC}{\mathsf{F}}
 \newcommand{\sw}{\mathsf{w}}
 \newcommand{\rF}[1]{#1_{\mathbb{F}}}                       % entrywise reduction to the residue field F (proof of Theorem A)
 
@@ -261,6 +261,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
+\input{pointers.tex}
 
 \textbf{Summary.} The filling theorem of the artifact (Theorem~B of the write-up, ``enough forms'') rests on a
 second moment of Poincar\'e series along a Bessel subgroup of a unitary group. Unfolded, this moment is a sum of
@@ -409,7 +410,7 @@ admissible data (Note~G), the primes $\qS{S}{0}$, $\qS{S}{1}$ are the primes tha
 $\gS{S}$ is their product. The letters $D$, $N$, $O$, $P$, $d$, $r$, $s$, $x$, $\mu$, $\nu$, $\varsigma$ of the handout-wide Conventions~0.1 to~0.3,
 0.6 and~0.7 (the data, the level, the auxiliary pair, the parameters, the prime, the rank, the complex variable, the scale, the
 exponent, a character of the ideles, the chosen root of unity) are used here only for local objects, and each use says which: $\nu$ is a
-measure (Convention~VI.8), $\mu$ and $\varsigma$ are objects of Theorem~A and its proof, $\mathfrak k$ is the Bessel kernel in the proof of
+measure (Convention~VI.8), $\mu$ and $\varsigma$ are objects of Theorem~A and its proof, $\mathfrak{L}$ is the Bessel kernel in the proof of
 Theorem~E, and $\mathsf K$ is a compact open subgroup.
 \end{conventions}
 
@@ -1389,13 +1390,13 @@ $s=g^{-1}u(e_a,e^*_a)$. It is integral at all finite places, hence an integer of
 $\RePt\rinf{S}(u)_\tau(e_a,e^*_a)=0$ by Lemma~\ref{l:additive}(b), that is $s_\tau+\cj{s_\tau}=0$ for all $\tau$, so
 $\cj{s}=-s$. Then $\mathsf c_i(\varphi(u))=(t'_\tau\ImPt s_\tau)\in L_{a,\mathrm{sk}}$.
 
-\emph{Unfolding.} Let $\mathfrak B=\prod_iF_i$ and $D=\mathsf c^{-1}(\mathfrak B)\subseteq G$. By (J9)(iii), for every
+\emph{Unfolding.} Let $\mathfrak{V}=\prod_iF_i$ and $D=\mathsf c^{-1}(\mathfrak{V})\subseteq G$. By (J9)(iii), for every
 $x\in G$ there is exactly one $\gamma\in\Gamma$ with $x\gamma\in D$; applied to $x^{-1}$: exactly one $\gamma\in\Gamma$
 with $\gamma x\in D^{-1}$. So $G$ is the disjoint union of the sets $\gamma^{-1}D^{-1}$, and by the left invariance of
 $\nu$ and Lemma~\ref{l:sumone}(a),
 \[\int_G\cutoff{S}{c}(uy)\,d\nu(u)=\int_{D^{-1}}\sum_{\gamma\in\clU{S}{c}}\cutoff{S}{c}\bigl(\rinf{S}(\gamma)\,uy\bigr)\,d\nu(u)=\nu(D^{-1})=\nu(D),\]
 the last by the invariance of $\nu$ under inversion \ref{r:haar}. By (J8), $\nu(D)$ is the Lebesgue measure of
-$\mathfrak B$, the product of the volumes of the $F_i$.
+$\mathfrak{V}$, the product of the volumes of the $F_i$.
 
 \emph{The volume.} The scales of the $e_b$ and $e^*_b$ are inverse to each other, so
 \[\prod_{l\in\mathrm{Fr}(a)}|\bscale{S}{\tau}{l}|^2=|\bscale{S}{\tau}{z}|^2=N^{-1}\qquad\text{and}\qquad
@@ -1552,7 +1553,7 @@ The countable group $\Delta=\clU{S}{c}\times\clU{S}{c'}$ acts on $\mathsf P=X\ti
 $(u,u')\cdot(\gamma,y)=(u\gamma u'^{-1},\rinf{S}(u)y)$: indeed $u\gamma u'^{-1}\in\Xi$ because $\Xi$ is stable, and
 $u\gamma u'^{-1}\in\terms{S}{c}{s}{c'}$ by (S3), as $u\in\terms{S}{c}{1}{c}$ and $u'^{-1}\in\terms{S}{c'}{1}{c'}$. The action
 preserves the measure $\nu_{\mathsf P}$ on $\mathsf P$ that is the product of the counting measure on $X$ and $dy$. By
-Lemma~\ref{l:Winv}(a) the functions $\mathfrak k^{t}(\gamma,y)=\besker{t}{S}{\gamma}{y}$ are invariant under $\Delta$,
+Lemma~\ref{l:Winv}(a) the functions $\mathfrak{L}^{t}(\gamma,y)=\besker{t}{S}{\gamma}{y}$ are invariant under $\Delta$,
 for both sides $t$. Put $\beta_0(\gamma,y)=\cutoff{S}{c}(y)\,\cutoff{S}{c'}(\gamma^{-1}y)$. By
 Lemma~\ref{l:sumone}(a),
 \[\sum_{(u,u')\in\Delta}\beta_0\bigl((u,u')\cdot(\gamma,y)\bigr)=\sum_{u}\cutoff{S}{c}(\rinf{S}(u)y)\cdot\sum_{u'}\cutoff{S}{c'}\bigl(\rinf{S}(u')\gamma^{-1}y\bigr)=1,\]
@@ -1561,13 +1562,13 @@ $\Delta$-invariant $F\colon\mathsf P\to[0,\infty]$ we get, inserting the sum of 
 the other side by the invariance of $\nu_{\mathsf P}$ and of $F$,
 \begin{align*}\int\phi F\,d\nu_{\mathsf P}&=\sum_{\delta\in\Delta}\int\phi(p)F(p)\beta_0(\delta p)\,d\nu_{\mathsf P}(p)\\
 &=\sum_{\delta\in\Delta}\int\phi(\delta^{-1}p)F(p)\beta_0(p)\,d\nu_{\mathsf P}(p)=\int\beta_0F\,d\nu_{\mathsf P}.\tag{3}\end{align*}
-For $F=\|\mathfrak k^{\sigma}\|$ the right side is $\sum_{\gamma\in X}\ampabs{\sigma}{S}{c}{c'}{\gamma}$, finite by Theorem~D(1).
+For $F=\|\mathfrak{L}^{\sigma}\|$ the right side is $\sum_{\gamma\in X}\ampabs{\sigma}{S}{c}{c'}{\gamma}$, finite by Theorem~D(1).
 So every $y\mapsto\phi(\gamma,y)\besker{\sigma}{S}{\gamma}{y}$ is integrable, the sums below converge absolutely, and
-the computation (3), now with the vector valued $\mathfrak k^{\sigma}$ in the place of $F$ and Fubini's theorem,
+the computation (3), now with the vector valued $\mathfrak{L}^{\sigma}$ in the place of $F$ and Fubini's theorem,
 gives
 \[\sum_{\gamma\in X}\int\phi(\gamma,y)\besker{\sigma}{S}{\gamma}{y}\,dy=\sum_{\gamma\in X}\int\beta_0(\gamma,y)\besker{\sigma}{S}{\gamma}{y}\,dy
 =\ampsum{\sigma}{S}{\Xi}{c}{s}{c'}.\]
-Finally (3) for $F=\|\mathfrak k^{\sigma}-\mathfrak k^{\cut}\|$ bounds the last sum of the theorem by the term $d=c'$ of
+Finally (3) for $F=\|\mathfrak{L}^{\sigma}-\mathfrak{L}^{\cut}\|$ bounds the last sum of the theorem by the term $d=c'$ of
 Theorem~D(2).
 \end{proof}
 \leanline{\lean{hasSumamplitudeSumchangeofweight}}
@@ -1722,7 +1723,7 @@ $\Omega'$; the type \texttt{α} is $\sP$. Three statements, as the artifact has 
 \nt{$E$, $x\mapsto\cj{x}$, $x_\tau$}{a CM field with a CM type, its conjugation, the embedding at the infinite place $\tau$}
 \nt{$\ninf{E}$, $d_E$, $\volO{E}$}{number of infinite places; discriminant; $2^{\ninf{E}}/\sqrt{|d_E|}$}
 \nt{$\AEf$, $\hO$, $\Fw{w}$}{finite adeles; closure of the integers; residue field of a finite place $w$}
-\nt{$\fs=(\varrho,\kappa,k_0)$}{a shape; $\kk{\fs}$, $\nn{\fs}$, $\rr{\fs}$, $\Ix{\fs}$, $\Mx{\fs}$ as in \ref{r:space}}
+\nt{$\fs=(\varrho,\kappa,k_0)$}{a shape and its numbers; $\kk{\fs}$, $\nn{\fs}$, $\rr{\fs}$, $\Ix{\fs}$, $\Mx{\fs}$ as in \ref{r:space}}
 \nt{$e_a$, $x_i$, $z$, $e^*_a$; $X$, $X_0$}{the basis of the space; the spans of the $e_a$ and of the $x_i$}
 \nt{$\fr{a}$, $\mathfrak f$, $\lev$}{the frame, its matrix, the level of an index}
 \nt{$T$, $\JT{T}$, $h_T$, $\GT{T}$}{an $\fs$-form over a ring $R$ (or $A$), its Gram matrix, the form, the unitary group}
@@ -1766,8 +1767,8 @@ $\Omega'$; the type \texttt{α} is $\sP$. Three statements, as the artifact has 
 \nt{$\alpha$, $\alpha'$, $\beta$, $\beta_0$, $\phi$, $\varepsilon$}{scalars; cutoffs and weights; a distance}
 \nt{$\theta$, $\mathsf I$, $\Sigma$, $F_\tau$, $E_{kl}$, $r_\tau$, $w_\tau$}{objects of Section~\ref{s:boxes}}
 \nt{$w$}{a finite place; in Section~\ref{s:boxes} also an element of $\mathcal U$}
-\nt{$F_p$, $F'$, $V$, $v_l$, $c_a$, $\mathfrak B$, $G$, $\Gamma$, $\varphi$, $\mathsf c$, $L_i$, $F_i$, $\mathrm{Fr}(a)$, $t_{l,\tau}$}{frames and spaces of Theorem~B; objects of Section~\ref{s:covol}}
-\nt{$A_\tau$, $m_\tau$, $\theta_\tau$, $\mathbf A$, $\mathbf W$, $\Theta$, $C_0$, $X(d)$, $X_1$, $\Delta$, $\mathfrak k$, $\mathsf Y$, $g_p$, $L$, $\nu_{\mathsf P}$, $\mathsf M$, $\mathsf L$}{objects of Section~\ref{s:ampl} and of the counting lemmas; $\mathfrak k$ the Bessel kernel \m{\besker{\sigma}{S}{\gamma}{y}} there}
+\nt{$F_p$, $F'$, $V$, $v_l$, $c_a$, $\mathfrak{V}$, $G$, $\Gamma$, $\varphi$, $\mathsf c$, $L_i$, $F_i$, $\mathrm{Fr}(a)$, $t_{l,\tau}$}{frames and spaces of Theorem~B; objects of Section~\ref{s:covol}}
+\nt{$A_\tau$, $m_\tau$, $\theta_\tau$, $\mathbf A$, $\mathbf W$, $\Theta$, $C_0$, $X(d)$, $X_1$, $\Delta$, $\mathfrak{L}$, $\mathsf Y$, $g_p$, $L$, $\nu_{\mathsf P}$, $\mathsf M$, $\mathsf L$}{objects of Section~\ref{s:ampl} and of the counting lemmas; $\mathfrak{L}$ the Bessel kernel \m{\besker{\sigma}{S}{\gamma}{y}} there}
 \nt{$\psi$, $\pi$, $\varpi$, $\mathcal C$, $H$, $R$, $A$, $U$, $W$, $Y$, $Z$, $K$, $I$, $e$, $h$}{letters inside the notations above ($\psi_f$, $2\pi i$, $\ucov{S}$, $\vpS{S}$, a compact set, a matrix, rings, and the symbols of the macros)}
 \nt{$D$, $N$, $O$, $P$, $d$, $r$, $s$, $x$, $\mu$, $\nu$, $\varsigma$}{in the Conventions of this note also local objects, not those of
 Conventions~0.1 to~0.3, 0.6 and~0.7: $D$ a fundamental domain, $N$ and $x$ numbers (with the abbreviations said in each proof), $O$ a ring, $P$ a matrix

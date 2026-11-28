@@ -317,27 +317,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
-\providecommand{\notelink}[3]{\href{https://nasqret.github.io/riemann-rev/writeup/browse/notes/#1.pdf\#nameddest=#2}{#3}}
-
-\textbf{Notation from later notes.} The theorem stays first, and the statements of this note use symbols that later
-notes of the unit set; each symbol below is linked to the place where it is set, and is written with all its arguments
-(the letters are those of the statements). In Note~S (\emph{filling-setup}): the groups
-\notelink{filling-setup}{theorem.2.16}{$\GFin{S}$}, \notelink{filling-setup}{theorem.2.16}{$\GRes{S}$} and
-\notelink{filling-setup}{theorem.2.16}{$\Cl{S}$}, the index set \notelink{filling-setup}{theorem.2.16}{$\Bc{S}$} and the
-integer \notelink{filling-setup}{theorem.2.16}{$\gS{S}$} (Definition~2.16); the subgroups
-\notelink{filling-setup}{theorem.2.17}{$\KS{S}$} and \notelink{filling-setup}{theorem.2.17}{$\KgS{S}$} (Definition~2.17);
-the numbers \notelink{filling-setup}{theorem.2.18}{$\fscale{S}{\tau}{a}$} and \notelink{filling-setup}{theorem.2.18}{$\kapS{S}{\tau}$}
-(Definition~2.18); the maps \notelink{filling-setup}{theorem.2.19}{$\incH{S}$}, \notelink{filling-setup}{theorem.2.19}{$\rfin{S}$}
-and \notelink{filling-setup}{theorem.2.19}{$\rinf{S}$}, the basis \notelink{filling-setup}{theorem.2.19}{$\latB{S}$} and the element
-\notelink{filling-setup}{theorem.2.19}{$\hc{S}{c}$} (Definition~2.19); the cutoff \notelink{filling-setup}{theorem.2.21}{$\cutoff{S}{c}$}
-(Definition~2.21); and the constants \notelink{filling-setup}{theorem.2.22}{$\tailS{S}$}, \notelink{filling-setup}{theorem.2.22}{$\besE{S}$},
-\notelink{filling-setup}{theorem.2.22}{$\mainE{S}$}, \notelink{filling-setup}{theorem.2.22}{$\codimF{S}$},
-\notelink{filling-setup}{theorem.2.22}{$\packC{S}$}, \notelink{filling-setup}{theorem.2.22}{$\cdim{S}$},
-\notelink{filling-setup}{theorem.2.22}{$\uord{S}$} and \notelink{filling-setup}{theorem.2.22}{$\siegC{S}$} (Definition~2.22).
-In Note~E (\emph{filling-energy}): the energy \notelink{filling-energy}{theorem.2.3}{$\energy{S}{A}{\Omega}$} (Definition~2.3). In
-Note~G (\emph{filling-global-to-local}): the amplitude \notelink{filling-global-to-local}{section.2}{$\amp{\sigma}{S}{c}{c'}{\gamma}$}
-(Section~2) and the filling data \notelink{filling-global-to-local}{theorem.7.1}{$\SD{D}$} of admissible data~$D$ (Definition~7.1).
-
+\input{pointers.tex}
 
 \textbf{Summary.} The rows of the proof are cusp forms on an indefinite unitary group; the columns are algebraic
 forms on a definite one, and a column gives a row by forming its Poincaré series along a Bessel subgroup. This
@@ -980,9 +960,9 @@ matrices over $k$ with rows indexed by $n$ and columns by~$m$, \m{\mathfrak{k}\c
 \item For an orthonormal basis $\mathbf b$ of $H$ (finite-dimensional) and a finite family \m{v=(v_x)} in~$H$,
 let \m{\operatorname{dy}_{\mathbf b}(v)=\sum_x\bar v_x\otimes v_x}, the conjugates taken in the coordinates
 of~$\mathbf b$; then \m{\langle\operatorname{dy}_{\mathbf b}(v),\operatorname{dy}_{\mathbf b}(v')\rangle
-=\sum_{x,y}|\langle v'_y,v_x\rangle|^2}. Let \m{\mathsf P\colon\CC^n\to H} and \m{\mathsf R\colon H\to H} be
+=\sum_{x,y}|\langle v'_y,v_x\rangle|^2}. Let \m{\mathsf{H}\colon\CC^n\to H} and \m{\mathsf R\colon H\to H} be
 linear, $U$ a subspace of $\CC^n$ and $A$ one of~$H$, with \m{\mathsf Pv-\mathsf R\mathsf Pv\in A} for
-\m{v\in U}, and \m{\sum_x\|(\mathsf P^*\mathsf P-1)e_x\|\le\varepsilon}. Then
+\m{v\in U}, and \m{\sum_x\|(\mathsf{H}^*\mathsf{H}-1)e_x\|\le\varepsilon}. Then
 \[\dim U-\varepsilon-\sum_x\|\mathsf R\mathsf Pe_x\|^2\ \le\ \rePart\bigl\langle\operatorname{dy}_{\mathbf b}((\mathsf Pe_x)_x),
 \operatorname{dy}_{\mathbf b}(\mathbf a)\bigr\rangle\]
 for an orthonormal basis $\mathbf a$ of~$A$ that the library chooses.
@@ -1157,28 +1137,28 @@ $w_o$, then $\sT$ consists of the places \m{j\in\sT_0} with \m{j=w_o} or \m{\bar
 \end{enumerate}
 \end{lemma}
 \begin{proof}
-Let \m{\mathsf p\colon\KS{S}\to G(\Tlat{S}{\ET{\sT}})} be the restriction of \m{\loc{S}{\sT}}. Its image is $\mathsf{K}_1$
+Let \m{\mathsf{Z}\colon\KS{S}\to G(\Tlat{S}{\ET{\sT}})} be the restriction of \m{\loc{S}{\sT}}. Its image is $\mathsf{K}_1$
 (Input~4(b)). If $o$ is \emph{none}, take \m{Z=\mathsf{K}_1}: then (i) holds for every \m{k\in\KS{S}} and (ii) is an
 equality.
 
 Let $o$ be a place \m{w=w_o\in\Sigma}, and write \m{b=\bS{S}}, \m{k=\kk{\fs}}, \m{n=\nn{\fs}},
 \m{\varrho=\rh{\fs}}. By the hypothesis every place of $\sT$ is $w$ or~$\bar w$, so Lemma~\ref{l:nonunits} gives
 \m{2\le b^9} and \m{\vol(O_{\sT}\setminus O_{\sT}^\times)\le b^{-9}}. Let
-\[H=\redS{S}^{-1}\bigl(\vfix{S}{w}{\mathbf d_w}\bigr)\subseteq\KS{S},\qquad Z=\mathsf p(H).\]
-\emph{$Z$ is an intermediate group.} We show \m{\mathsf p^{-1}(\mathsf{K}_g)\subseteq H}. Let \m{x\in\KS{S}} with
-\m{\mathsf p(x)\in \mathsf{K}_g}, so that the entries of \m{g_{\cL}^{-1}(\mathsf p(x)-1)} are integral, where
+\[H=\redS{S}^{-1}\bigl(\vfix{S}{w}{\mathbf d_w}\bigr)\subseteq\KS{S},\qquad Z=\mathsf{Z}(H).\]
+\emph{$Z$ is an intermediate group.} We show \m{\mathsf{Z}^{-1}(\mathsf{K}_g)\subseteq H}. Let \m{x\in\KS{S}} with
+\m{\mathsf{Z}(x)\in \mathsf{K}_g}, so that the entries of \m{g_{\cL}^{-1}(\mathsf{Z}(x)-1)} are integral, where
 \m{g_{\cL}=\gid{S}_{\sT}}. The place $w$ lies in~$\sT$: otherwise \m{w\notin\sT_0}, and \m{\gid{S}^{-1}} would be
 integral at~$w$, which is false because $w$ lies above \m{\qS{S}{0}} (formally, by Input~1(f) for the idempotent
 of~$w$). Hence the entries of \m{\gid{S}^{-1}(x-1)} are integral at~$w$, so by Input~1(f) the entries of
 \m{x-1} vanish modulo~$w$: the component at $w$ of \m{\redS{S}(x)} is~$1$, which fixes every vector, and
-\m{x\in H}. Therefore \m{\mathsf{K}_g=\mathsf p(\mathsf p^{-1}(\mathsf{K}_g))\subseteq Z\subseteq \mathsf{K}_1}, using
-\m{\mathsf{K}_g\subseteq \mathsf{K}_1=\mathsf p(\KS{S})}.
+\m{x\in H}. Therefore \m{\mathsf{K}_g=\mathsf{Z}(\mathsf{Z}^{-1}(\mathsf{K}_g))\subseteq Z\subseteq \mathsf{K}_1}, using
+\m{\mathsf{K}_g\subseteq \mathsf{K}_1=\mathsf{Z}(\KS{S})}.
 
 \emph{\textup{(i)}.} If \m{\redS{S}(x)\in\fixset{S}{\Sigma}{\mathbf d}} then, as \m{w\in\Sigma},
-\m{\redS{S}(x)\in\vfix{S}{w}{\mathbf d_w}}, so \m{x\in H} and \m{\mathsf p(x)\in Z}.
+\m{\redS{S}(x)\in\vfix{S}{w}{\mathbf d_w}}, so \m{x\in H} and \m{\mathsf{Z}(x)\in Z}.
 
-\emph{The index of $Z$.} Since $\ker\mathsf p\subseteq\mathsf p^{-1}(\mathsf{K}_g)\subseteq H$, we have
-$\mathsf p^{-1}(Z)=H$ and $[\mathsf{K}_1:Z]=[\KS{S}:H]$. As \m{\redS{S}} is surjective (admissibility), this is the
+\emph{The index of $Z$.} Since $\ker\mathsf{Z}\subseteq\mathsf{Z}^{-1}(\mathsf{K}_g)\subseteq H$, we have
+$\mathsf{Z}^{-1}(Z)=H$ and $[\mathsf{K}_1:Z]=[\KS{S}:H]$. As \m{\redS{S}} is surjective (admissibility), this is the
 index of \m{\vfix{S}{w}{\mathbf d_w}} in \m{\GRes{S}}; and since \m{s\mapsto s_w^{(\epsilon_w)}} maps \m{\GRes{S}}
 onto \m{\GL_{\Ix{\fs}}(\F_w)}, it is the index of the stabiliser of the non-zero vector
 \m{\sum_a(v_w)_a\mathfrak f_a} in that group, which is
@@ -1846,47 +1826,47 @@ Write \m{b=\bS{S}}, \m{\nu=\ucov{S}}, \m{e=g_0\otimes g_1\in\CC[\GRes{S}]}, \m{V
 $e$ and the \m{1-g_i} are central idempotents, and for a central idempotent $z$ the operator \m{\rho(z)} is a
 self-adjoint idempotent that commutes with all~\m{\rho(s)}.
 
-\emph{Normalisation.} Let \m{t_0>0} with \m{t_0^2=(c\,\nu)^{-1}} and \m{\mathsf P=t_0Q}. By (i) and~(ii),
+\emph{Normalisation.} Let \m{t_0>0} with \m{t_0^2=(c\,\nu)^{-1}} and \m{\mathsf{H}=t_0Q}. By (i) and~(ii),
 \begin{equation}\label{e:gram}
 \bigl\langle\rho(b')\mathsf Pe_y,\ \rho(a')\mathsf Pe_x\bigr\rangle=\frac{A(a'^{-1}b')_{xy}}{\nu}\qquad(a',b'\in\GRes{S}).
 \end{equation}
 In particular the Gram matrix $(\langle\mathsf Pe_y,\mathsf Pe_x\rangle)_{x,y}$ minus the identity has the entries
 $A(1)_{xy}/\nu-\delta_{xy}$, which by the splitting and the identity term (Input~2(a),(b)) are
 $\ampsum{\full}{S}{\mathcal S^{c}}{x_1}{1}{y_1}_{(x_2,y_2)}/\nu$. This matrix is hermitian and is, up to complex
-conjugation, that of $\mathsf P^*\mathsf P-1$; so by Lemma~\ref{l:rows} for \m{i=0} and the central
+conjugation, that of $\mathsf{H}^*\mathsf{H}-1$; so by Lemma~\ref{l:rows} for \m{i=0} and the central
 idempotent~$1$,
-$\sum_x\|(\mathsf P^*\mathsf P-1)e_x\|\le b^{-4}\cdim{S}$.
+$\sum_x\|(\mathsf{H}^*\mathsf{H}-1)e_x\|\le b^{-4}\cdim{S}$.
 
 \emph{The variance inequality.} Fix $F$ and $\phi$, and for \m{s\in\GRes{S}} put \m{U_s=R_s^{-1}(F)} and
-\m{\mathsf P_s=\rho(s)\mathsf P}. For \m{v\in U_s}, \m{\mathsf P_sv-\rho(1-e)\mathsf P_sv=\rho(e)\rho(s)\mathsf Pv=t_0R_s(v)\in F},
-and \m{\mathsf P_s^*\mathsf P_s=\mathsf P^*\mathsf P}. Input~7(c), for $\mathsf P_s$, \m{\mathsf R=\rho(1-e)}, $U_s$
+\m{\mathsf{H}_s=\rho(s)\mathsf{H}}. For \m{v\in U_s}, \m{\mathsf{H}_sv-\rho(1-e)\mathsf{H}_sv=\rho(e)\rho(s)\mathsf Pv=t_0R_s(v)\in F},
+and \m{\mathsf{H}_s^*\mathsf{H}_s=\mathsf{H}^*\mathsf{H}}. Input~7(c), for $\mathsf{H}_s$, \m{\mathsf R=\rho(1-e)}, $U_s$
 and $F$, gives
 \begin{equation}\label{e:var}
-\dim U_s-b^{-4}\cdim{S}-\sum_x\|\rho(1-e)\mathsf P_se_x\|^2\ \le\ \rePart\bigl\langle\operatorname{dy}_{\mathbf b}(\mathsf P_s),
+\dim U_s-b^{-4}\cdim{S}-\sum_x\|\rho(1-e)\mathsf{H}_se_x\|^2\ \le\ \rePart\bigl\langle\operatorname{dy}_{\mathbf b}(\mathsf{H}_s),
 \operatorname{dy}_{\mathbf b}(\mathbf a)\bigr\rangle,
 \end{equation}
-where \m{\operatorname{dy}_{\mathbf b}(\mathsf P_s)} is formed with the vectors \m{\mathsf P_se_x} and
+where \m{\operatorname{dy}_{\mathbf b}(\mathsf{H}_s)} is formed with the vectors \m{\mathsf{H}_se_x} and
 $\mathbf a$ is an orthonormal basis of~$F$.
 
 \emph{The mean over $s$.} By Input~7(c) and \eqref{e:gram},
-\[\bigl\langle\operatorname{dy}_{\mathbf b}(\mathsf P_{a'}),\operatorname{dy}_{\mathbf b}(\mathsf P_{b'})\bigr\rangle
+\[\bigl\langle\operatorname{dy}_{\mathbf b}(\mathsf{H}_{a'}),\operatorname{dy}_{\mathbf b}(\mathsf{H}_{b'})\bigr\rangle
 =\sum_{x,y}\frac{|A(a'^{-1}b')_{xy}|^2}{\nu^2}=\mathfrak{k}(a'^{-1}b'),\]
 where $\mathfrak{k}(s)=\energy{S}{\ampsum{\full}{S}{\GS{S}{E}}{\cdot}{\cdot}{\cdot}}{\{s\}}$. So $\mathfrak{k}$ is \m{\ge0} and of
 positive type, its sums over subsets are energies, and Theorem~C for \m{\Sigma=\emptyset} gives
 \m{\sum_s\mathfrak{k}(s)\le(1+9b^{-4})\mainE{S}}. By Input~7(a),
-$\|\sum_s\operatorname{dy}_{\mathbf b}(\mathsf P_s)\|^2=\#\GRes{S}\sum_s\mathfrak{k}(s)$, and by (iv)
+$\|\sum_s\operatorname{dy}_{\mathbf b}(\mathsf{H}_s)\|^2=\#\GRes{S}\sum_s\mathfrak{k}(s)$, and by (iv)
 \[\|\operatorname{dy}_{\mathbf b}(\mathbf a)\|^2=\dim F=\phi\dim V_e\ \le\ \phi\cdot\#\GRes{S}\,\bdeg{S}\,\mass{E}{\rr{\fs}} .\] With $\mainE{S}=\cdim{S}^2/(\bdeg{S}\mass{E}{\rr{\fs}})$ and \m{4\alpha\beta\le(\alpha+\beta)^2},
-\[\begin{aligned}\sum_s\rePart\bigl\langle\operatorname{dy}_{\mathbf b}(\mathsf P_s),\operatorname{dy}_{\mathbf b}(\mathbf a)\bigr\rangle
+\[\begin{aligned}\sum_s\rePart\bigl\langle\operatorname{dy}_{\mathbf b}(\mathsf{H}_s),\operatorname{dy}_{\mathbf b}(\mathbf a)\bigr\rangle
 &\le\#\GRes{S}\cdot\cdim{S}\sqrt{(1+9b^{-4})\,\phi}\\&\le\ \#\GRes{S}\cdot\frac{\cdim{S}}{2}\bigl(1+9b^{-4}+\phi\bigr).\end{aligned}\]
 Hence there is $s$ for which the right side of \eqref{e:var} is at most \m{\tfrac12\cdim{S}(1+9b^{-4}+\phi)}.
 
-\emph{The bad part.} For every~$s$, \m{\|\rho(1-e)\mathsf P_se_x\|^2=\langle\mathsf Pe_x,\rho(1-e)\mathsf Pe_x\rangle}.
+\emph{The bad part.} For every~$s$, \m{\|\rho(1-e)\mathsf{H}_se_x\|^2=\langle\mathsf Pe_x,\rho(1-e)\mathsf Pe_x\rangle}.
 In \m{\CC[\GRes{S}]},
 \[1-e=\iota_0(1-g_0)+\iota_1(1-g_1)-(1-g_0)\otimes(1-g_1),\]
 where \m{\iota_i(z)} is $z$ at the factor $i$ tensored with~$1$; and
 $\langle\mathsf Pe_x,\rho((1-g_0)\otimes(1-g_1))\mathsf Pe_x\rangle\ge0$, the operator of the central idempotent
 \m{(1-g_0)\otimes(1-g_1)} being a self-adjoint idempotent. So by \eqref{e:gram}
-\[\sum_x\|\rho(1-e)\mathsf P_se_x\|^2\ \le\ \sum_{i}\ \rePart\sum_{t\in\mathsf{G}_i(S)}(1-g_i)(t)\sum_x\frac{A(\iota_i(t)^{-1})_{xx}}{\nu}.\]
+\[\sum_x\|\rho(1-e)\mathsf{H}_se_x\|^2\ \le\ \sum_{i}\ \rePart\sum_{t\in\mathsf{G}_i(S)}(1-g_i)(t)\sum_x\frac{A(\iota_i(t)^{-1})_{xx}}{\nu}.\]
 Split $A$ into its parts over $\mathcal S$ and over~$\mathcal S^{c}$ (Input~2(a)). The first contributes at most
 \m{b^{-4}\cdim{S}} by Lemma~\ref{l:trace} and~(iii); the second at most the sum of the row norms of
 Lemma~\ref{l:rows}, again \m{b^{-4}\cdim{S}}. So the bad part is at most \m{4\,b^{-4}\cdim{S}}.
@@ -2082,7 +2062,7 @@ artifact has them:
 \nt{\m{\ninf{E}}, $d_E$, $\Q$}{the number of infinite places; the discriminant; the rational numbers}
 \nt{$w$, $\bar w$, \m{\F_w}, $E_w$}{a finite place, its conjugate, residue field, completion}
 \nt{\m{\AEf}, \m{\hO}, $\psi_f$}{finite adeles, integral adeles, the standard additive character}
-\nt{\m{\fs=(\varrho,\kappa,k_0)}}{a shape; \m{\rh{\fs}}, \m{\kk{\fs}}, \m{\nn{\fs}}, \m{\rr{\fs}}, \m{\Ix{\fs}},
+\nt{\m{\fs=(\varrho,\kappa,k_0)}}{a shape and its numbers; \m{\rh{\fs}}, \m{\kk{\fs}}, \m{\nn{\fs}}, \m{\rr{\fs}}, \m{\Ix{\fs}},
 \m{\Mx{\fs}}; in proofs \m{k}, \m{n}, \m{\varrho} abbreviate them where this is said}
 \nt{$e_a$, $e^*_a$, $z$, \m{\mathfrak f_a}}{the hyperbolic basis vectors, the last basis vector, the frame}
 \nt{$S$}{filling data: \m{\bS{S}}, \m{\NS{S}}, \m{\qS{S}{i}}, \m{\gS{S}}, \m{\piS{S}} (an idele; the bar belongs to
@@ -2151,7 +2131,7 @@ overview, $c_0$ the constant of the seesaw identity}
 \nt{$V$, $\rho$, $Q$, $g_i$, $e$, $V_e$, $R_s$, $B_s$, $U_s$}{the data of Theorem~B and the maps of Theorems A, B;
 \m{\ell^2(\cdot)} the Hilbert space of functions on a finite set, $e_x$ its standard basis}
 \nt{$\mathfrak{k}$, $u$, \m{\mathfrak{k}_{\mathrm{tot}}}, $Y$}{a function of positive type, its vectors, its total, a bound}
-\nt{\m{\mathsf P}, \m{\mathsf R}, \m{\operatorname{dy}_{\mathbf b}}, $\mathbf a$, $\mathbf b$, $t_0$, $\varepsilon$}{operators,
+\nt{\m{\mathsf{H}}, \m{\mathsf R}, \m{\operatorname{dy}_{\mathbf b}}, $\mathbf a$, $\mathbf b$, $t_0$, $\varepsilon$}{operators,
 the dyad sum, orthonormal bases, a normalisation, a small number}
 \nt{$G$, $H$}{a finite group and an inner product space in Input~7; $G$ also the number
 \m{(\prod_\tau(|t_\tau|^2-\NS{S}^2))^{\kk{\fs}-1}} in §§\ref{s:local}, \ref{s:mainterm}}
@@ -2163,7 +2143,7 @@ $\beta$, $\alpha$, $v_0$, $w_0$, $r_0$, $a$, $c'$, \m{\mathsf b}, $B_0$, $M_0$, 
 $y_j$, \m{\gamma_{j,p}}}{the data of Proposition~\ref{p:blocks} and of the proof of Theorem~D; \m{\mathsf m_{ab}}
 the matrix of Lemma~\ref{l:rows}; \m{D_0}, \m{\mathsf g}, $\mathfrak{j}$,
 $\theta$, $v_\theta$, $n_\theta$, $z_0$, $e_0$ in its proof}
-\nt{$o$, $c_o$, $H$, \m{\mathsf p}, $\varphi$, $\lambda$, $Q(Z')$}{in §\ref{s:local}: none or a place, a constant,
+\nt{$o$, $c_o$, $H$, \m{\mathsf{Z}}, $\varphi$, $\lambda$, $Q(Z')$}{in §\ref{s:local}: none or a place, a constant,
 a subgroup, maps, the constant of the Haar measure, a product subgroup}
 \nt{$d$, $f$, $r$, $s$, $x$, $N$, $O$}{in the statements and proofs that introduce them also local objects, declared where they occur and
 not those of Conventions~0.1 to~0.3 and~0.7 (which are in force in Setting~\ref{s:D} only): $d$, $s$, $x$ elements, indices or variables; $f$ a function or a

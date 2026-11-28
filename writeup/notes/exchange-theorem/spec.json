@@ -715,7 +715,7 @@
    "id": "New.Exchange.ChainNorms:42:7",
    "binders": {
     "D": "$D$ admissible data",
-    "ϑ": "$\\vartheta$ an $m$-fold twist",
+    "ϑ": "$\\vartheta$ an $m(D)$-fold twist",
     "x": "$y'$, $y$ forms of principal level",
     "y": "$y'$, $y$ forms of principal level"
    }
@@ -726,7 +726,7 @@
    "id": "New.Exchange.ChainNorms:53:15",
    "binders": {
     "D": "$D$ admissible data",
-    "ϑ": "$\\vartheta$ an $m$-fold twist"
+    "ϑ": "$\\vartheta$ an $m(D)$-fold twist"
    }
   },
   {
@@ -772,7 +772,7 @@
     "e": "$e$ be a natural number",
     "C": "$\\rC$ a real number",
     "k": "$j_0$ an integer",
-    "h": "for every $m$-fold twist $\\vartheta$"
+    "h": "for every $m(D)$-fold twist $\\vartheta$"
    }
   },
   {
@@ -1537,7 +1537,7 @@
     "D": "$D$ admissible data",
     "z": "$o$ a flag",
     "i": "$j$ a natural number",
-    "h": "$j<m$"
+    "h": "$j<m(D)$"
    }
   },
   {
@@ -1768,10 +1768,10 @@
    "name": "IsTriangle.weightedChain_descent",
    "id": "New.Exchange.TriangleNorms:36:7",
    "binders": {
-    "h": "$\\IsTriangle{m}{\\mathrm{w}}{\\cM}{\\mathsf{a}}{\\mathsf{d}}{\\mathsf{j}}{\\mathrm{G}}$ holds",
+    "h": "$\\IsTriangle{m(D)}{\\mathrm{w}}{\\cM}{\\mathsf{a}}{\\mathsf{d}}{\\mathbf{I}}{\\mathrm{G}}$ holds",
     "i": "Let $j$, $n$ be natural numbers",
     "n": "Let $j$, $n$ be natural numbers",
-    "hi": "$j+n<m$"
+    "hi": "$j+n<m(D)$"
    }
   },
   {
@@ -1779,12 +1779,12 @@
    "name": "IsTriangle.eq_zero_of_weightedChain",
    "id": "New.Exchange.TriangleNorms:47:7",
    "binders": {
-    "h": "$\\IsTriangle{m}{\\mathrm{w}}{\\cM}{\\mathsf{a}}{\\mathsf{d}}{\\mathsf{j}}{\\mathrm{G}}$ holds",
+    "h": "$\\IsTriangle{m(D)}{\\mathrm{w}}{\\cM}{\\mathsf{a}}{\\mathsf{d}}{\\mathbf{I}}{\\mathrm{G}}$ holds",
     "n": "natural numbers $n$, $j$",
     "i": "natural numbers $n$, $j$",
-    "i + n ≤ m": "$j+n\\le m$",
+    "i + n ≤ m": "$j+n\\le m(D)$",
     "y": "every $y\\in\\cV$",
-    "weightedChain w a t i n (j i y) = 0": "(\\mathsf{j}_{j}y)=0$"
+    "weightedChain w a t i n (j i y) = 0": "(\\mathbf{I}_{j}y)=0$"
    }
   },
   {
@@ -1792,13 +1792,13 @@
    "name": "IsTriangle.inner_weightedChain_eq",
    "id": "New.Exchange.TriangleNorms:54:7",
    "binders": {
-    "h": "$\\IsTriangle{m}{\\mathrm{w}}{\\cM}{\\mathsf{a}}{\\mathsf{d}}{\\mathsf{j}}{\\mathrm{G}}$ holds",
+    "h": "$\\IsTriangle{m(D)}{\\mathrm{w}}{\\cM}{\\mathsf{a}}{\\mathsf{d}}{\\mathbf{I}}{\\mathrm{G}}$ holds",
     "hG": "Suppose $\\mathrm{G}$ holds",
     "S": "$\\mathbf{S}_{\\vartheta,j}$ endomorphisms",
-    "hS": "for $j<m$ and all $\\vartheta$, $y'$, $y$",
+    "hS": "for $j<m(D)$ and all $\\vartheta$, $y'$, $y$",
     "n": "natural numbers $n$, $j$",
     "i": "natural numbers $n$, $j$",
-    "i + n = m": "$j+n=m$"
+    "i + n = m": "$j+n=m(D)$"
    }
   }
  ],

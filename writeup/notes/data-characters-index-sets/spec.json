@@ -722,7 +722,7 @@
    "name": "exists_branching_pairing",
    "id": "New.Seesaw.PairTensorData:22:7",
    "binders": {
-    "hσ": "(\\mathbf{s}\\sqcup\\mathbf{r})\\circ\\sigma^{-1}=\\mathbf{t}",
+    "hσ": "(\\mathbf{s}\\sqcup\\mathfrak{Y})\\circ\\sigma^{-1}=\\mathbf{t}",
     "ht": "\\mathbf{t}=1",
     "h": "$l'$ is the doubled Harish-Chandra parameter of $(\\kappa,e)$",
     "h'": "$-l$ is the doubled Harish-Chandra parameter of $(\\kappa',e')$",
@@ -1400,14 +1400,23 @@
   "α": "\\alpha",
   "n": "n",
   "n'": "n'",
-  "a": ["u", "a"],
-  "b": ["v", "b"],
+  "a": [
+   "u",
+   "a"
+  ],
+  "b": [
+   "v",
+   "b"
+  ],
   "c": "c",
   "l": "l",
   "l'": "l'",
   "z": "z",
   "I": "I",
-  "d": ["\\delta", "d"],
+  "d": [
+   "\\delta",
+   "d"
+  ],
   "k": "\\mathbf{k}",
   "y": "y",
   "o": "o",
@@ -1418,7 +1427,7 @@
   "e'": "e'",
   "s": "\\mathbf{s}",
   "t": "\\mathbf{t}",
-  "r": "\\mathbf{r}",
+  "r": "\\mathfrak{Y}",
   "σ": "\\sigma",
   "i'": "i'",
   "j'": "j'",

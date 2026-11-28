@@ -462,7 +462,7 @@
    "id": "New.Exchange.CrudeRows:52:7",
    "binders": {
     "D": "$D$ admissible data",
-    "h": "$j<m$ a natural number"
+    "h": "$j<m(D)$ a natural number"
    }
   },
   {
@@ -471,7 +471,7 @@
    "id": "New.Exchange.CrudeRows:109:7",
    "binders": {
     "D": "$D$ admissible data",
-    "h": "$j\\le m$ a natural number"
+    "h": "$j\\le m(D)$ a natural number"
    }
   },
   {
@@ -488,7 +488,7 @@
    "id": "New.Exchange.CrudeRows:156:7",
    "binders": {
     "D": "$D$ admissible data",
-    "h": "$\\IsTidy{4m+2m\\cdot m}{\\stagePath{m}}{\\cL_0}$",
+    "h": "$\\IsTidy{4m(D)+2m(D)\\cdot m(D)}{\\stagePath{m(D)}}{\\cL_0}$",
     "hy": "$\\FixedByEndLevels{1}{y}$",
     "σ": "$\\sigma$ an automorphism",
     "k": "are at most $B_0(o)$"
@@ -517,7 +517,7 @@
    "id": "New.Exchange.GridFirstColumns:35:7",
    "binders": {
     "D": "$D$ admissible data",
-    "ϑ": "$\\vartheta$ an $m$-fold twist",
+    "ϑ": "$\\vartheta$ an $m(D)$-fold twist",
     "u": "every finite point $\\su$",
     "y": "every form $y$",
     "φ": "every form $y'$"
@@ -537,12 +537,12 @@
    "name": "Data.formRep_legDescents_tupleAction",
    "id": "New.Exchange.GridFirstColumns:79:7",
    "binders": {
-    "h": "with value $1$ at the nodes $(0,m)$ of both grids",
+    "h": "with value $1$ at the nodes $(0,m(D))$ of both grids",
     "S": "$\\sS$ a tuple",
     "F": "$F$ a form",
     "k": "$\\sk$ an element",
     "e": "whose reduction modulo $\\gridModulus{\\vartheta}$ is the value of $\\sg$",
-    "n": "with $\\sk=1$ if $n=m$"
+    "n": "with $\\sk=1$ if $n=m(D)$"
    }
   },
   {
@@ -573,7 +573,7 @@
    "name": "Data.endPeriod_mem",
    "id": "New.Exchange.GridFirstColumns:138:7",
    "binders": {
-    "hΛ": "$\\IsTidy{n}{\\stagePath{m}}{\\cL_0}$",
+    "hΛ": "$\\IsTidy{n}{\\stagePath{m(D)}}{\\cL_0}$",
     "hy": "$\\FixedByEndLevels{\\vartheta}{y}$",
     "S": "$\\mathcal{S}$ be a property",
     "σ": "$\\sigma_1\\colon\\CC\\to\\mathsf{F}$ a ring homomorphism",
@@ -587,7 +587,7 @@
    "name": "Data.exists_isLevelTidy_iotaPlus_eq",
    "id": "New.Exchange.GridFirstColumns:199:7",
    "binders": {
-    "hb": "$n\\le m$"
+    "hb": "$n\\le m(D)$"
    }
   },
   {
@@ -1309,7 +1309,7 @@
    "name": "Data.endLevel_le_principalLevel",
    "id": "New.Exchange.GridMove:185:7",
    "binders": {
-    "ϑ₁": "an $m$-fold twist $\\vartheta_1$",
+    "ϑ₁": "an $m(D)$-fold twist $\\vartheta_1$",
     "z": "a flag $o$",
     "b'": "a natural number $j$"
    }
@@ -1455,15 +1455,15 @@
    "name": "Data.IsTidy.exists_square_move",
    "id": "New.Exchange.GridMove:242:7",
    "binders": {
-    "r": "$\\mathsf{r}$ be nodes",
+    "r": "$\\mathbf{q}$ be nodes",
     "τ": "let $\\mathsf{e}_1$ be a bijection",
     "σ": "$\\mathsf{e}_2$ a bijection",
     "ρ": "$\\mathsf{e}_3$ a bijection",
     "ψ": "an additive character of $\\sR_\\vartheta$",
-    "q": "for all $\\mathsf{j}$",
+    "q": "for all $\\mathbf{J}$",
     "hQ": "for every admissible family $\\sg$, the value",
-    "h": "$\\mathsf{U}\\ne\\mathsf{v}$",
-    "H": "$\\IsTidy{n}{\\cE\\cup\\{(\\mathbf{p},\\mathsf{v}),(\\mathsf{Q},\\mathsf{U})\\}}{\\cL_0}$ holds",
+    "h": "$\\mathbf{U}\\ne\\mathbf{V}$",
+    "H": "$\\IsTidy{n}{\\cE\\cup\\{(\\mathbf{p},\\mathbf{V}),(\\mathbf{Q},\\mathbf{U})\\}}{\\cL_0}$ holds",
     "X": "$\\chi=\\bigl("
    }
   },
@@ -1783,8 +1783,8 @@
     "i": "$n'$, $j$, $n$ natural numbers",
     "j": "$n'$, $j$, $n$ natural numbers",
     "e": "and let $(o',j',j_1,n_1)$ be",
-    "hi": "$j_1\\le m$",
-    "hj": "$n_1\\le m$",
+    "hi": "$j_1\\le m(D)$",
+    "hj": "$n_1\\le m(D)$",
     "H": "$n'=0$ or $j_1=0$"
    }
   },
@@ -1795,7 +1795,7 @@
    "binders": {
     "D": "$D$ admissible data",
     "z": "$o$ be a flag",
-    "h": "$j+n<m$"
+    "h": "$j+n<m(D)$"
    }
   },
   {
@@ -1828,7 +1828,7 @@
     "slots": [
      "D"
     ],
-    "tex": "\\operatorname{Tw}^{m}(#1)",
+    "tex": "\\operatorname{Tw}^{m(#1)}(#1)",
     "symbol": "\\operatorname{Tw}"
    },
    "binders": {}
@@ -1909,8 +1909,8 @@
    "id": "New.Exchange.RowLadder:16:7",
    "binders": {
     "z": "$o$ a flag",
-    "h": "$j<m$",
-    "m": "$n<m$"
+    "h": "$j<m(D)$",
+    "m": "$n<m(D)$"
    }
   },
   {
@@ -1918,7 +1918,7 @@
    "name": "Data.descent_past_gridPathMap",
    "id": "New.Exchange.RowLadder:40:7",
    "binders": {
-    "h": "$n<m$",
+    "h": "$n<m(D)$",
     "z": "$o$ a flag",
     "h'": "$j\\le n$"
    }
@@ -1930,8 +1930,8 @@
    "binders": {
     "D": "$D$ admissible data",
     "z": "$o$ be a flag",
-    "ϑ": "$\\vartheta$ an $m$-fold twist",
-    "h": "$n\\le m$",
+    "ϑ": "$\\vartheta$ an $m(D)$-fold twist",
+    "h": "$n\\le m(D)$",
     "y": "$y$ a form"
    }
   },

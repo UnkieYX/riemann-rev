@@ -5,7 +5,7 @@
  "unit": "148",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "filling-setup.pdf",
- "pdf_sha256": "9b6dec9091a59f623f4926fdc0659e89fa270cda27990e0d68b6d33977a25a32",
+ "pdf_sha256": "e3459960566497dac6b92e8464c8823fd93b267adae36f19a5e92bab75091bae",
  "pages": 42,
  "items": [
   {
@@ -21,7 +21,7 @@
   {
    "item": "t:B",
    "title": "Theorem B",
-   "page": 2,
+   "page": 3,
    "dest": "section*.2",
    "declarations": [
     "linkbesselUmul",
@@ -52,7 +52,7 @@
   {
    "item": "t:E",
    "title": "Theorem E",
-   "page": 3,
+   "page": 4,
    "dest": "section*.5",
    "declarations": [
     "inclHFinmemlatStabilizer",
@@ -72,33 +72,12 @@
    ]
   },
   {
-   "item": "l:latgram",
-   "title": "Lemma 2.3",
-   "page": 6,
-   "dest": "theorem.2.3",
-   "declarations": [
-    "grambesselLatticeBasis",
-    "isUnimodularlatMiddleGram"
-   ]
-  },
-  {
    "item": "d:fdisc",
    "title": "Definition 2.4",
    "page": 7,
    "dest": "theorem.2.4",
    "declarations": [
     "frameDisc"
-   ]
-  },
-  {
-   "item": "d:head",
-   "title": "Definition 2.6",
-   "page": 7,
-   "dest": "theorem.2.6",
-   "declarations": [
-    "dampedPower",
-    "headWeight",
-    "finHeadWeight"
    ]
   },
   {
@@ -114,6 +93,27 @@
     "frameImageonemulVec",
     "frameImagemulVec",
     "existsstarvecMuleq"
+   ]
+  },
+  {
+   "item": "l:latgram",
+   "title": "Lemma 2.3",
+   "page": 7,
+   "dest": "theorem.2.3",
+   "declarations": [
+    "grambesselLatticeBasis",
+    "isUnimodularlatMiddleGram"
+   ]
+  },
+  {
+   "item": "d:head",
+   "title": "Definition 2.6",
+   "page": 8,
+   "dest": "theorem.2.6",
+   "declarations": [
+    "dampedPower",
+    "headWeight",
+    "finHeadWeight"
    ]
   },
   {
@@ -153,9 +153,18 @@
    ]
   },
   {
+   "item": "p:eichler",
+   "title": "Proposition 2.11",
+   "page": 10,
+   "dest": "theorem.2.11",
+   "declarations": [
+    "existsmembesselUeqeichlerMap"
+   ]
+  },
+  {
    "item": "d:bconst",
    "title": "Definition 2.12",
-   "page": 10,
+   "page": 11,
    "dest": "theorem.2.12",
    "declarations": [
     "openCellConst",
@@ -166,15 +175,6 @@
     "frameBox",
     "gramDiscReal",
     "cellMass"
-   ]
-  },
-  {
-   "item": "p:eichler",
-   "title": "Proposition 2.11",
-   "page": 10,
-   "dest": "theorem.2.11",
-   "declarations": [
-    "existsmembesselUeqeichlerMap"
    ]
   },
   {
@@ -204,7 +204,7 @@
   {
    "item": "d:filling",
    "title": "Definition 2.15",
-   "page": 12,
+   "page": 13,
    "dest": "theorem.2.15",
    "declarations": [
     "Filling"
@@ -231,7 +231,7 @@
   {
    "item": "d:level",
    "title": "Definition 2.17",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.2.17",
    "declarations": [
     "latStabilizer",
@@ -274,21 +274,6 @@
    ]
   },
   {
-   "item": "d:terms",
-   "title": "Definition 2.20",
-   "page": 14,
-   "dest": "theorem.2.20",
-   "declarations": [
-    "termPosition",
-    "termsOver",
-    "classUnip",
-    "classUnipa",
-    "Agrees",
-    "IsStable",
-    "termsOfLink"
-   ]
-  },
-  {
    "item": "d:amp",
    "title": "Definition 2.21",
    "page": 15,
@@ -305,9 +290,33 @@
    ]
   },
   {
+   "item": "d:terms",
+   "title": "Definition 2.20",
+   "page": 15,
+   "dest": "theorem.2.20",
+   "declarations": [
+    "termPosition",
+    "termsOver",
+    "classUnip",
+    "classUnipa",
+    "Agrees",
+    "IsStable",
+    "termsOfLink"
+   ]
+  },
+  {
+   "item": "d:adm",
+   "title": "Definition 2.23",
+   "page": 16,
+   "dest": "theorem.2.23",
+   "declarations": [
+    "IsAdmissible"
+   ]
+  },
+  {
    "item": "d:const",
    "title": "Definition 2.22",
-   "page": 15,
+   "page": 16,
    "dest": "theorem.2.22",
    "declarations": [
     "unipCovolume",
@@ -323,18 +332,9 @@
    ]
   },
   {
-   "item": "d:adm",
-   "title": "Definition 2.23",
-   "page": 16,
-   "dest": "theorem.2.23",
-   "declarations": [
-    "IsAdmissible"
-   ]
-  },
-  {
    "item": "d:classbasis",
    "title": "Definition 2.24",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.2.24",
    "declarations": [
     "classCoord",
@@ -345,7 +345,7 @@
   {
    "item": "d:fixers",
    "title": "Definition 2.25",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.2.25",
    "declarations": [
     "reductionapplycongr",
@@ -354,23 +354,6 @@
     "fixingSet",
     "idOrInvAdjoint",
     "reduceAboveG"
-   ]
-  },
-  {
-   "item": "d:levels",
-   "title": "Definition 2.27",
-   "page": 17,
-   "dest": "theorem.2.27",
-   "declarations": [
-    "ratGram",
-    "linkForm",
-    "countWeight",
-    "HasLevel",
-    "CongruentTerms",
-    "termDiscNorm",
-    "boxedPoints",
-    "IsNear",
-    "CharsAgree"
    ]
   },
   {
@@ -383,6 +366,23 @@
     "commonLink",
     "HasCommonFlagVector",
     "IsNormalForm"
+   ]
+  },
+  {
+   "item": "d:levels",
+   "title": "Definition 2.27",
+   "page": 18,
+   "dest": "theorem.2.27",
+   "declarations": [
+    "ratGram",
+    "linkForm",
+    "countWeight",
+    "HasLevel",
+    "CongruentTerms",
+    "termDiscNorm",
+    "boxedPoints",
+    "IsNear",
+    "CharsAgree"
    ]
   },
   {
@@ -400,9 +400,24 @@
    ]
   },
   {
+   "item": "l:coords",
+   "title": "Lemma 3.2",
+   "page": 19,
+   "dest": "theorem.3.2",
+   "declarations": [
+    "simpleRootSumadelicToFin",
+    "simpleRootSumratToAdelic",
+    "adelicToInfapply",
+    "ratToInfapply",
+    "coeratToFin",
+    "realFrameGramratToInf",
+    "detsubmatrixrealFrameGramratToInf"
+   ]
+  },
+  {
    "item": "l:scales",
    "title": "Lemma 3.1",
-   "page": 18,
+   "page": 19,
    "dest": "theorem.3.1",
    "declarations": [
     "mapsplitGramlatMiddle",
@@ -423,21 +438,6 @@
    ]
   },
   {
-   "item": "l:coords",
-   "title": "Lemma 3.2",
-   "page": 19,
-   "dest": "theorem.3.2",
-   "declarations": [
-    "simpleRootSumadelicToFin",
-    "simpleRootSumratToAdelic",
-    "adelicToInfapply",
-    "ratToInfapply",
-    "coeratToFin",
-    "realFrameGramratToInf",
-    "detsubmatrixrealFrameGramratToInf"
-   ]
-  },
-  {
    "item": "l:cutoff",
    "title": "Lemma 3.3",
    "page": 20,
@@ -445,23 +445,6 @@
    "declarations": [
     "finiteclassUnipintercompact",
     "existscutoffclassUnip"
-   ]
-  },
-  {
-   "item": "l:dictUH",
-   "title": "Lemma 3.4",
-   "page": 20,
-   "dest": "theorem.3.4",
-   "declarations": [
-    "toLatBasismembesselU",
-    "ratToFinmembesselU",
-    "inclHFinmembesselH",
-    "rangeinclHFin",
-    "ratToFintoBesselH",
-    "coetermPosition",
-    "termPositionmembesselU",
-    "mul",
-    "inva"
    ]
   },
   {
@@ -481,9 +464,26 @@
    ]
   },
   {
+   "item": "l:dictUH",
+   "title": "Lemma 3.4",
+   "page": 21,
+   "dest": "theorem.3.4",
+   "declarations": [
+    "toLatBasismembesselU",
+    "ratToFinmembesselU",
+    "inclHFinmembesselH",
+    "rangeinclHFin",
+    "ratToFintoBesselH",
+    "coetermPosition",
+    "termPositionmembesselU",
+    "mul",
+    "inva"
+   ]
+  },
+  {
    "item": "l:redab",
    "title": "Lemma 3.6",
-   "page": 21,
+   "page": 22,
    "dest": "theorem.3.6",
    "declarations": [
     "isUnimodularlatMiddle",
@@ -494,7 +494,7 @@
   {
    "item": "c:besselrat",
    "title": "Corollary 3.7",
-   "page": 22,
+   "page": 23,
    "dest": "theorem.3.7",
    "declarations": [
     "besselFnratToInfmul"
@@ -503,7 +503,7 @@
   {
    "item": "l:kernel",
    "title": "Lemma 3.8",
-   "page": 22,
+   "page": 23,
    "dest": "theorem.3.8",
    "declarations": [
     "continuousbesselFn",
@@ -524,17 +524,6 @@
    ]
   },
   {
-   "item": "l:redinc",
-   "title": "Lemma 3.10",
-   "page": 23,
-   "dest": "theorem.3.10",
-   "declarations": [
-    "reductioninclHFineqoneiff",
-    "classSumeqsum",
-    "cardresFieldeqlevelPrime"
-   ]
-  },
-  {
    "item": "l:memlink",
    "title": "Lemma 4.1",
    "page": 24,
@@ -547,15 +536,14 @@
    ]
   },
   {
-   "item": "l:nf",
-   "title": "Lemma 4.2",
+   "item": "l:redinc",
+   "title": "Lemma 3.10",
    "page": 24,
-   "dest": "theorem.4.2",
+   "dest": "theorem.3.10",
    "declarations": [
-    "invb",
-    "existsframeImageeqofisNormalForm",
-    "besselUmul",
-    "frameDiscframeGrambesselUmul"
+    "reductioninclHFineqoneiff",
+    "classSumeqsum",
+    "cardresFieldeqlevelPrime"
    ]
   },
   {
@@ -568,13 +556,15 @@
    ]
   },
   {
-   "item": "p:bigcell",
-   "title": "Proposition 4.4",
+   "item": "l:nf",
+   "title": "Lemma 4.2",
    "page": 25,
-   "dest": "theorem.4.4",
+   "dest": "theorem.4.2",
    "declarations": [
-    "frameDiscweylElemmul",
-    "linkbigcelleqiff"
+    "invb",
+    "existsframeImageeqofisNormalForm",
+    "besselUmul",
+    "frameDiscframeGrambesselUmul"
    ]
   },
   {
@@ -588,9 +578,19 @@
    ]
   },
   {
+   "item": "p:bigcell",
+   "title": "Proposition 4.4",
+   "page": 26,
+   "dest": "theorem.4.4",
+   "declarations": [
+    "frameDiscweylElemmul",
+    "linkbigcelleqiff"
+   ]
+  },
+  {
    "item": "p:discindex",
    "title": "Proposition 5.2",
-   "page": 26,
+   "page": 27,
    "dest": "theorem.5.2",
    "declarations": [
     "sublatticeDiscmulindexsqle"
@@ -599,7 +599,7 @@
   {
    "item": "l:charlevel",
    "title": "Lemma 6.1",
-   "page": 29,
+   "page": 30,
    "dest": "theorem.6.1",
    "declarations": [
     "unipotentChareqofmemprincipalLevel",
@@ -631,15 +631,6 @@
    ]
   },
   {
-   "item": "p:normid",
-   "title": "Proposition 7.2",
-   "page": 31,
-   "dest": "theorem.7.2",
-   "declarations": [
-    "normsqmiddleparteq"
-   ]
-  },
-  {
    "item": "c:tdisc",
    "title": "Corollary 7.3",
    "page": 32,
@@ -651,15 +642,12 @@
    ]
   },
   {
-   "item": "l:near",
-   "title": "Lemma 7.4",
+   "item": "p:normid",
+   "title": "Proposition 7.2",
    "page": 32,
-   "dest": "theorem.7.4",
+   "dest": "theorem.7.2",
    "declarations": [
-    "ratToInfmembesselU",
-    "mulmemboxedPointsiff",
-    "ratToInf",
-    "mulofmembesselU"
+    "normsqmiddleparteq"
    ]
   },
   {
@@ -676,9 +664,21 @@
    ]
   },
   {
+   "item": "l:near",
+   "title": "Lemma 7.4",
+   "page": 33,
+   "dest": "theorem.7.4",
+   "declarations": [
+    "ratToInfmembesselU",
+    "mulmemboxedPointsiff",
+    "ratToInf",
+    "mulofmembesselU"
+   ]
+  },
+  {
    "item": "l:sizes",
    "title": "Lemma 7.6",
-   "page": 33,
+   "page": 34,
    "dest": "theorem.7.6",
    "declarations": [
     "powletailScale",
@@ -689,7 +689,7 @@
   {
    "item": "p:nearsize",
    "title": "Proposition 7.7",
-   "page": 33,
+   "page": 34,
    "dest": "theorem.7.7",
    "declarations": [
     "normframeProductsle",
@@ -1122,7 +1122,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "openCellConstpos",
@@ -1137,7 +1137,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "bandConst",
@@ -1152,7 +1152,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "besselSize",
@@ -1167,7 +1167,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "InCut",
@@ -1182,7 +1182,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "frameBox",
@@ -1197,7 +1197,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "gramDiscReal",
@@ -1212,7 +1212,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "cellMass",
@@ -1227,7 +1227,7 @@
    "in_unit": true,
    "item": "d:bconst",
    "where": "Definition 2.12",
-   "page": 10
+   "page": 11
   },
   {
    "key": "besselCorrelation",
@@ -1362,7 +1362,7 @@
    "in_unit": true,
    "item": "d:fixers",
    "where": "Definition 2.25",
-   "page": 16
+   "page": 17
   },
   {
    "key": "existsreduceAboveGeq",
@@ -1392,7 +1392,7 @@
    "in_unit": true,
    "item": "d:fixers",
    "where": "Definition 2.25",
-   "page": 16
+   "page": 17
   },
   {
    "key": "FixesNormAtLeast",
@@ -1407,7 +1407,7 @@
    "in_unit": true,
    "item": "d:fixers",
    "where": "Definition 2.25",
-   "page": 16
+   "page": 17
   },
   {
    "key": "fixingSet",
@@ -1422,7 +1422,7 @@
    "in_unit": true,
    "item": "d:fixers",
    "where": "Definition 2.25",
-   "page": 16
+   "page": 17
   },
   {
    "key": "zFormPair",
@@ -1497,7 +1497,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "linkForm",
@@ -1512,7 +1512,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "classCoord",
@@ -1527,7 +1527,7 @@
    "in_unit": true,
    "item": "d:classbasis",
    "where": "Definition 2.24",
-   "page": 16
+   "page": 17
   },
   {
    "key": "classCoordX",
@@ -1542,7 +1542,7 @@
    "in_unit": true,
    "item": "d:classbasis",
    "where": "Definition 2.24",
-   "page": 16
+   "page": 17
   },
   {
    "key": "countWeight",
@@ -1557,7 +1557,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "HasLevel",
@@ -1572,7 +1572,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "CongruentTerms",
@@ -1587,7 +1587,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "termDiscNorm",
@@ -1602,7 +1602,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "boxedPoints",
@@ -1617,7 +1617,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "IsNear",
@@ -1632,7 +1632,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "CharsAgree",
@@ -1647,7 +1647,7 @@
    "in_unit": true,
    "item": "d:levels",
    "where": "Definition 2.27",
-   "page": 17
+   "page": 18
   },
   {
    "key": "latMiddleGram",
@@ -1722,7 +1722,7 @@
    "in_unit": true,
    "item": "l:latgram",
    "where": "Lemma 2.3",
-   "page": 6
+   "page": 7
   },
   {
    "key": "framePair",
@@ -1797,7 +1797,7 @@
    "in_unit": true,
    "item": "d:head",
    "where": "Definition 2.6",
-   "page": 7
+   "page": 8
   },
   {
    "key": "headWeight",
@@ -1812,7 +1812,7 @@
    "in_unit": true,
    "item": "d:head",
    "where": "Definition 2.6",
-   "page": 7
+   "page": 8
   },
   {
    "key": "SieveSystem",
@@ -1887,7 +1887,7 @@
    "in_unit": true,
    "item": "d:head",
    "where": "Definition 2.6",
-   "page": 7
+   "page": 8
   },
   {
    "key": "isUnimodularlatMiddleGram",
@@ -1902,7 +1902,7 @@
    "in_unit": true,
    "item": "l:latgram",
    "where": "Lemma 2.3",
-   "page": 6
+   "page": 7
   },
   {
    "key": "frameImageonemulVec",
@@ -2097,7 +2097,7 @@
    "in_unit": true,
    "item": "p:discindex",
    "where": "Proposition 5.2",
-   "page": 26
+   "page": 27
   },
   {
    "key": "continuousbesselFn",
@@ -2112,7 +2112,7 @@
    "in_unit": true,
    "item": "l:kernel",
    "where": "Lemma 3.8",
-   "page": 22
+   "page": 23
   },
   {
    "key": "continuousbesselKernel",
@@ -2127,7 +2127,7 @@
    "in_unit": true,
    "item": "l:kernel",
    "where": "Lemma 3.8",
-   "page": 22
+   "page": 23
   },
   {
    "key": "enormbesselKernel",
@@ -2142,7 +2142,7 @@
    "in_unit": true,
    "item": "l:kernel",
    "where": "Lemma 3.8",
-   "page": 22
+   "page": 23
   },
   {
    "key": "enormamplitudele",
@@ -2157,7 +2157,7 @@
    "in_unit": true,
    "item": "l:kernel",
    "where": "Lemma 3.8",
-   "page": 22
+   "page": 23
   },
   {
    "key": "isIntMatrixmiddleBaseChangemul",
@@ -2217,7 +2217,7 @@
    "in_unit": true,
    "item": "t:E",
    "where": "Theorem E",
-   "page": 3
+   "page": 4
   },
   {
    "key": "reductioninclHFineqoneiff",
@@ -2232,7 +2232,7 @@
    "in_unit": true,
    "item": "l:redinc",
    "where": "Lemma 3.10",
-   "page": 23
+   "page": 24
   },
   {
    "key": "classSumeqsum",
@@ -2247,7 +2247,7 @@
    "in_unit": true,
    "item": "l:redinc",
    "where": "Lemma 3.10",
-   "page": 23
+   "page": 24
   },
   {
    "key": "cardresFieldeqlevelPrime",
@@ -2262,7 +2262,7 @@
    "in_unit": true,
    "item": "l:redinc",
    "where": "Lemma 3.10",
-   "page": 23
+   "page": 24
   },
   {
    "key": "mapsplitGramlatMiddle",
@@ -2277,7 +2277,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "mapmemunitriangularOn",
@@ -2292,7 +2292,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "toLatBasismembesselU",
@@ -2307,7 +2307,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "ratToFinmembesselU",
@@ -2322,7 +2322,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "inclHFinmembesselH",
@@ -2337,7 +2337,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "rangeinclHFin",
@@ -2352,7 +2352,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "ratToFintoBesselH",
@@ -2367,7 +2367,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "classBasis",
@@ -2382,7 +2382,7 @@
    "in_unit": true,
    "item": "d:classbasis",
    "where": "Definition 2.24",
-   "page": 16
+   "page": 17
   },
   {
    "key": "coetermPosition",
@@ -2397,7 +2397,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "termPositionmembesselU",
@@ -2412,7 +2412,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "mul",
@@ -2427,7 +2427,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "inva",
@@ -2442,7 +2442,7 @@
    "in_unit": true,
    "item": "l:dictUH",
    "where": "Lemma 3.4",
-   "page": 20
+   "page": 21
   },
   {
    "key": "simpleRootSumadelicToFin",
@@ -2502,7 +2502,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "besselFnadelicToInfmul",
@@ -2517,7 +2517,7 @@
    "in_unit": true,
    "item": "t:E",
    "where": "Theorem E",
-   "page": 3
+   "page": 4
   },
   {
    "key": "besselFnratToInfmul",
@@ -2532,7 +2532,7 @@
    "in_unit": true,
    "item": "c:besselrat",
    "where": "Corollary 3.7",
-   "page": 22
+   "page": 23
   },
   {
    "key": "isUnimodularlatMiddle",
@@ -2547,7 +2547,7 @@
    "in_unit": true,
    "item": "l:redab",
    "where": "Lemma 3.6",
-   "page": 21
+   "page": 22
   },
   {
    "key": "transposesplitGram",
@@ -2562,7 +2562,7 @@
    "in_unit": true,
    "item": "l:redab",
    "where": "Lemma 3.6",
-   "page": 21
+   "page": 22
   },
   {
    "key": "idOrInvAdjoint",
@@ -2577,7 +2577,7 @@
    "in_unit": true,
    "item": "d:fixers",
    "where": "Definition 2.25",
-   "page": 16
+   "page": 17
   },
   {
    "key": "reduceAboveG",
@@ -2592,7 +2592,7 @@
    "in_unit": true,
    "item": "d:fixers",
    "where": "Definition 2.25",
-   "page": 16
+   "page": 17
   },
   {
    "key": "intGLmapreduceAboveG",
@@ -2607,7 +2607,7 @@
    "in_unit": true,
    "item": "l:redab",
    "where": "Lemma 3.6",
-   "page": 21
+   "page": 22
   },
   {
    "key": "gIdeleval",
@@ -2697,7 +2697,7 @@
    "in_unit": true,
    "item": "t:E",
    "where": "Theorem E",
-   "page": 3
+   "page": 4
   },
   {
    "key": "siegellemma",
@@ -2787,7 +2787,7 @@
    "in_unit": true,
    "item": "l:charlevel",
    "where": "Lemma 6.1",
-   "page": 29
+   "page": 30
   },
   {
    "key": "eqandmemclassUnipofbesselS",
@@ -2817,7 +2817,7 @@
    "in_unit": true,
    "item": "l:charlevel",
    "where": "Lemma 6.1",
-   "page": 29
+   "page": 30
   },
   {
    "key": "existsbesselSmemtermsOver",
@@ -2952,7 +2952,7 @@
    "in_unit": true,
    "item": "p:normid",
    "where": "Proposition 7.2",
-   "page": 31
+   "page": 32
   },
   {
    "key": "maptermDisceqnorm",
@@ -3012,7 +3012,7 @@
    "in_unit": true,
    "item": "l:near",
    "where": "Lemma 7.4",
-   "page": 32
+   "page": 33
   },
   {
    "key": "mulmemboxedPointsiff",
@@ -3027,7 +3027,7 @@
    "in_unit": true,
    "item": "l:near",
    "where": "Lemma 7.4",
-   "page": 32
+   "page": 33
   },
   {
    "key": "ratToInf",
@@ -3042,7 +3042,7 @@
    "in_unit": true,
    "item": "l:near",
    "where": "Lemma 7.4",
-   "page": 32
+   "page": 33
   },
   {
    "key": "isIntMatrixtermPosition",
@@ -3117,7 +3117,7 @@
    "in_unit": true,
    "item": "l:near",
    "where": "Lemma 7.4",
-   "page": 32
+   "page": 33
   },
   {
    "key": "membesselSiffframeImage",
@@ -3147,7 +3147,7 @@
    "in_unit": true,
    "item": "l:sizes",
    "where": "Lemma 7.6",
-   "page": 33
+   "page": 34
   },
   {
    "key": "tailScalepowfour",
@@ -3162,7 +3162,7 @@
    "in_unit": true,
    "item": "l:sizes",
    "where": "Lemma 7.6",
-   "page": 33
+   "page": 34
   },
   {
    "key": "ofsizebounds",
@@ -3177,7 +3177,7 @@
    "in_unit": true,
    "item": "l:sizes",
    "where": "Lemma 7.6",
-   "page": 33
+   "page": 34
   },
   {
    "key": "normframeProductsle",
@@ -3192,7 +3192,7 @@
    "in_unit": true,
    "item": "p:nearsize",
    "where": "Proposition 7.7",
-   "page": 33
+   "page": 34
   },
   {
    "key": "normmapleadingMinorle",
@@ -3207,7 +3207,7 @@
    "in_unit": true,
    "item": "p:nearsize",
    "where": "Proposition 7.7",
-   "page": 33
+   "page": 34
   },
   {
    "key": "eqandmemclassUnip",
@@ -3252,7 +3252,7 @@
    "in_unit": true,
    "item": "d:filling",
    "where": "Definition 2.15",
-   "page": 12
+   "page": 13
   },
   {
    "key": "g",
@@ -3402,7 +3402,7 @@
    "in_unit": true,
    "item": "d:level",
    "where": "Definition 2.17",
-   "page": 13
+   "page": 14
   },
   {
    "key": "reduction",
@@ -3417,7 +3417,7 @@
    "in_unit": true,
    "item": "d:level",
    "where": "Definition 2.17",
-   "page": 13
+   "page": 14
   },
   {
    "key": "principalLevel",
@@ -3432,7 +3432,7 @@
    "in_unit": true,
    "item": "d:level",
    "where": "Definition 2.17",
-   "page": 13
+   "page": 14
   },
   {
    "key": "reducedImage",
@@ -3447,7 +3447,7 @@
    "in_unit": true,
    "item": "d:level",
    "where": "Definition 2.17",
-   "page": 13
+   "page": 14
   },
   {
    "key": "kappa",
@@ -3492,7 +3492,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "selfDualChar",
@@ -3522,7 +3522,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "frameScaleSq",
@@ -3567,7 +3567,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "siegelConst",
@@ -3582,7 +3582,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "termDisc",
@@ -3612,7 +3612,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "coekappa",
@@ -3627,7 +3627,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "kappanezero",
@@ -3642,7 +3642,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "frameScaleSqpos",
@@ -3657,7 +3657,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "frameScaleProdpos",
@@ -3672,7 +3672,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "basisScalenezero",
@@ -3687,7 +3687,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "basisScaleGL",
@@ -3717,7 +3717,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "latBasis",
@@ -3867,7 +3867,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "termsOver",
@@ -3882,7 +3882,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "classUnip",
@@ -3897,7 +3897,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "classUnipa",
@@ -3912,7 +3912,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "boxSize",
@@ -3987,7 +3987,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "besselDegree",
@@ -4002,7 +4002,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "besselDegreepos",
@@ -4017,7 +4017,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "mainEnergy",
@@ -4032,7 +4032,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "unipOrder",
@@ -4047,7 +4047,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "packetConst",
@@ -4062,7 +4062,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "besselEnergy",
@@ -4077,7 +4077,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "tailScale",
@@ -4092,7 +4092,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "codimFactor",
@@ -4107,7 +4107,7 @@
    "in_unit": true,
    "item": "d:const",
    "where": "Definition 2.22",
-   "page": 15
+   "page": 16
   },
   {
    "key": "IsAdmissible",
@@ -4272,7 +4272,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "realFrameGramratToInf",
@@ -4317,7 +4317,7 @@
    "in_unit": true,
    "item": "l:scales",
    "where": "Lemma 3.1",
-   "page": 18
+   "page": 19
   },
   {
    "key": "gIdele",
@@ -4332,7 +4332,7 @@
    "in_unit": true,
    "item": "d:level",
    "where": "Definition 2.17",
-   "page": 13
+   "page": 14
   },
   {
    "key": "unipotentChar",
@@ -4362,7 +4362,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "IsStable",
@@ -4377,7 +4377,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "termsOfLink",
@@ -4392,7 +4392,7 @@
    "in_unit": true,
    "item": "d:terms",
    "where": "Definition 2.20",
-   "page": 14
+   "page": 15
   },
   {
    "key": "splitGrammulVec",
@@ -4467,7 +4467,7 @@
    "in_unit": true,
    "item": "l:nf",
    "where": "Lemma 4.2",
-   "page": 24
+   "page": 25
   },
   {
    "key": "existsframeImageeqofisNormalForm",
@@ -4482,7 +4482,7 @@
    "in_unit": true,
    "item": "l:nf",
    "where": "Lemma 4.2",
-   "page": 24
+   "page": 25
   },
   {
    "key": "besselUmul",
@@ -4497,7 +4497,7 @@
    "in_unit": true,
    "item": "l:nf",
    "where": "Lemma 4.2",
-   "page": 24
+   "page": 25
   },
   {
    "key": "linkbesselUmul",
@@ -4512,7 +4512,7 @@
    "in_unit": true,
    "item": "t:B",
    "where": "Theorem B",
-   "page": 2
+   "page": 3
   },
   {
    "key": "frameDiscframeGrambesselUmul",
@@ -4527,7 +4527,7 @@
    "in_unit": true,
    "item": "l:nf",
    "where": "Lemma 4.2",
-   "page": 24
+   "page": 25
   },
   {
    "key": "isStablehasLevel",
@@ -4557,7 +4557,7 @@
    "in_unit": true,
    "item": "t:B",
    "where": "Theorem B",
-   "page": 2
+   "page": 3
   },
   {
    "key": "frameDiscweylElemmul",
@@ -4572,7 +4572,7 @@
    "in_unit": true,
    "item": "p:bigcell",
    "where": "Proposition 4.4",
-   "page": 25
+   "page": 26
   },
   {
    "key": "linkbigcelleqiff",
@@ -4587,7 +4587,7 @@
    "in_unit": true,
    "item": "p:bigcell",
    "where": "Proposition 4.4",
-   "page": 25
+   "page": 26
   }
  ]
 }

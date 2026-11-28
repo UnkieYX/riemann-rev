@@ -566,8 +566,9 @@ number, $W\colon\GT{T}\to\CC^I$ and $x,d,w,g\in\GT{T}$. Put
 \end{aligned}\]
 For $p,q\colon\NN\to A^{\times}$ and $\omega\colon\GT{T}\to\CC$ put, with $d=\weylRatio{j}{p}{q}$,
 \[
-\formIntegrand{j}{p}{q}{W}{x}{\omega}{g}=\iint\omega(\sigma\tau^{-1})\;
-\formIntegrandOne{j+1}{W}{x}{d}{\sigma\wl{j}{p}\tau^{-1}}{\sigma g}\;\dd\floorMeasure{\cL}{j}(\tau)\,\dd\floorMeasure{\cL}{j}(\sigma).
+\begin{aligned}\formIntegrand{j}{p}{q}{W}{x}{\omega}{g}={}&\iint\omega(\sigma\tau^{-1})\;
+\formIntegrandOne{j+1}{W}{x}{d}{\sigma\wl{j}{p}\tau^{-1}}{\sigma g}\\
+&\quad\dd\floorMeasure{\cL}{j}(\tau)\,\dd\floorMeasure{\cL}{j}(\sigma).\end{aligned}
 \]
 (Integrals of complex functions are Bochner integrals, equal to $0$ when the function is not integrable.)
 \end{definition}
@@ -798,7 +799,7 @@ places of these references were given by the second reader and not opened for th
 In Setting~\ref{set:cut}, let $W'\colon\GT{T}\to\CC^I$ satisfy \m{\IsBessel{W'}{\gL{\cL}^{-1}}}, let $j$ be a natural
 number and $p,q\colon\NN\to A^{\times}$. Then, with $d=\weylRatio{j}{p}{q}$,
 \[\IsPairingKernel{\cL}{j}{\translatePairing{W}{W'}{d}{\cdot}{\cdot}}{d}.\]
-In particular, for $W'=W$ and $p=q$ constant equal to $1$: \m{\IsPairingKernel{\cL}{j}{\translatePairing{W}{W}{1}{\cdot}{\cdot}}{1}}.
+In particular, for $W'=W$ and $p=q$ constant equal to $1$: $\IsPairingKernel{\cL}{j}{\translatePairing{W}{W}{1}{\cdot}{\cdot}}{1}$.
 \end{lemma}
 \begin{proof}
 Write $k(y,y')=\ip{W(y)}{W'(dy')}$; it is measurable. \emph{The law.} Let $\nu,\nu'\in\Nb{l}{T}$ and
@@ -1041,19 +1042,19 @@ with $\mu_b=(\zeta*\floorMeasure{\cL}{b})*\stackMeasure{\cL}_{0,b}$. Then $\Psi$
 \[\int_A\Psi(c)\,\dd c=t\cdot\floorForm{b}{p}{q}{W}{\omega_\eta},\qquad\omega_\eta(y)=\psi_A\bigl(\eta\,\ZT{T}{y}_{bb}\bigr).\]
 \end{lemma}
 \begin{proof}
-Write $d=\weylRatio{b}{p}{q}$, $w=\wl{b}{p}$, and $\mathsf{I}(x,w',g)=\formIntegrandOne{b+1}{W}{x}{d}{w'}{g}$, which
+Write $d=\weylRatio{b}{p}{q}$, $w=\wl{b}{p}$, and $\mathsf{U}(x,w',g)=\formIntegrandOne{b+1}{W}{x}{d}{w'}{g}$, which
 by definition is $\upperPairing{\cL}{b+1}{k_1}{g}{gx}\,\overline{\upperPairing{\cL}{b+1}{k_d}{w'^{-1}g}{w'^{-1}gx}}$.
 Both kernels are pairing kernels at $b$ (Lemma~\ref{l:pk}). \emph{Claim:} the function
-$(x,g,\sigma,\tau)\mapsto\omega_\eta(\sigma\tau^{-1})\mathsf{I}(x,\sigma w\tau^{-1},\sigma g)$ under
+$(x,g,\sigma,\tau)\mapsto\omega_\eta(\sigma\tau^{-1})\mathsf{U}(x,\sigma w\tau^{-1},\sigma g)$ under
 $\groupMeasure{\cL}\times\stackMeasure{\cL}_{0,b}\times\floorMeasure{\cL}{b}\times\floorMeasure{\cL}{b}$ and the
-function $(x,g,c)\mapsto\omega_\eta(v(c))\mathsf{I}(x,wv(c),g)$ under $\groupMeasure{\cL}\times\mu_b\times\rho(c)\dd c$
+function $(x,g,c)\mapsto\omega_\eta(v(c))\mathsf{U}(x,wv(c),g)$ under $\groupMeasure{\cL}\times\mu_b\times\rho(c)\dd c$
 have the same distribution. To see it, fix $x$, $g$, $\sigma\in\Hl{b}{T}$ and a test function. In the integral
 over $\tau$ replace $\tau$ by $\tau\sigma$, by \Inp{T4} with $S=\Hl{b}{T}$: this is allowed because
-$\tau\mapsto\omega_\eta(\tau^{-1})\mathsf{I}(x,w\tau^{-1},\sigma g)$ is invariant under
+$\tau\mapsto\omega_\eta(\tau^{-1})\mathsf{U}(x,w\tau^{-1},\sigma g)$ is invariant under
 $\Ql{b+1}{T}\cap\Hl{b}{T}$, by Lemma~\ref{l:diag} and \Inp{T7}(b), and because $\sigma$ commutes with $w$. Now write
 $\tau=v(c)^{-1}\nu$ with $c$ distributed by $\rho(c)\dd c$ and $\nu$ by $\zeta$. Then
 $\omega_\eta(\tau^{-1})=\omega_\eta(\nu^{-1}v(c))=\omega_\eta(v(c))$ by Lemma~\ref{l:diag}, and
-$\mathsf{I}(x,w\nu^{-1}v(c),\sigma g)=\mathsf{I}(x,wv(c),\nu\sigma g)$, since $\nu$ commutes with $w$ and
+$\mathsf{U}(x,w\nu^{-1}v(c),\sigma g)=\mathsf{U}(x,wv(c),\nu\sigma g)$, since $\nu$ commutes with $w$ and
 $\upperPairing{\cL}{b+1}{k_1}{\nu\sigma g}{\nu\sigma gx}=\upperPairing{\cL}{b+1}{k_1}{\sigma g}{\sigma gx}$
 (\Inp{T7}(b)). The law of $\nu\sigma g$ is $\mu_b$. This proves the claim.
 
@@ -1498,7 +1499,7 @@ Two statements as the artifact has them:
 \nt{$\operatorname{PK}_j$, $\operatorname{Pos}$, $C_l$, $C_{\mathrm{gl}}$}{pairing kernels, positions of size $1$, constants of a gauge}
 \nt{$I$, $\ip{v}{w}$, $|v|$}{finite set; inner product and norm of $\CC^I$}
 \nt{$W$, $W'$, $\operatorname{Bes}$, $\operatorname{Cut}$}{functions; Bessel and cut functions}
-\nt{$\operatorname{PN}$, $\mathsf{h}_j$, $\mathsf{I}^1_j$, $\mathsf{I}_j$}{pairing norm, head density, integrands}
+\nt{$\operatorname{PN}$, $\mathsf{h}_j$, $\mathsf{U}^1_j$, $\mathsf{U}_j$}{pairing norm, head density, integrands}
 \nt{$\mathcal{I}_j$, $\mathcal{I}^{\mathrm{mod}}_j$, $\mathcal{I}^{\mathrm{maj}}_j$, $\operatorname{SNP}_j$}{floor form, modulus, majorant, self-norm product}
 \nt{$p$, $q$}{sequences of units}
 \nt{$\omega$, $\omega_\eta$, $\eta$, $\xi$}{weights; frequencies}
@@ -1509,7 +1510,8 @@ Two statements as the artifact has them:
 \nt{$K$, $C$, $M$, $E$, $\mathfrak{w}$, $\mathfrak{w}_a$}{constants; exponents}
 \nt{$\nu_V$}{a measure on $V$ with a fibre bound (Input T12)}
 \nt{$\Phi$, $\Phi_0$, $\mathrm{rep}$}{cut and full function at $\CC$; representation of $\mathrm{U}(\kappa)$}
-\nt{$\mathfrak{h}$, $\mathfrak{c}$, $\rho$, $s_0$, $\mathsf{n}$}{sizes, cut Bessel data, their numbers}
+\nt{$\mathfrak{h}$, $\mathfrak{c}$, $\rho$, $s_0$}{sizes, cut Bessel data, their numbers}
+\nt{$\mathsf{n}$}{numbers and maps of the proofs (sizes)}
 \nt{$\cLC{\mathfrak{h}}$, $\lambda$, $\Gamma(\mathfrak{h};\rho\le R)$, $R$, $R_0$}{level, Haar ratio, gauge at $\CC$, radii}
 \nt{$\operatorname{RPS}$, $\operatorname{CB}$, $c_{\mathrm{f}}$, $\Xi$}{sizes, cut Bessel data, constant of the forms, top vector}
 \nt{$\Gone{\mathfrak{s}}$, $\dd y$, $\dd\dot y$}{the group at $\CC$, its Haar measure, the measure on it that computes integrals over $\UT{T}\backslash\Gone{\mathfrak{s}}$}
@@ -1517,7 +1519,7 @@ Two statements as the artifact has them:
 \nt{$\cellc{\mathfrak{s}}$, $\bandc{\mathfrak{s}}$, $\volU{N}$}{constants; volume of a unitary group}
 \nt{$\damp{K}{t}$, $\hw{K}{i}{p}$, $\beta$, $\deg$}{damped power, head weight, band function, formal degree}
 \nt{$J$, $J_i$, $F$, $F_1$, $F_2$, $G$, $B$, $S$, $T_i$, $e$, $c$}{forms and auxiliary functions, sets and numbers of the proofs}
-\nt{$\mathsf{r}$, $\mathsf{u}$, $\mathsf{v}$, $\mathsf{A}$, $\mathsf{W}_l$, $\Phi_l$, $\varepsilon$, $\zeta$, $\Psi$, $\varphi$, $\alpha$}{auxiliary objects of the proofs}
+\nt{$\mathsf{r}$, $\mathsf{u}$, $\mathsf{v}$, $\mathsf{A}$, $\mathsf{W}_l$, $\Phi_l$, $\varepsilon$, $\zeta$, $\Psi$, $\varphi$, $\alpha$}{matrices, numbers and maps of the proofs (auxiliary objects)}
 \nt{$E(D)$, $m(D)$, $k(D)$, $r(D)$, $b(D)$, $f(D)$}{the CM field, the numbers and the third scale of the admissible data $D$ of the overview (only in Sections~\ref{s:intro} and~\ref{s:used})}
 \nt{$\Theta$}{local to this note and different from the letters of the overview; the note also uses $\lambda$ for a Haar ratio and $K$ for constants}
 \nt{$\pi$, $\infty$, $\mathbf{1}$, $L$, $H$, $Q$, $U$, $X$, $Y$, $Z$, $o$}{the number; infinity; indicator; letters inside names}

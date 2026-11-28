@@ -584,7 +584,7 @@
    "binders": {
     "s": "\\gamma\\in\\GD{D}",
     "y": "form of principal",
-    "k": "k\\in\\Kz{\\Ys{D}{m}}",
+    "k": "k\\in\\Kz{\\Ys{D}{m(D)}}",
     "g": "g=(g_w)",
     "e": "reductions",
     "h": "block upper triangular",

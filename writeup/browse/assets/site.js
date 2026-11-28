@@ -504,17 +504,22 @@
     });
 
     // where to begin: the address, else the first statement (the pages stay where the reader left them)
-    let h = location.hash.slice(1);
-    try { h = decodeURIComponent(h); } catch (e) { /* read it as it stands */ }
-    const q = {};
-    h.split('&').forEach((p) => { const i = p.indexOf('='); if (i > 0) { q[p.slice(0, i)] = p.slice(i + 1); } });
-    if (!(q.at && choose(q.at, q.k || null, 'load'))) {
-      if (h.indexOf('d-') === 0) { const kk = h.slice(2), x = data.items.find((it) => it.keys.indexOf(kk) >= 0); if (x) { choose(x.at, kk, 'load'); return; } }
-      if (order.length) {                                 // resume where the reader left this note; choose the first statement from there on
-        const n = V.restore(), x = data.items.find((it) => it.page >= n) || data.items[0];
-        choose(x.at, null, 'start');
-      }
+    function fromAddress(how) {
+      let h = location.hash.slice(1);
+      try { h = decodeURIComponent(h); } catch (e) { /* read it as it stands */ }
+      const q = {};
+      h.split('&').forEach((p) => { const i = p.indexOf('='); if (i > 0) { q[p.slice(0, i)] = p.slice(i + 1); } });
+      if (q.at && choose(q.at, q.k || null, how)) { return true; }
+      if (h.indexOf('d-') === 0) { const kk = h.slice(2), x = data.items.find((it) => it.keys.indexOf(kk) >= 0); if (x) { choose(x.at, kk, how); return true; } }
+      return false;
     }
+    if (!fromAddress('load') && order.length) {           // resume where the reader left this note; choose the first statement from there on
+      const n = V.restore(), x = data.items.find((it) => it.page >= n) || data.items[0];
+      choose(x.at, null, 'start');
+    }
+    // a link to another statement of the same note changes only the fragment (another site's card, the back button):
+    // follow it; the page's own history.replaceState fires no hashchange, so this does not loop
+    window.addEventListener('hashchange', () => { fromAddress('link'); });
   }
 
   // ---------------------------------------------------------------- the pages of a note, drawn by PDF.js

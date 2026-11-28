@@ -1493,9 +1493,11 @@ is \m{\delta_{\gamma_i}}, {\leanfont tateTwist ℓ E O e} is \m{\fo(-e)}, {\lean
 \nt{$\Qb$, $\mathsf{c}$, $g^{\mathsf c}$, $g^{[b]}$}{an algebraic closure of~$\mathbb{Q}$; complex conjugation; \m{\mathsf{c}g\mathsf{c}}; $g$ or \m{(g^{\mathsf c})^{-1}}}
 \nt{$E$, $\GE{E}$, $f_E$}{a CM field as in the conventions; \m{\Gal(\Qb/E)}; its number of infinite places}
 \nt{$P$, $D$, $\ED{D}$, $\fD{D}$, $\Dg{i}{D}$, $\gD{D}$, $\lvl{D}$, $\Dr{D}$, $\tD{D}$, $\ordch{D}$}{admissible data $D$ for the parameters $P$ (Convention~0.1) and the numbers attached to it, as in the first note}
-\nt{$w$, $v$, $\fq$, $\fq_0$, $\cj{w}$, $\Nm(w)$, $\fP$, $\fP_w$, $G_{\fP}$, $I_{\fP}$, $\tau_{\fP}$, $\tau_w$}{places, norms, decomposition and inertia groups, tame generators; $w$ also an element of a finite set \m{\mathfrak{A}} of matrices in Section~\ref{s:ribet}}
+\nt{$w$, $v$, $\fq$, $\fq_0$, $\cj{w}$, $\Nm(w)$}{finite places, the conjugate, the norm; $w$ also an element of a finite set \m{\mathfrak{A}} of matrices in Section~\ref{s:ribet}}
+\nt{$\fP$, $\fP_w$, $G_{\fP}$, $I_{\fP}$, $\tau_{\fP}$, $\tau_w$}{places of~\m{\Qb}; the chosen one over~$w$; decomposition and inertia groups; tame generators}
 \nt{$\pd{E}{M}$, $\inab{S}$, $\cyc$, $\cyc_M$}{places containing~$M$; inertia above~$S$; cyclotomic characters}
-\nt{$\fo$, $\fo'$, $\varpi$, $\fo(-e)$, $\vl$, $v_\ell$, $\nlen$, $\len$}{coefficient rings, a uniformiser, Tate twists, valuations and lengths}
+\nt{$\fo$, $\fo'$, $\fo(-e)$}{coefficient rings and their Tate twists}
+\nt{$\varpi$, $\vl$, $v_\ell$, $\nlen$, $\len$}{a uniformiser; valuations and lengths}
 \nt{$A$, $A_0$, $A'$, $A_1$, $\Lambda$, $\Lambda_0$, $\mathbb{L}$, $\mathfrak{A}$, $B$, $v_A$}{rings, algebras, a module, the valuation of a discrete valuation ring}
 \nt{$\Gamma$, $\Gamma'$, $\Gamma_0$}{groups; a subset of a group in Definition~\ref{d:tricost} and Section~\ref{s:ribet}}
 \nt{$j$}{the homomorphism to~\m{\Gl} in Section~\ref{s:balanced}; $j$ also an index in Sections \ref{s:intro}, \ref{s:pencils} and~\ref{s:ribet}}
@@ -1521,7 +1523,8 @@ is \m{\delta_{\gamma_i}}, {\leanfont tateTwist ℓ E O e} is \m{\fo(-e)}, {\lean
 \nt{$O$}{in Section~\ref{s:notes} also the name that the formal text gives to the coefficient ring, written~$\fo$ here (not an auxiliary pair, Convention~0.7)}
 \nt{$\vartheta$}{a twist of the data (Convention~0.5); the letter stands in no formula of this note}
 \nt{$R$, $R'$, $u$, $\varrho$, $\varrho_i$, $\varrho_x$, $\varrho_y$, $\psi$, $\psi'$, $\chi$, $\xi_e$, $\mu_{k,t}$}{representations, lattices and characters ($\mathsf{n}$ a natural number); $\psi$ also an endomorphism of the module \m{\mathcal{M}} in Section~\ref{s:pencils}}
-\nt{$\HT$, $\HT_w$, $\Lambda_w$, $e_w$, $\mathcal{R}$, $\mathfrak{M}$}{types; the local lattice and chart at~$w$; a property; a multiset}
+\nt{$\HT$, $\HT_w$, $\Lambda_w$, $e_w$, $\mathcal{R}$}{types; the local lattice and chart at~$w$; a property}
+\nt{$\mathfrak{M}$}{a multiset}
 \nt{$l=(\fP,\gamma,\phi,h)$, $l_v$, $h_v$, $\gamma_v$, $\phi_v$, $\gamma_l$, $\phi_l$, $s_{v,i}$, $\mathbf{1}_i$, $\mathbf{1}_g$}{data at auxiliary primes; slopes; indicator vectors}
 \nt{$I$, $J$, $J_0$, $J_1$, $S$, $S_0$, $T$, $W$, $Q$, $P'$, $Q'$, $\Sigma$, $\mathcal{X}(T)$}{sets of places and index sets; bounds for the number of primes; the Selmer modules of Lemma~\ref{l:unseen}; $\mathsf{W}$ a neighbourhood, $T$ a list of residues, $Q$ a polynomial}
 \nt{$N$}{in the whole note also a finite set or a natural number (not a component of the data, Convention~0.3)}
@@ -1535,10 +1538,11 @@ is \m{\delta_{\gamma_i}}, {\leanfont tateTwist ℓ E O e} is \m{\fo(-e)}, {\lean
 \nt{$s$}{in Sections \ref{s:back}, \ref{s:mirror} and~\ref{s:pencils} also a scalar, an element of a ring (not the complex variable, Convention~0.2)}
 \nt{$\Phi_0$, $\Phi_1$, $\Phi$, $\Psi$, $\sigma'$, $\mathcal{M}$, $\bar v$, $Z$, $Z'$, $Z'[C]$}{linear maps and modules of §§\ref{s:pencils}, \ref{s:ribet}; the free module of the tilting lemma; reduction modulo~$\mathfrak{a}$; the $C$-torsion}
 \nt{$K$, $\GE{K}$, $\mathsf{X}$, $L_v$, $N'$, $U'$, $\mathsf{Y}(\Pi')$, $\Pi'$, $\iota'$, $v_i$, $\phi_i$, $\varpi'$, $T'$, $Z^1_v$, $\mathcal{R}_{G'}$, $G'$, $v'_j$, $\phi'_j$, $\delta_j$}{objects of Input~1: the field, the module, local conditions, the relaxed Selmer group, split places, relation families}
+\nt{$\mathsf{e}$}{an element of a ring (a constant)}
 \nt{$\mathfrak{m}$, $t'$, $\mathsf{D}_d$}{the ideal of the monomials not dividing \m{\prod_jX_j}; \m{\max(t,1)}; the polynomial \m{\mathsf{X}^{d}-1}}
 \nt{$f$}{in Sections \ref{s:intro}, \ref{s:pencils} and~\ref{s:ribet} also a function or an element of the algebra \m{\mathcal{S}} (not the number of infinite places, Convention~0.3)}
 \nt{$\mathcal{S}$, $\mathcal{J}$, $\varepsilon_j$, $\epsilon$, $\mathrm{pr}_1$, $\mathrm{ty}$, $\delta_v$, $o_v$, $\omega$, $k_0$, $q_e$, $s_0$, $B_0$, $B_e$, $\Gamma_e$, $M'$, $W'$, $F'$, $F''$, $a'$, $\eta'$, $\rho'$, $r_p$, $m_p$, $V$}{objects of §\ref{s:ribet}: subalgebra and submodule, polynomials, the bijection, maps, group-algebra elements, matrices}
-\nt{$\mathcal{N}$, $\mathcal{K}$, $\mathcal{V}$, $\mathcal{W}$, $\mathfrak{b}$, $\mathsf{e}$, $f'$, $d_4$, $r_j$, $v_j$, $L$, $\mathfrak{K}$, $\Lambda^{\mathfrak{s}}$}{modules of relations, ideals and constants; $L$ also a set of relations in Sections \ref{s:back}--\ref{s:pencils}, as in \m{\Ob{L}{B}} and \m{\Sel{\varrho}{S}{L}{B}}, or a Galois lattice in Section~\ref{s:back} and Section~\ref{s:balanced}, as in \m{\Zf(L)}, $\mathfrak{K}$ is also a property of polynomials in Section~\ref{s:balanced}}
+\nt{$\mathcal{N}$, $\mathcal{K}$, $\mathcal{V}$, $\mathcal{W}$, $\mathfrak{b}$, $f'$, $d_4$, $r_j$, $v_j$, $L$, $\mathfrak{K}$, $\Lambda^{\mathfrak{s}}$}{modules of relations, ideals and constants; $L$ also a set of relations in Sections \ref{s:back}--\ref{s:pencils}, as in \m{\Ob{L}{B}} and \m{\Sel{\varrho}{S}{L}{B}}, or a Galois lattice in Section~\ref{s:back} and Section~\ref{s:balanced}, as in \m{\Zf(L)}, $\mathfrak{K}$ is also a property of polynomials in Section~\ref{s:balanced}}
 \nt{$z^{+}$, $\delta(g)$, $\chi_x$, $\psi_x$, $\eta_e$}{the symmetrisation; \m{\cyc(g)^{-e}-1}; the algebra homomorphisms of the proof of Theorem~D}
 \nt{$\top$, $\mathbb{Q}/\mathbb{Z}$, $\mathrm{U}(1)$}{the trivial filter; the dualising group; the unitary group of rank one}
 \end{multicols}

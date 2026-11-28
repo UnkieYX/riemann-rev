@@ -283,7 +283,7 @@
    "id": "New.Exchange.CharacterLiftNorm:91:7",
    "binders": {
     "D": "$D$ admissible data",
-    "p": "$\\mathsf{p}$ be a family of complex numbers"
+    "p": "$\\mathfrak{G}$ be a family of complex numbers"
    }
   },
   {
@@ -312,8 +312,8 @@
    "binders": {
     "D": "$D$ data",
     "ϑ": "$\\vartheta$ a tame character",
-    "hy": "in the eigenpart of $\\sW_{j}(D)$ for $\\mathsf{p}$",
-    "p": "$\\mathsf{p}$ a family of complex numbers",
+    "hy": "in the eigenpart of $\\sW_{j}(D)$ for $\\mathfrak{G}$",
+    "p": "$\\mathfrak{G}$ a family of complex numbers",
     "y": "$y$ a form"
    }
   },
@@ -431,8 +431,8 @@
    "id": "New.Exchange.DeterminantVectors:59:7",
    "binders": {
     "h": "adapted at $1$ with signs",
-    "a": "coordinate vectors $\\mathsf{a}$ and $\\mathsf{u}$",
-    "u": "coordinate vectors $\\mathsf{a}$ and $\\mathsf{u}$",
+    "a": "coordinate vectors $\\mathfrak{R}$ and $\\mathsf{u}$",
+    "u": "coordinate vectors $\\mathfrak{R}$ and $\\mathsf{u}$",
     "D": "a splitting of $\\sW$ over $\\sW'$ along $\\br$",
     "t": "signs $\\mathsf{t}$"
    }

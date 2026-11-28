@@ -5,13 +5,13 @@
  "unit": "144",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "twisted-hecke-divisors.pdf",
- "pdf_sha256": "1bb9aa3eb76e343c119ac3cce859b71906acaf3ac57ab6c708e059ce187111b4",
+ "pdf_sha256": "70c24fac9c8cec36a4edf4bed26e3e5bb64ac26f8ec7b1ca37b462ba6ea22b30",
  "pages": 41,
  "items": [
   {
    "item": "t:1",
    "title": "Theorem 1",
-   "page": 2,
+   "page": 3,
    "dest": "section*.1",
    "declarations": [
     "rootlemma"
@@ -20,7 +20,7 @@
   {
    "item": "t:2",
    "title": "Theorem 2",
-   "page": 2,
+   "page": 3,
    "dest": "section*.2",
    "declarations": [
     "prodvol"
@@ -39,7 +39,7 @@
   {
    "item": "t:4",
    "title": "Theorem 4",
-   "page": 3,
+   "page": 4,
    "dest": "section*.4",
    "declarations": [
     "mapC",
@@ -58,7 +58,7 @@
   {
    "item": "d:T",
    "title": "Definition 2.1",
-   "page": 5,
+   "page": 6,
    "dest": "theorem.2.1",
    "declarations": [
     "TwD",
@@ -82,7 +82,7 @@
   {
    "item": "d:depth",
    "title": "Definition 2.4",
-   "page": 6,
+   "page": 7,
    "dest": "theorem.2.4",
    "declarations": [
     "dpi",
@@ -97,17 +97,6 @@
    "declarations": [
     "rootVar",
     "exw"
-   ]
-  },
-  {
-   "item": "d:filt",
-   "title": "Definition 2.7",
-   "page": 7,
-   "dest": "theorem.2.7",
-   "declarations": [
-    "IsRF",
-    "adic",
-    "gauss"
    ]
   },
   {
@@ -134,9 +123,20 @@
    ]
   },
   {
+   "item": "d:filt",
+   "title": "Definition 2.7",
+   "page": 8,
+   "dest": "theorem.2.7",
+   "declarations": [
+    "IsRF",
+    "adic",
+    "gauss"
+   ]
+  },
+  {
    "item": "d:frob",
    "title": "Definition 2.10",
-   "page": 8,
+   "page": 9,
    "dest": "theorem.2.10",
    "declarations": [
     "conjSubst",
@@ -149,7 +149,7 @@
   {
    "item": "d:sizes",
    "title": "Definition 2.9",
-   "page": 8,
+   "page": 9,
    "dest": "theorem.2.9",
    "declarations": [
     "HeckeSizes"
@@ -540,7 +540,7 @@
    "in_unit": true,
    "item": "d:frob",
    "where": "Definition 2.10",
-   "page": 8
+   "page": 9
   },
   {
    "key": "mapC",
@@ -555,7 +555,7 @@
    "in_unit": true,
    "item": "t:4",
    "where": "Theorem 4",
-   "page": 3
+   "page": 4
   },
   {
    "key": "zariski",
@@ -705,7 +705,7 @@
    "in_unit": true,
    "item": "d:sizes",
    "where": "Definition 2.9",
-   "page": 8
+   "page": 9
   },
   {
    "key": "dimex",
@@ -840,7 +840,7 @@
    "in_unit": true,
    "item": "t:4",
    "where": "Theorem 4",
-   "page": 3
+   "page": 4
   },
   {
    "key": "hecke",
@@ -870,7 +870,7 @@
    "in_unit": true,
    "item": "d:frob",
    "where": "Definition 2.10",
-   "page": 8
+   "page": 9
   },
   {
    "key": "frobOperator",
@@ -885,7 +885,7 @@
    "in_unit": true,
    "item": "d:frob",
    "where": "Definition 2.10",
-   "page": 8
+   "page": 9
   },
   {
    "key": "letterConj",
@@ -900,7 +900,7 @@
    "in_unit": true,
    "item": "d:frob",
    "where": "Definition 2.10",
-   "page": 8
+   "page": 9
   },
   {
    "key": "idxw",
@@ -915,7 +915,7 @@
    "in_unit": true,
    "item": "d:frob",
    "where": "Definition 2.10",
-   "page": 8
+   "page": 9
   },
   {
    "key": "frobmap",
@@ -1110,7 +1110,7 @@
    "in_unit": true,
    "item": "t:2",
    "where": "Theorem 2",
-   "page": 2
+   "page": 3
   },
   {
    "key": "stepanov",
@@ -1140,7 +1140,7 @@
    "in_unit": true,
    "item": "d:filt",
    "where": "Definition 2.7",
-   "page": 7
+   "page": 8
   },
   {
    "key": "adic",
@@ -1155,7 +1155,7 @@
    "in_unit": true,
    "item": "d:filt",
    "where": "Definition 2.7",
-   "page": 7
+   "page": 8
   },
   {
    "key": "gauss",
@@ -1170,7 +1170,7 @@
    "in_unit": true,
    "item": "d:filt",
    "where": "Definition 2.7",
-   "page": 7
+   "page": 8
   },
   {
    "key": "memadic",
@@ -1230,7 +1230,7 @@
    "in_unit": true,
    "item": "t:1",
    "where": "Theorem 1",
-   "page": 2
+   "page": 3
   },
   {
    "key": "twoBlock",
@@ -1260,7 +1260,7 @@
    "in_unit": true,
    "item": "d:T",
    "where": "Definition 2.1",
-   "page": 5
+   "page": 6
   },
   {
    "key": "PT",
@@ -1275,7 +1275,7 @@
    "in_unit": true,
    "item": "d:T",
    "where": "Definition 2.1",
-   "page": 5
+   "page": 6
   },
   {
    "key": "qT",
@@ -1290,7 +1290,7 @@
    "in_unit": true,
    "item": "d:T",
    "where": "Definition 2.1",
-   "page": 5
+   "page": 6
   },
   {
    "key": "Tmap",
@@ -1305,7 +1305,7 @@
    "in_unit": true,
    "item": "d:T",
    "where": "Definition 2.1",
-   "page": 5
+   "page": 6
   },
   {
    "key": "letterMatrix",
@@ -1365,7 +1365,7 @@
    "in_unit": true,
    "item": "d:depth",
    "where": "Definition 2.4",
-   "page": 6
+   "page": 7
   },
   {
    "key": "depth",
@@ -1380,7 +1380,7 @@
    "in_unit": true,
    "item": "d:depth",
    "where": "Definition 2.4",
-   "page": 6
+   "page": 7
   },
   {
    "key": "rootVar",

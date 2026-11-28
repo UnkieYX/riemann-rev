@@ -5,7 +5,7 @@
  "unit": "154",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "main-inequality.pdf",
- "pdf_sha256": "dd705c147d8d433b2a4f4229064f0288d3e4860ff5a191457ca7f124e3eda991",
+ "pdf_sha256": "4b1058d837a3d1298d2a39c780f18aa8e956ef3cbabc644f78edd63bff81c583",
  "pages": 19,
  "items": [
   {
@@ -86,18 +86,6 @@
    ]
   },
   {
-   "item": "d:derived",
-   "title": "Definition 2.4",
-   "page": 4,
-   "dest": "theorem.2.4",
-   "declarations": [
-    "aD",
-    "fD",
-    "tops",
-    "budget"
-   ]
-  },
-  {
    "item": "d:R",
    "title": "Definition 2.5",
    "page": 5,
@@ -106,6 +94,18 @@
     "lam",
     "entireL",
     "R"
+   ]
+  },
+  {
+   "item": "d:derived",
+   "title": "Definition 2.4",
+   "page": 5,
+   "dest": "theorem.2.4",
+   "declarations": [
+    "aD",
+    "fD",
+    "tops",
+    "budget"
    ]
   },
   {
@@ -523,7 +523,7 @@
    "in_unit": false,
    "item": "d:derived",
    "where": "Definition 2.4",
-   "page": 4
+   "page": 5
   },
   {
    "key": "fD",
@@ -538,7 +538,7 @@
    "in_unit": false,
    "item": "d:derived",
    "where": "Definition 2.4",
-   "page": 4
+   "page": 5
   },
   {
    "key": "tops",
@@ -553,7 +553,7 @@
    "in_unit": false,
    "item": "d:derived",
    "where": "Definition 2.4",
-   "page": 4
+   "page": 5
   },
   {
    "key": "budget",
@@ -568,7 +568,7 @@
    "in_unit": false,
    "item": "d:derived",
    "where": "Definition 2.4",
-   "page": 4
+   "page": 5
   },
   {
    "key": "lam",

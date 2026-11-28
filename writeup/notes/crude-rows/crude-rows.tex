@@ -276,7 +276,6 @@
 \cs{endPeriodmem}{Proposition~\ref{p:endmem}}
 \newcommand{\sR}{\mathsf{R}}
 \newcommand{\bn}{\mathbf{n}}
-\newcommand{\br}{\mathbf{r}}
 \newcommand{\sS}{\mathsf{S}}
 \newcommand{\sV}{\mathsf{V}}
 \newcommand{\sZ}{\mathsf{Z}}
@@ -288,7 +287,6 @@
 \newcommand{\sk}{\mathsf{k}}
 \newcommand{\sx}{\mathsf{x}}
 \newcommand{\su}{\mathsf{u}}
-\newcommand{\sq}{\mathsf{q}}
 \newcommand{\pp}{\mathsf{p}}
 \newcommand{\fp}{\mathfrak{p}}
 \newcommand{\fm}{\mathfrak{m}}
@@ -356,13 +354,13 @@ grid periods and of the maps along a path were compared with their Lean statemen
 declarations.}
 
 \sect{The statements}{s:intro}
-Let $P$ be parameters and $D$ admissible data, with scales $x(D)$, $x_1(D)$, $b(D)$ and number of lifts $m$. The forms of
+Let $P$ be parameters and $D$ admissible data, with scales $x(D)$, $x_1(D)$, $b(D)$ and number of lifts $m(D)$. The forms of
 \emph{principal level} on the first space $\sY_0(D)$ of the chain of lifts are the forms of the type of the rows
-fixed by the principal level at the chosen places; they contain the rows of the overview. For an $m$-fold twist
-$\vartheta$, $\Tlev{\vartheta}$ is the composite of the $m$ theta lifts from $\sY_0(D)$ to the definite space
-$\sY_m(D)$ on these forms, with values in algebraic forms, and $\Tall{1}$ the chain for the trivial twist.
+fixed by the principal level at the chosen places; they contain the rows of the overview. For an $m(D)$-fold twist
+$\vartheta$, $\Tlev{\vartheta}$ is the composite of the $m(D)$ theta lifts from $\sY_0(D)$ to the definite space
+$\sY_{m(D)}(D)$ on these forms, with values in algebraic forms, and $\Tall{1}$ the chain for the trivial twist.
 The statement $\Cost{D}{n}{\rc}$ (``$\rc$ costs $n$ squares'') is defined in the second note: for every fit family
-$\theta=(\theta_{\ell,\iota})$ of $m$-fold twists, indexed by all pairs of a prime $\ell$ and an isomorphism $\iota$
+$\theta=(\theta_{\ell,\iota})$ of $m(D)$-fold twists, indexed by all pairs of a prime $\ell$ and an isomorphism $\iota$
 of $\CC$ with an algebraic closure of the $\ell$-adic numbers, the family
 $(\ell,\iota)\mapsto|\rc(\theta_{\ell,\iota})/\rc(1)|^{-2}$ has height at most $n\cdot2\,t(D)\,x(D)^{999}$. For a prime
 $\ell$, $\CC_\ell$ is the completion of an algebraic closure of the $\ell$-adic numbers; a ring homomorphism
@@ -371,11 +369,11 @@ $\iota\colon\CC\to\CC_\ell$ is what the formal text calls an $\ell$-adic place, 
 every point).
 
 \statement{arith}{\phantomsection\label{t:1}\textbf{Theorem 1} (crude rows).\enspace \emph{Let $P$ be parameters and
-$D$ admissible data for $P$. There is a function $\rc$ from the $m$-fold twists of $D$ to the non-zero complex
-numbers such that $\Cost{D}{2m^2}{\rc}$ holds and such that the space of all forms of principal level on
+$D$ admissible data for $P$. There is a function $\rc$ from the $m(D)$-fold twists of $D$ to the non-zero complex
+numbers such that $\Cost{D}{2m(D)^2}{\rc}$ holds and such that the space of all forms of principal level on
 $\sY_0(D)$ is spanned by the forms $y$ with the following two properties:}
 \begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.3em,itemsep=1pt]
-\item \emph{for every $m$-fold twist $\vartheta$, every prime $\ell$ prime to $\Np Q(\vartheta)$ and every ring
+\item \emph{for every $m(D)$-fold twist $\vartheta$, every prime $\ell$ prime to $\Np Q(\vartheta)$ and every ring
 homomorphism $\iota\colon\CC\to\CC_\ell$ (every $\ell$-adic place): the form
 $(\rc(\vartheta)/\rc(1))\cdot\Tlev{\vartheta}(y)$ is $\iota$-integral;}
 \item \emph{for every automorphism $\sigma$ of $\CC$ and every point $\sg$: the squared Weyl norm
@@ -384,8 +382,8 @@ $(\rc(\vartheta)/\rc(1))\cdot\Tlev{\vartheta}(y)$ is $\iota$-integral;}
 \leanline{\lean{cruderows}}
 
 \statement{arith}{\phantomsection\label{t:2}\textbf{Theorem 2} (the climb).\enspace \emph{Let $P$ be parameters, $D$
-admissible data and $j\le m$ a natural number. Then $\HasRoute{D}{0}{j}{2j\cdot j}$ holds: there is a function
-$\mathrm{d}$ from the $m$-fold twists to the non-zero complex numbers with $\Cost{D}{2j^2}{\mathrm{d}}$ such that
+admissible data and $j\le m(D)$ a natural number. Then $\HasRoute{D}{0}{j}{2j\cdot j}$ holds: there is a function
+$\mathrm{d}$ from the $m(D)$-fold twists to the non-zero complex numbers with $\Cost{D}{2j^2}{\mathrm{d}}$ such that
 for every $n$ and every family $\cL$ of data with $\cL_\vartheta$ tidy of order $n$ on the path of stage $0$ for
 all $\vartheta$, there is a family $\cL'$ with $\cL'_\vartheta$ tidy of order $n+2j^2$ on the path of stage $j$ for
 all $\vartheta$, with this property: for every complex function $T$ of the triples $(\vartheta,F,F')$, if for
@@ -393,23 +391,23 @@ every real point $\sh$ the stage-$j$ periods of $\cL'$ at $\sh$ are a constant m
 point $\sh$ the stage-$0$ periods of $\cL$ at $\sh$ are a constant multiple of $T/\mathrm{d}(\vartheta)$.}
 
 \vspace{4pt}\phantomsection\label{t:2b}\textbf{Theorem 2$'$} (one step).\enspace \emph{Let $P$ be parameters, $D$
-admissible data and $j<m$ a natural number. Then $\HasRoute{D}{j}{j+1}{4j+2}$ holds.}}
+admissible data and $j<m(D)$ a natural number. Then $\HasRoute{D}{j}{j+1}{4j+2}$ holds.}}
 \leanline{\lean{gridPeriodclimb}\sep \lean{hasRoutesucc}}
 
 \statement{arith}{\phantomsection\label{t:3}\textbf{Theorem 3} (the period at the start sees every row).\enspace
 \emph{Let $P$ be parameters and $D$ admissible data. There are a family $\cL$ of data with
-$\IsTidy{4m}{\stagePath{0}}{\cL_\vartheta}$ for every $m$-fold twist $\vartheta$, a real point $\sh$, a complex number
-$\mathrm{a}$, and a linear map $\mathbf{r}$ from the forms of principal level $\pi_{\mathrm{gr}}$ on the large definite space
-$\sZ_{0,m}(D)$ to the forms of principal level on $\sY_0(D)$, surjective and independent of $\vartheta$, such that
-for every $m$-fold twist $\vartheta$, every form $F$ on $\sY_m(D)$ and every form $F'$ in the domain of
-$\mathbf{r}$}
-\[\mathrm{i}_D(\vartheta)\int_{[\U(\sY_m(D))]}F(\sx)\cdot\operatorname{ch}_{\vartheta}\bigl(\mathbf{r}(F')\bigr)(\sx)\,d\sx
+$\IsTidy{4m(D)}{\stagePath{0}}{\cL_\vartheta}$ for every $m(D)$-fold twist $\vartheta$, a real point $\sh$, a complex number
+$\mathrm{a}$, and a linear map $\mathbf{H}$ from the forms of principal level $\pi_{\mathrm{gr}}$ on the large definite space
+$\sZ_{0,m(D)}(D)$ to the forms of principal level on $\sY_0(D)$, surjective and independent of $\vartheta$, such that
+for every $m(D)$-fold twist $\vartheta$, every form $F$ on $\sY_{m(D)}(D)$ and every form $F'$ in the domain of
+$\mathbf{H}$}
+\[\mathrm{i}_D(\vartheta)\int_{[\U(\sY_{m(D)}(D))]}F(\sx)\cdot\operatorname{ch}_{\vartheta}\bigl(\mathbf{H}(F')\bigr)(\sx)\,d\sx
 =\mathrm{a}\cdot\gridPeriod{\cL}{(\vartheta,F,F')}{0}{\sh},\]
-\emph{where $\operatorname{ch}_{\vartheta}$ is the chain of the $m$ lifts for $\vartheta$, with values in functions on
-$\U(\sY_m(D))(\A)$, and $\mathrm{i}_D(\vartheta)$ is the index of the last level of the chain: the index, in the
-stabilizer of the integral lattice of $\sY_m(D)$, of the principal level of the modulus $\fm_D(\vartheta,1)$ (the
+\emph{where $\operatorname{ch}_{\vartheta}$ is the chain of the $m(D)$ lifts for $\vartheta$, with values in functions on
+$\U(\sY_{m(D)}(D))(\A)$, and $\mathrm{i}_D(\vartheta)$ is the index of the last level of the chain: the index, in the
+stabilizer of the integral lattice of $\sY_{m(D)}(D)$, of the principal level of the modulus $\fm_D(\vartheta,1)$ (the
 product of the chosen places and of the places of $Q(\vartheta)$), that is,
-$\mathrm{i}_D(\vartheta)=\#\GL_{\GridIndex{D}{\mathrm{false}}{0}{m}}\bigl(\cO_E/\fm_D(\vartheta,1)\bigr)=\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m)$.
+$\mathrm{i}_D(\vartheta)=\#\GL_{\GridIndex{D}{\mathrm{false}}{0}{m(D)}}\bigl(\cO_E/\fm_D(\vartheta,1)\bigr)=\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m(D))$.
 It is not the number $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$ that enters the period (Definition~\ref{d:paths}).}}
 \leanline{\lean{existsisTidyintegraleqgridPeriod}}
 
@@ -417,13 +415,13 @@ It is not the number $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$ that enters the per
 small).\enspace \emph{Let $P$ be parameters and $D$ admissible data.}
 
 \emph{\textup{(a)} There is a natural number $\mathrm{d}_{\mathrm{end}}\ne0$ with $\mathrm{d}_{\mathrm{end}}\le\exp(x(D)^{99}b(D)^2)$ such that for
-every $m$-fold twist $\vartheta$, every $n$, every datum $\cL_0$ with $\IsTidy{n}{\stagePath{m}}{\cL_0}$, every pair
+every $m(D)$-fold twist $\vartheta$, every $n$, every datum $\cL_0$ with $\IsTidy{n}{\stagePath{m(D)}}{\cL_0}$, every pair
 $y$ of forms with $\FixedByEndLevels{\vartheta}{y}$, and every prime $\ell$ with a homomorphism $\iota$ from $\CC$ to
 the completed algebraic closure of the $\ell$-adic numbers such that $\ell$ is prime to $\Np Q(\vartheta)$: if the
 values of the algebraic forms of the two members of $y$ are $\iota$-integral, then
 $\mathrm{d}_{\mathrm{end}}\cdot\finPeriod{\cL_0}{y}$ is $\iota$-integral.}
 
-\emph{\textup{(b)} Let $\cL_0$ be a datum for the trivial twist with $\IsTidy{4m+2m\cdot m}{\stagePath{m}}{\cL_0}$, let
+\emph{\textup{(b)} Let $\cL_0$ be a datum for the trivial twist with $\IsTidy{4m(D)+2m(D)\cdot m(D)}{\stagePath{m(D)}}{\cL_0}$, let
 $y$ be a pair of forms with $\FixedByEndLevels{1}{y}$, $\sigma$ an automorphism of $\CC$, and $B_0$ a real
 function of the two grids such that the squared Weyl norms of the $\sigma$-conjugates of the values of the
 algebraic form of the member of $y$ in the grid $o$ are at most $B_0(o)$. Then}
@@ -440,22 +438,22 @@ algebraic form of the member of $y$ in the grid $o$ are at most $B_0(o)$. Then}
 \draw[->,arith,line width=0.7pt] (p01) -- (p11);
 \draw[->,ana,line width=0.7pt] (p03) to[bend left=18] (p02);
 \draw[->,ana,line width=0.7pt] (p02) -- (p12); \draw[->,ana,line width=0.7pt] (p12) -- (p22);
-\node[lb,left] at (0,3) {$(0,m)$}; \node[lb,left] at (0,0) {$(0,0)$}; \node[lb,below] at (3,0) {$(m,0)$};
-\node[lb,right] at (3,3) {$(m,m)$};
+\node[lb,left] at (0,3) {$(0,m(D))$}; \node[lb,left] at (0,0) {$(0,0)$}; \node[lb,below] at (3,0) {$(m(D),0)$};
+\node[lb,right] at (3,3) {$(m(D),m(D))$};
 \node[lb,right] at (4.2,2.3) {\textcolor{arith}{stage 1}: descend to $(0,1)$, lift to $(1,1)$};
 \node[lb,right] at (4.2,1.5) {\textcolor{ana}{stage 2}: descend to $(0,2)$, lift to $(2,2)$};
 \node[lb,right] at (4.2,0.7) {first index $j$ to the right, second index $n$ upwards};
 \end{tikzpicture}
 \end{center}
 \vspace{-4pt}
-{\fontsize{8.9}{12}\selectfont\color{inksoft}\noindent One of the two grids, for $m=3$. A form at the node $(0,m)$
+{\fontsize{8.9}{12}\selectfont\color{inksoft}\noindent One of the two grids, for $m(D)=3$. A form at the node $(0,m(D))$
 is carried along the path of stage $j$ to the diagonal node $(j,j)$; the period pairs the results in the two grids.
-At stage $0$ the path consists of $m$ descents, at stage $m$ of $m$ lifts along the top row.\par}
+At stage $0$ the path consists of $m(D)$ descents, at stage $m(D)$ of $m(D)$ lifts along the top row.\par}
 
 \sect{The setting}{s:setting}
 \begin{conventions}\phantomsection\label{c:conventions}
 The natural numbers are $0,1,2,\dots$. The letters of the handout keep their meaning: $P$ are parameters, $D$
-admissible data (Convention~0.1), with scales $x(D)$, $x_1(D)$, $b(D)$, number of lifts $m$, rank of the rows $r(D)$, step $t(D)$; $\vartheta$
+admissible data (Convention~0.1), with scales $x(D)$, $x_1(D)$, $b(D)$, number of lifts $m(D)$, rank of the rows $r(D)$, step $t(D)$; $\vartheta$
 is a tame character or a twist of $D$, $\tau$ an infinite place, $\sigma$ an automorphism of $\CC$, $\ell$ a prime,
 $\iota$ an isomorphism of $\CC$ with an algebraic closure of the $\ell$-adic numbers and $\iota$ a ring homomorphism from
 $\CC$ to the completion of that closure. As in the other notes of the unit, finite index sets are bold,
@@ -478,10 +476,10 @@ squared absolute value is a product of $L$-values; one square of lifts and desce
 and the triangle of the data, with its orders $\mathrm{ord}_{D,o}(\vartheta,n)$; $L$-value data $\fl$ and their
 auxiliary pairs; pairs $\pp$ of the data with character $\omega_{\pp}$ and point $e_{\pp}$; standard data and
 admissible combinations. From other units: the index set of the rows, with $r(D)$ elements, numbered; the weights
-$w_{D,j}(\tau)$ of the lifts and the parameter of the rows; the chosen places and the integer $\bar\pi_g$ of the
+$w_{D,j}(\tau)$ of the lifts and the parameter of the rows; the chosen places and the integer $\bar\pi_g(D)$ of the
 data, with a non-zero exponent $b_1(D)$; theta lifts $\up{}{}$ and descents $\dn{}{}$ between the forms at
 two neighbouring nodes of a grid, attached to a matrix modulo the modulus of the grid (unit 141); the level of a
-node and its index; the untwisted and twisted descents from the node $(0,m)$ to the node $(0,n)$ along a grid
+node and its index; the untwisted and twisted descents from the node $(0,m(D))$ to the node $(0,n)$ along a grid
 (unit 141); algebraic forms on definite spaces, their gauges and norms; theta kernels between definite spaces
 and chains of them (unit 134). The values of an algebraic form are coordinate vectors $\xi$ of the representation
 of its weight in the basis of products of minors, and the \kw{squared Weyl norm} of such a vector is
@@ -554,8 +552,8 @@ the product over the infinite places of the chosen joint harmonics for these wei
 nodes (negated or not) and their signs.
 \item $\gridDiagEquiv{D}{j}$ is a bijection from the index set of $\sV_{j,j}(D)$ plus one point to the index set
 of the diagonal node $(j,j)$ of the grid true that keeps the signs, the extra point having the sign
-$(-1)^{\min(j,m)}$; it is the identity for $j=0$.
-\item The \kw{generator of the grid} is $\pi_{\mathrm{gr}}=\bar\pi_g^{\,b_1(D)}$. For an $m$-fold twist $\vartheta$,
+$(-1)^{\min(j,m(D))}$; it is the identity for $j=0$.
+\item The \kw{generator of the grid} is $\pi_{\mathrm{gr}}=\bar\pi_g(D)^{\,b_1(D)}$. For an $m(D)$-fold twist $\vartheta$,
 $\gridModulus{\vartheta}$ is the modulus that is the product of the chosen places to the power $b_1(D)$ times
 $Q(\vartheta)$; $\triangleModulus{o}{\vartheta}$ is the product of the chosen places times $Q(\vartheta)$ if $o$
 is false, and the product of the chosen places to the power $b_1(D)$ if $o$ is true; and
@@ -566,27 +564,27 @@ $\triangleModulus{o}{\vartheta}$.
 \leanline{\lean{GridIndex}\sep \lean{gridNumber}\sep \lean{gridBlockEquiv}\sep \lean{gridSigns}\sep
 \lean{gridParam}\sep \lean{signsY}\sep \lean{paramY}\sep \lean{gridWeight}\sep \lean{gridHarmonic}\sep
 \lean{gridDiagEquiv}\sep \lean{gridLevelGen}\sep \lean{gridModulus}\sep \lean{triangleModulus}\sep
-\lean{reduceToTriangle}\sep two instances record that the powers of $\bar\pi_g$ and $b_1(D)$ are non-zero:
+\lean{reduceToTriangle}\sep two instances record that the powers of $\bar\pi_g(D)$ and $b_1(D)$ are non-zero:
 \lean{instFactNeRingOfIntegersEHPowGbOfNat}, \lean{instNeZeroNatB}}
 
 \subhead{Small facts on the grids.} They are single steps or computations in the formal text, and are used
 inside the proofs below. The sign function of the base indices has a closed form; the index set of a node has
-$r(D)+[o]+j(t(D)+[o])+n(t(D)-[o])$ elements, at most twice the rank of $\sY_m(D)$ when $j,n\le m$, and its parity is
+$r(D)+[o]+j(t(D)+[o])+n(t(D)-[o])$ elements, at most twice the rank of $\sY_{m(D)}(D)$ when $j,n\le m(D)$, and its parity is
 even in the grid true and that of $j+n+1$ in the grid false; with offset $0$ the node $(j,n)$ has
-$\lfloor(m-n+[o])/2\rfloor$ negative signs (a count written first as a sum), none if $m\le n$; the signs of
+$\lfloor(m(D)-n+[o])/2\rfloor$ negative signs (a count written first as a sum), none if $m(D)\le n$; the signs of
 the node $(0,0)$ of the grid true are those of $\sY_0(D)$ followed by $+1$, and those of the diagonal nodes
 correspond through $\gridDiagEquiv{D}{j}$; the weights of the lifts increase by at least the gap of the data from
 one index to the next, and by twice the gap further on; the parameter of a node has that gap, provided the offset
-is $0$ or $j=0$; its entries are at most $\lceil20b(D)\rceil$ in absolute value for $j,n\le m$; and at the node
-$(m,m)$ the negated parameter of the grid true interlaces the parameter of the grid false. For the weights of
+is $0$ or $j=0$; its entries are at most $\lceil20b(D)\rceil$ in absolute value for $j,n\le m(D)$; and at the node
+$(m(D),m(D))$ the negated parameter of the grid true interlaces the parameter of the grid false. For the weights of
 $\sW_{j}(D)$: three size comparisons of the data; the order of Definition~\ref{d:wts} puts the positive vectors
 first and is compatible with the parameter. For the moduli: the places of the moduli of the data are the chosen
-places and those of $Q(\vartheta)$; for a lift index $j$ ($1\le j\le m$), the $j$-th power of the basic character times a twist is tame for them; the modulus of the
-grid for the trivial twist is generated by $\pi_{\mathrm{gr}}$, which is divisible by $\bar\pi_g$; the trivial twist has the
+places and those of $Q(\vartheta)$; for a lift index $j$ ($1\le j\le m(D)$), the $j$-th power of the basic character times a twist is tame for them; the modulus of the
+grid for the trivial twist is generated by $\pi_{\mathrm{gr}}$, which is divisible by $\bar\pi_g(D)$; the trivial twist has the
 trivial character and an empty set of places. For tuples: the product of edge characters is multiplicative in the
 family; the maps of Definition~\ref{d:paths} depend only on the matrices on their edges; the number of matrices
-on an edge between nodes with indices at most $m$ is at most the tuple bound; the end nodes have at most twice
-the rank of $\sY_m(D)$ indices, and their weights and exponents are bounded in terms of $b_1(D)\,r(D)^4$ and
+on an edge between nodes with indices at most $m(D)$ is at most the tuple bound; the end nodes have at most twice
+the rank of $\sY_{m(D)}(D)$ indices, and their weights and exponents are bounded in terms of $b_1(D)\,r(D)^4$ and
 $\lceil20b(D)\rceil$.
 \leanline{\lean{entrySigneq}\sep \lean{cardgridIndex}\sep \lean{cardgridIndexle}\sep \lean{cardgridIndexmodtwo}\sep
 \lean{cardneggridSigns}\sep \lean{cardneggridSignseqsum}\sep \lean{gridSignseqone}\sep \lean{gridSignszero}\sep
@@ -602,11 +600,11 @@ Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
 \item Let $\mathrm{d}$ be a flag (a direction), $o$ a flag, $n'$, $j$, $n$ natural numbers, and let
 $(o',j',j_1,n_1)$ be $(o,j,j+1,n)$ if $\mathrm{d}$ is true and $(\lnot o,n+n',j,n+1)$ if it is false. Suppose
-$j_1\le m$, $n_1\le m$, and $n'=0$ or $j_1=0$. Then the parameters of the nodes $(j,n)$ and $(j_1,n_1)$ of the grid
+$j_1\le m(D)$, $n_1\le m(D)$, and $n'=0$ or $j_1=0$. Then the parameters of the nodes $(j,n)$ and $(j_1,n_1)$ of the grid
 $o$ with offset $n'$, both negated if $\mathrm{d}$ is true, correspond for the weights
 $\gridWeight{D}{o'}{j'}{\GridIndex{D}{o}{j}{n}}{\tau}$ and
 $\gridWeight{D}{o'}{j'}{\GridIndex{D}{o}{j_1}{n_1}}{\tau}$ and the signs of the two nodes: the step is an edge.
-\item Let $o$ be a flag and $j$, $n$ natural numbers with $j+n<m$. For the complementary weights
+\item Let $o$ be a flag and $j$, $n$ natural numbers with $j+n<m(D)$. For the complementary weights
 $|\GridIndex{D}{o}{0}{n}|-\gridWeight{D}{\lnot o}{j}{\GridIndex{D}{o}{0}{n}}{\tau}$, the negated parameters of the
 nodes $(0,n)$ with offset $j+1$ and $(0,n+1)$ with offset $j$ correspond, and so do those of $(0,n+1)$ with
 offset $j$ and $(0,n)$ with offset $j+1$.
@@ -624,9 +622,9 @@ Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
 \item For a tame character $\vartheta$ and a natural number $n$, $\pow{\vartheta}{n}$ is the tame character with
 the same set $Q(\vartheta)$ and the $n$-th power of the tame part.
-\item $\MFoldTwist{D}$ is the set of the \kw{$m$-fold twists}: the twists $\vartheta$ whose local tame parts
-satisfy $(\vartheta^{\mathrm{t}}_{\fp})^{n}\ne1$ for every $\fp\in Q(\vartheta)$ and every $1\le n\le m$. The trivial twist $1$
-is one, and an $m$-fold twist is read as a twist. For a lift index $n$, $\powTwist{\vartheta}{n}$ is the power
+\item $\MFoldTwist{D}$ is the set of the \kw{$m(D)$-fold twists}: the twists $\vartheta$ whose local tame parts
+satisfy $(\vartheta^{\mathrm{t}}_{\fp})^{n}\ne1$ for every $\fp\in Q(\vartheta)$ and every $1\le n\le m(D)$. The trivial twist $1$
+is one, and an $m(D)$-fold twist is read as a twist. For a lift index $n$, $\powTwist{\vartheta}{n}$ is the power
 $\pow{\vartheta}{n}$ as a twist.
 \item For a tame character $\vartheta$ and a natural number $j$, $\chainChar{D}{\vartheta}{j}$ is the character of
 $\U(1)(\A)$ of the lift number $j$ of a chain, the basic character of that lift times $\pow{\vartheta}{j}$.
@@ -641,7 +639,7 @@ its conjugates in the numerator.
 \end{enumerate}
 \end{definition}
 \leanline{\lean{pow}\sep \lean{MFoldTwist}\sep \lean{powTwist}\sep \lean{chainChar}\sep \lean{ratio}\sep the set
-of pairs is finite, the trivial twist and the reading of an $m$-fold twist as a twist are instances:
+of pairs is finite, the trivial twist and the reading of an $m(D)$-fold twist as a twist are instances:
 \lean{finitepair}, \lean{instOneTws}, \lean{instCoeTwsTwist}}
 
 \begin{definition}[weights on the spaces $\sW_{j}(D)$]\label{d:wts}
@@ -693,26 +691,26 @@ A \kw{node} is a triple $(o,j,n)$ of a flag and two natural numbers; it stands f
 $o$, with its index set and its space of forms. An \kw{edge} is an ordered pair of nodes.
 
 \begin{definition}[tuples and data]\label{d:tuples}
-Let $P$ be parameters, $D$ admissible data and $\vartheta$ an $m$-fold twist; let $\sR_\vartheta$ be the residue
+Let $P$ be parameters, $D$ admissible data and $\vartheta$ an $m(D)$-fold twist; let $\sR_\vartheta$ be the residue
 ring of $\gridModulus{\vartheta}$.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
 \item $\EdgeTuple{\vartheta}$ is the set of \kw{tuples}: a tuple $\sS$ assigns to every edge $(\mathbf{p},\mathbf{p}')$ a
 matrix over $\sR_\vartheta$ with columns indexed by the index set of $\mathbf{p}$ and rows by that of $\mathbf{p}'$.
 $\GridDatum{\vartheta}$ is the space of \kw{data}: the linear functionals on the complex functions of tuples.
-\item For nodes $\mathbf{p}$, $\sq$: $\IsMuEdge{\mathbf{p}}{\sq}$ holds if $\mathbf{p}$ lies in the grid true exactly when the first
-indices of $\mathbf{p}$ and $\sq$ differ; these are the edges whose character carries the twist. For an edge
-$\mathsf{b}=(\mathbf{p},\mathbf{p}')$, $\edgeChar{\vartheta}{\mathsf{b}}$ is the multiplicative character of $\sR_\vartheta$ made
-from the tame part of the character of the lift along $\mathsf{b}$, twisted if $\mathsf{b}$ carries the twist.
+\item For nodes $\mathbf{p}$, $\mathbf{p}'$: $\IsMuEdge{\mathbf{p}}{\mathbf{p}'}$ holds if $\mathbf{p}$ lies in the grid true exactly when the first
+indices of $\mathbf{p}$ and $\mathbf{p}'$ differ; these are the edges whose character carries the twist. For an edge
+$\mathbf{l}=(\mathbf{p},\mathbf{p}')$, $\edgeChar{\vartheta}{\mathbf{l}}$ is the multiplicative character of $\sR_\vartheta$ made
+from the tame part of the character of the lift along $\mathbf{l}$, twisted if $\mathbf{l}$ carries the twist.
 \item For a family $\sg$ of invertible matrices over $\sR_\vartheta$, one at each node: $\IsAdmissibleFamily{\sg}$
-holds if for both grids the value of $\sg$ at the node $(0,m)$ lies in the level of that node, and for every
+holds if for both grids the value of $\sg$ at the node $(0,m(D))$ lies in the level of that node, and for every
 $j$ the value at the diagonal node $(j,j)$ of the grid true is the block extension by $1$, through
 $\gridDiagEquiv{D}{j}$, of the value at $(j,j)$ of the grid false. For a tuple $\sS$ and an edge
-$\mathsf{b}=(\mathbf{p},\mathbf{p}')$, $\tupleAction{\sg}{\sS}{\mathsf{b}}=\sg(\mathbf{p}')^{-1}\,\sS(\mathsf{b})\,\sg(\mathbf{p})$; and for a
+$\mathbf{l}=(\mathbf{p},\mathbf{p}')$, $\tupleAction{\sg}{\sS}{\mathbf{l}}=\sg(\mathbf{p}')^{-1}\,\sS(\mathbf{l})\,\sg(\mathbf{p})$; and for a
 finite set $\cE$ of edges,
-$\edgeCharProd{\sg}{\cE}=\prod_{\mathsf{b}=(\mathbf{p},\mathbf{p}')\in\cE}\edgeChar{\vartheta}{\mathsf{b}}(\det\sg(\mathbf{p}')/\det\sg(\mathbf{p}))$.
-\item $\tupleBound{\vartheta}=(\#\sR_\vartheta)^{(2\operatorname{rk}\sY_m(D))^2}$. For a tuple $\sS$ and a finite
-set $\cE$ of edges, $\LeftInvOnMuEdges{\sS}{\cE}$ holds if $\sS(\mathsf{b})$ has a left inverse for every edge
-$\mathsf{b}\in\cE$ that carries the twist.
+$\edgeCharProd{\sg}{\cE}=\prod_{\mathbf{l}=(\mathbf{p},\mathbf{p}')\in\cE}\edgeChar{\vartheta}{\mathbf{l}}(\det\sg(\mathbf{p}')/\det\sg(\mathbf{p}))$.
+\item $\tupleBound{\vartheta}=(\#\sR_\vartheta)^{(2\operatorname{rk}\sY_{m(D)}(D))^2}$. For a tuple $\sS$ and a finite
+set $\cE$ of edges, $\LeftInvOnMuEdges{\sS}{\cE}$ holds if $\sS(\mathbf{l})$ has a left inverse for every edge
+$\mathbf{l}\in\cE$ that carries the twist.
 \item For a natural number $n$, a finite set $\cE$ of edges and a datum $\cL_0$: $\IsShortSum{n}{\cE}{\cL_0}$
 holds if $\cL_0(G)=\sum_{\mathsf{x}\in\mathcal{W}}\rc_{\mathsf{x}}\,G(\sS_{\mathsf{x}})$ for all functions $G$ of
 tuples, with a finite set $\mathcal{W}$ of at most $\tupleBound{\vartheta}^{n}$ elements, tuples
@@ -726,7 +724,7 @@ holds and
 $\cL_0\bigl(\sS\mapsto G(\tupleAction{\sg}{\sS}{\cdot})\bigr)=\edgeCharProd{\sg}{\cE}\cdot\cL_0(G)$ for every
 family $\sg$ with $\IsAdmissibleFamily{\sg}$ and every $G$. $\IsLevelTidy{n}{\cE}{\cL_0}$ holds if
 $\IsShortSum{n}{\cE}{\cL_0}$ holds and the same identity holds for every family $\sg$ whose values at the nodes
-$(0,j)$, $j\le m$, of both grids lie in the levels of these nodes.
+$(0,j)$, $j\le m(D)$, of both grids lie in the levels of these nodes.
 \end{enumerate}
 \end{definition}
 \leanline{\lean{EdgeTuple}\sep \lean{GridDatum}\sep \lean{IsMuEdge}\sep \lean{edgeChar}\sep
@@ -734,41 +732,41 @@ $(0,j)$, $j\le m$, of both grids lie in the levels of these nodes.
 \lean{LeftInvOnMuEdges}\sep \lean{IsShortSum}\sep \lean{bind}\sep \lean{IsTidy}\sep \lean{IsLevelTidy}}
 
 \begin{definition}[paths, the maps along them, and periods]\label{d:paths}
-Let $P$ be parameters, $D$ admissible data and $\vartheta$ an $m$-fold twist.
+Let $P$ be parameters, $D$ admissible data and $\vartheta$ an $m(D)$-fold twist.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
 \item For a flag $o$ and natural numbers $j$, $n$: $\verticalEdge{o}{j}{n}$ is the edge from $(o,j,n)$ to
 $(o,j,n+1)$ and $\rowEdge{o}{j}{n}$ the edge from $(o,j,n)$ to $(o,j+1,n)$. $\legEdges{o}{n}$ is the set of the
-edges $\verticalEdge{o}{0}{n'}$ with $n\le n'<m$; $\gridPath{o}{j}{n}$ is the union of $\legEdges{o}{n}$ and of the
+edges $\verticalEdge{o}{0}{n'}$ with $n\le n'<m(D)$; $\gridPath{o}{j}{n}$ is the union of $\legEdges{o}{n}$ and of the
 edges $\rowEdge{o}{j'}{n}$ with $j'<j$; and
 $\stagePath{n}=\gridPath{\mathrm{false}}{n}{n}\cup\gridPath{\mathrm{true}}{n}{n}$ is the \kw{path of stage $n$}.
-\item For a tuple $\sS$, a flag $o$, a natural number $n$ and a form $F$ at the node $(0,m)$ of the grid $o$:
+\item For a tuple $\sS$, a flag $o$, a natural number $n$ and a form $F$ at the node $(0,m(D))$ of the grid $o$:
 $\legDescents{\sS}{o}{n}{F}$ is the form at $(0,n)$ obtained from $F$ by the descents along the edges
-$\verticalEdge{o}{0}{n'}$, $n'=m-1,\dots,n$, each with the matrix that $\sS$ puts on its edge (it is $F$ for $n=m$
-and $0$ for $n>m$).
+$\verticalEdge{o}{0}{n'}$, $n'=m(D)-1,\dots,n$, each with the matrix that $\sS$ puts on its edge (it is $F$ for $n=m(D)$
+and $0$ for $n>m(D)$).
 \item For natural numbers $j$, $n$: $\gridPathMap{\sS}{o}{j}{n}{F}$ is the form at $(j,n)$ obtained from
 $\legDescents{\sS}{o}{n}{F}$ by the lifts along the edges $\rowEdge{o}{j'}{n}$, $j'=0,\dots,j-1$, with the matrices
 of $\sS$. Both maps are linear in $F$.
-\item For an $m$-fold twist $\vartheta_1$, a natural number $j\le m$ and a real point $\sh$,
+\item For an $m(D)$-fold twist $\vartheta_1$, a natural number $j\le m(D)$ and a real point $\sh$,
 $\diagonalPeriodForm{\vartheta_1}{j}{\sh}$ is the bilinear form on the forms at the diagonal nodes $(j,j)$ of the
 two grids
 \[\diagonalPeriodForm{\vartheta_1}{j}{\sh}(y,y')=\int_{[\U(\sV_{j,j}(D))]}y(\sx)\,y'\bigl((\sx\oplus\su^{\,j})\,\sh\bigr)\,d\sx,\]
 where $\sx\oplus\su^{\,j}$ is read in the group of the grid true through $\gridDiagEquiv{D}{j}$ and $\su$ is the
 scalar of norm one attached to $\gridModulus{\vartheta_1}$. In the formal definition the second argument is the
-proof of $j\le m$.
-\item For a family $\cL$ of data ($\cL_\vartheta\in\GridDatum{\vartheta}$ for every $m$-fold twist), a triple
-$(\vartheta,F,F')$ of an $m$-fold twist and forms at the nodes $(0,m)$ of the grids false and true, a natural
-number $j\le m$ and a real point $\sh$, the \kw{period of stage $j$} is
+proof of $j\le m(D)$.
+\item For a family $\cL$ of data ($\cL_\vartheta\in\GridDatum{\vartheta}$ for every $m(D)$-fold twist), a triple
+$(\vartheta,F,F')$ of an $m(D)$-fold twist and forms at the nodes $(0,m(D))$ of the grids false and true, a natural
+number $j\le m(D)$ and a real point $\sh$, the \kw{period of stage $j$} is
 \begin{multline*}
 \gridPeriod{\cL}{(\vartheta,F,F')}{j}{\sh}\\
 =\cL_\vartheta\Bigl(\sS\mapsto
 \diagonalPeriodForm{\vartheta}{j}{\sh}\bigl(\gridPathMap{\sS}{\mathrm{false}}{j}{j}{\mathrm{i}^{\mathrm{gr}}_D(\vartheta)F},\ \gridPathMap{\sS}{\mathrm{true}}{j}{j}{F'}\bigr)\Bigr),
 \end{multline*}
-where $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)=\mathrm{i}^{\mathrm{gr}}_{D,m}(\vartheta)$ and, for a natural number $n$,
+where $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)=\mathrm{i}^{\mathrm{gr}}_{D,m(D)}(\vartheta)$ and, for a natural number $n$,
 \[\mathrm{i}^{\mathrm{gr}}_{D,n}(\vartheta)=\#\GL_{\GridIndex{D}{\mathrm{false}}{0}{n}}\bigl(\cO_E/\gridModulus{\vartheta}\bigr)\]
 is the index of the level of the node $(0,n)$ of the grid false; this level is the trivial subgroup of the
 invertible matrices over the residue ring of $\gridModulus{\vartheta}$. The modulus $\gridModulus{\vartheta}$ has
 the exponent $b_1(D)$ at the chosen places, so $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$ is in general not the number
-$\mathrm{i}_D(\vartheta)=\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m)$ of Theorem~3, which belongs to the modulus
+$\mathrm{i}_D(\vartheta)=\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m(D))$ of Theorem~3, which belongs to the modulus
 $\fm_D(\vartheta,1)$; the two are related by Lemma~\ref{l:order}.
 \end{enumerate}
 \end{definition}
@@ -776,8 +774,8 @@ $\fm_D(\vartheta,1)$; the two are related by Lemma~\ref{l:order}.
 \lean{legDescents}\sep \lean{gridPathMap}\sep \lean{diagonalPeriodForm}\sep \lean{gridPeriod}}
 
 \begin{definition}[routes]\label{d:route}
-Let $P$ be parameters, $D$ admissible data, $j\le m$ and $j'\le m$ natural numbers and $e$ a natural number.
-$\HasRoute{D}{j}{j'}{e}$ holds if there is a function $\mathrm{d}$ from the $m$-fold twists to the non-zero
+Let $P$ be parameters, $D$ admissible data, $j\le m(D)$ and $j'\le m(D)$ natural numbers and $e$ a natural number.
+$\HasRoute{D}{j}{j'}{e}$ holds if there is a function $\mathrm{d}$ from the $m(D)$-fold twists to the non-zero
 complex numbers with $\Cost{D}{e}{\mathrm{d}}$ such that for every $n$ and every family $\cL$ of data with
 $\IsTidy{n}{\stagePath{j}}{\cL_\vartheta}$ for all $\vartheta$ there is a family $\cL'$ with
 $\IsTidy{n+e}{\stagePath{j'}}{\cL'_\vartheta}$ for all $\vartheta$ and with the following property. For every complex
@@ -785,12 +783,12 @@ function $T$ of the triples: if for every real point $\sh$ there is a constant $
 $\gridPeriod{\cL'}{(\vartheta,F,F')}{j'}{\sh}=\mathrm{b}\cdot T(\vartheta,F,F')$ for all triples, then for every
 real point $\sh$ there is a constant $\mathrm{b}$ with
 $\gridPeriod{\cL}{(\vartheta,F,F')}{j}{\sh}=\mathrm{b}\cdot T(\vartheta,F,F')/\mathrm{d}(\vartheta)$ for all triples.
-In the formal definition the second and third arguments are the proofs of $j\le m$ and $j'\le m$.
+In the formal definition the second and third arguments are the proofs of $j\le m(D)$ and $j'\le m(D)$.
 \end{definition}
 \leanline{\lean{HasRoute}}
 
 \begin{lemma}[binding keeps short sums short]\label{l:bind}
-Let $P$, $D$ and an $m$-fold twist $\vartheta$ be given, $n$ and $e$ natural numbers, $\cE$ and $\cE'$ finite
+Let $P$, $D$ and an $m(D)$-fold twist $\vartheta$ be given, $n$ and $e$ natural numbers, $\cE$ and $\cE'$ finite
 sets of edges, $\mathcal{X}$ a finite set, $\mathrm{k}$ and $\mathrm{t}$ weights and tuples as in
 Definition~\ref{d:tuples}\,\textup{(f)}, and $\cL_0$ a datum. Suppose that
 $\#\mathcal{X}\le\tupleBound{\vartheta}^{e}$, and that for all $\sS$ and $\mathsf{x}$ with
@@ -807,36 +805,36 @@ $\tupleBound{\vartheta}^{n}\cdot\tupleBound{\vartheta}^{e}$.
 
 \sect{Crossing the grid}{s:cross}
 \begin{proposition}[crossing a square]\label{p:move}
-Let $P$, $D$, an $m$-fold twist $\vartheta$, a flag $o$, natural numbers $j$, $n'$, $n$, a finite set $\cE$ of
-edges and a datum $\cL_0$ be given. Let $\mathbf{p}$, $\mathsf{v}$, $\mathsf{Q}$, $\mathsf{U}$, $\mathsf{R}$ and
-$\mathsf{r}$ be nodes, $\mathcal{I}_0$ a finite index set and $\mathcal{J}$ a set; let $\mathsf{e}_1$ be a
-bijection from $\GridIndex{D}{o}{j}{n'}$ to the index set of $\mathsf{U}$, $\mathsf{e}_2$ a bijection from the
-index set of $\mathbf{p}$ plus $\mathcal{I}_0$ to that of $\mathsf{Q}$, and $\mathsf{e}_3$ a bijection from the index
-set of $\mathsf{r}$ plus $\mathcal{I}_0$ to that of $\mathsf{R}$; let $\mathrm{e}_{\sR}$ be an additive character
+Let $P$, $D$, an $m(D)$-fold twist $\vartheta$, a flag $o$, natural numbers $j$, $n'$, $n$, a finite set $\cE$ of
+edges and a datum $\cL_0$ be given. Let $\mathbf{p}$, $\mathbf{V}$, $\mathbf{Q}$, $\mathbf{U}$, $\mathbf{G}$ and
+$\mathbf{q}$ be nodes, $\mathcal{I}_0$ a finite index set and $\mathcal{J}$ a set; let $\mathsf{e}_1$ be a
+bijection from $\GridIndex{D}{o}{j}{n'}$ to the index set of $\mathbf{U}$, $\mathsf{e}_2$ a bijection from the
+index set of $\mathbf{p}$ plus $\mathcal{I}_0$ to that of $\mathbf{Q}$, and $\mathsf{e}_3$ a bijection from the index
+set of $\mathbf{q}$ plus $\mathcal{I}_0$ to that of $\mathbf{G}$; let $\mathrm{e}_{\sR}$ be an additive character
 of $\sR_\vartheta$; and let $\chi$ be a multiplicative character of $\sR_\vartheta$, $\mathsf{e}$ an identification,
-$\rC$ a complex number and $\cG_{\mathsf{j}}$, $\cG'_{\mathsf{j}}$ ($\mathsf{j}\in\mathcal{J}$) functions with
-$\SqLaw{\chi}{\mathsf{e}}{\rC}{\cG_{\mathsf{j}}}{\cG'_{\mathsf{j}}}$ for all $\mathsf{j}$. Assume:
+$\rC$ a complex number and $\cG_{\mathbf{J}}$, $\cG'_{\mathbf{J}}$ ($\mathbf{J}\in\mathcal{J}$) functions with
+$\SqLaw{\chi}{\mathsf{e}}{\rC}{\cG_{\mathbf{J}}}{\cG'_{\mathbf{J}}}$ for all $\mathbf{J}$. Assume:
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.3em,itemsep=1pt]
-\item for every admissible family $\sg$, the value $\sg(\mathsf{R})$ is the block extension by $1$ of
-$\sg(\mathsf{r})$ through $\mathsf{e}_3$, and for every invertible $\sk$ the family obtained from $\sg$ by putting
-$\sk$ at $\mathbf{p}$ and its block extension through $\mathsf{e}_2$ at $\mathsf{Q}$ is admissible;
-\item $\mathsf{U}\ne\mathsf{v}$; either $(\mathsf{Q},\mathsf{U})$ carries the twist and $(\mathsf{U},\mathsf{R})$
-does not, or $(\mathbf{p},\mathsf{v})$ does and $(\mathsf{v},\mathsf{r})$ does not; the nodes $\mathsf{U}$, $\mathsf{R}$,
-$\mathsf{v}$, $\mathsf{r}$ have indices at most $m$ and are different from $\mathbf{p}$ and $\mathsf{Q}$; and every edge
-of $\cE$ has its source outside $\{\mathbf{p},\mathsf{Q}\}$ and its target outside
-$\{\mathbf{p},\mathsf{Q},\mathsf{R},\mathsf{r}\}$;
-\item $\IsTidy{n}{\cE\cup\{(\mathbf{p},\mathsf{v}),(\mathsf{Q},\mathsf{U})\}}{\cL_0}$ holds;
-\item $\chi=\bigl(\edgeChar{\vartheta}{(\mathbf{p},\mathsf{v})}\cdot\edgeChar{\vartheta}{(\mathsf{Q},\mathsf{U})}\bigr)^{-1}$,
-$\edgeChar{\vartheta}{(\mathsf{U},\mathsf{R})}=\edgeChar{\vartheta}{(\mathbf{p},\mathsf{v})}$ and
-$\edgeChar{\vartheta}{(\mathsf{v},\mathsf{r})}=\edgeChar{\vartheta}{(\mathsf{Q},\mathsf{U})}$.
+\item for every admissible family $\sg$, the value $\sg(\mathbf{G})$ is the block extension by $1$ of
+$\sg(\mathbf{q})$ through $\mathsf{e}_3$, and for every invertible $\sk$ the family obtained from $\sg$ by putting
+$\sk$ at $\mathbf{p}$ and its block extension through $\mathsf{e}_2$ at $\mathbf{Q}$ is admissible;
+\item $\mathbf{U}\ne\mathbf{V}$; either $(\mathbf{Q},\mathbf{U})$ carries the twist and $(\mathbf{U},\mathbf{G})$
+does not, or $(\mathbf{p},\mathbf{V})$ does and $(\mathbf{V},\mathbf{q})$ does not; the nodes $\mathbf{U}$, $\mathbf{G}$,
+$\mathbf{V}$, $\mathbf{q}$ have indices at most $m(D)$ and are different from $\mathbf{p}$ and $\mathbf{Q}$; and every edge
+of $\cE$ has its source outside $\{\mathbf{p},\mathbf{Q}\}$ and its target outside
+$\{\mathbf{p},\mathbf{Q},\mathbf{G},\mathbf{q}\}$;
+\item $\IsTidy{n}{\cE\cup\{(\mathbf{p},\mathbf{V}),(\mathbf{Q},\mathbf{U})\}}{\cL_0}$ holds;
+\item $\chi=\bigl(\edgeChar{\vartheta}{(\mathbf{p},\mathbf{V})}\cdot\edgeChar{\vartheta}{(\mathbf{Q},\mathbf{U})}\bigr)^{-1}$,
+$\edgeChar{\vartheta}{(\mathbf{U},\mathbf{G})}=\edgeChar{\vartheta}{(\mathbf{p},\mathbf{V})}$ and
+$\edgeChar{\vartheta}{(\mathbf{V},\mathbf{q})}=\edgeChar{\vartheta}{(\mathbf{Q},\mathbf{U})}$.
 \end{enumerate}
 Then there is a datum $\cL_1$ with
-$\IsTidy{n+2}{\cE\cup\{(\mathsf{U},\mathsf{R}),(\mathsf{v},\mathsf{r})\}}{\cL_1}$ such that for every function
-$\mathsf{j}(\sS,\sk)$ with values in $\mathcal{J}$ that depends only on the values of $\sS$ on $\cE$:
-\[\cL_0\Bigl(\sS\mapsto\sum_{\sk}\mathrm{e}_{\sR}(\tr(\sk\,\sx_2))\,\cG'_{\mathsf{j}(\sS,\sk)}\tbinom{\sS(\mathbf{p},\mathsf{v})}{\sx_1}\Bigr)
-=\rC\cdot\cL_1\Bigl(\sS\mapsto\cG_{\mathsf{j}(\sS,\sx'_2)}\bigl(\sS(\mathsf{v},\mathsf{r})\mid\sx'_1\bigr)\Bigr),\]
-where $\sx_1$, $\sx_2$ are the column blocks of $\sS(\mathsf{Q},\mathsf{U})$ reindexed by $\mathsf{e}_1$,
-$\mathsf{e}_2$, and $\sx'_1$, $\sx'_2$ the row blocks of $\sS(\mathsf{U},\mathsf{R})$ reindexed by $\mathsf{e}_3$,
+$\IsTidy{n+2}{\cE\cup\{(\mathbf{U},\mathbf{G}),(\mathbf{V},\mathbf{q})\}}{\cL_1}$ such that for every function
+$\mathbf{J}(\sS,\sk)$ with values in $\mathcal{J}$ that depends only on the values of $\sS$ on $\cE$:
+\[\cL_0\Bigl(\sS\mapsto\sum_{\sk}\mathrm{e}_{\sR}(\tr(\sk\,\sx_2))\,\cG'_{\mathbf{J}(\sS,\sk)}\tbinom{\sS(\mathbf{p},\mathbf{V})}{\sx_1}\Bigr)
+=\rC\cdot\cL_1\Bigl(\sS\mapsto\cG_{\mathbf{J}(\sS,\sx'_2)}\bigl(\sS(\mathbf{V},\mathbf{q})\mid\sx'_1\bigr)\Bigr),\]
+where $\sx_1$, $\sx_2$ are the column blocks of $\sS(\mathbf{Q},\mathbf{U})$ reindexed by $\mathsf{e}_1$,
+$\mathsf{e}_2$, and $\sx'_1$, $\sx'_2$ the row blocks of $\sS(\mathbf{U},\mathbf{G})$ reindexed by $\mathsf{e}_3$,
 $\mathsf{e}_1$.
 \end{proposition}
 \begin{proof}
@@ -854,9 +852,9 @@ tidiness, by (ii).
 \leanline{\lean{existssquaremove}}
 
 \begin{lemma}[the square law of a square of the grid]\label{l:sqgrid}
-Let $P$ be parameters, $D$ admissible data, $o$ a flag and $j$, $n$ natural numbers with $j<m$ and $n<m$. There
-are a complex number $\varkappa$, an identification $\mathsf{e}$ and a function $\rc$ from the $m$-fold twists to
-the non-zero complex numbers with $\Cost{D}{1}{\rc}$ such that for every $m$-fold twist $\vartheta$, every form
+Let $P$ be parameters, $D$ admissible data, $o$ a flag and $j$, $n$ natural numbers with $j<m(D)$ and $n<m(D)$. There
+are a complex number $\varkappa$, an identification $\mathsf{e}$ and a function $\rc$ from the $m(D)$-fold twists to
+the non-zero complex numbers with $\Cost{D}{1}{\rc}$ such that for every $m(D)$-fold twist $\vartheta$, every form
 $y$ at the node $(j,n+1)$ of the grid $o$ and every linear functional $\mathsf{l}$ on the forms at $(j+1,n)$:
 the functions
 $\sx\mapsto\mathsf{l}\bigl(\dn{}{\sx_2}\up{}{\sx_1}y\bigr)$ (lift, then descent, for the column blocks of
@@ -867,7 +865,7 @@ identification $\mathsf{e}$ and the constant $\varkappa/\rc(\vartheta)$.
 \end{lemma}
 \begin{proof}
 Apply the theorem on one square (Input~1) to the four spaces at the corners $(j,n)$, $(j+1,n)$, $(j,n+1)$,
-$(j+1,n+1)$, with the family of all $m$-fold twists; the edge families are provided by Lemma~\ref{l:corr}, the
+$(j+1,n+1)$, with the family of all $m(D)$-fold twists; the edge families are provided by Lemma~\ref{l:corr}, the
 characters are tame by Lemma~\ref{l:wts}\,(e), and the numerical hypotheses hold by the small facts. Its constant
 has squared absolute value a fixed number times a product of $L$-values of a pair ramified at the chosen places,
 so it costs one square (Input~1).
@@ -875,15 +873,15 @@ so it costs one square (Input~1).
 \leanline{\lean{existssquareLawgrid}}
 
 \begin{proposition}[a descent moves past the lifts of a path]\label{p:past}
-Let $P$ be parameters, $D$ admissible data, $o$ a flag and $j$, $n$ natural numbers with $n<m$ and $j\le n$.
-There are a complex number $\varkappa$ and a function $\rc$ from the $m$-fold twists to the non-zero complex
-numbers with $\Cost{D}{j}{\rc}$ such that for every $m$-fold twist $\vartheta$, every $n_0$, every finite set
+Let $P$ be parameters, $D$ admissible data, $o$ a flag and $j$, $n$ natural numbers with $n<m(D)$ and $j\le n$.
+There are a complex number $\varkappa$ and a function $\rc$ from the $m(D)$-fold twists to the non-zero complex
+numbers with $\Cost{D}{j}{\rc}$ such that for every $m(D)$-fold twist $\vartheta$, every $n_0$, every finite set
 $\cE$ of edges and every datum $\cL_0$: if every edge of $\cE$ avoids the grid $o$ or is $\rowEdge{o}{j'}{n}$
 with $j'\ge j$, and $\IsTidy{n_0}{\cE\cup\gridPath{o}{j}{n}}{\cL_0}$ holds, then there is a datum $\cL_1$ with
 $\IsTidy{n_0+2j}{\{\verticalEdge{o}{j}{n}\}\cup\gridPath{o}{j}{n+1}\cup\cE}{\cL_1}$ and
 \[\cL_0\bigl(\sS\mapsto\mathsf{l}_{\sS}(\gridPathMap{\sS}{o}{j}{n}{F})\bigr)
 =\frac{\varkappa}{\rc(\vartheta)}\;\cL_1\Bigl(\sS\mapsto\mathsf{l}_{\sS}\bigl(\dn{}{\sS(\verticalEdge{o}{j}{n})}\,\gridPathMap{\sS}{o}{j}{n+1}{F}\bigr)\Bigr)\]
-for every form $F$ at $(0,m)$ and every family of linear functionals $\mathsf{l}_{\sS}$ that depends only on the
+for every form $F$ at $(0,m(D))$ and every family of linear functionals $\mathsf{l}_{\sS}$ that depends only on the
 values of $\sS$ on $\cE$.
 \end{proposition}
 \begin{proof}
@@ -910,14 +908,14 @@ the costs adding, with $2j^2+4j+2=2(j+1)^2$.
 \end{proof}
 
 \sect{The start: stage zero}{s:start}
-At stage $0$ the path consists of the $m$ descents of each grid from $(0,m)$ to $(0,0)$. Write
-$\dn{\vartheta}{o,n}$ for the descent of unit 141 from the forms at $(0,m)$ to the forms at $(0,n)$ of the grid
+At stage $0$ the path consists of the $m(D)$ descents of each grid from $(0,m(D))$ to $(0,0)$. Write
+$\dn{\vartheta}{o,n}$ for the descent of unit 141 from the forms at $(0,m(D))$ to the forms at $(0,n)$ of the grid
 $o$ for the twist $\vartheta$ (untwisted for $\vartheta=1$), and $\mathcal{A}^{\pi_{\mathrm{gr}}}_n(D)$ for the forms of
 principal level $\pi_{\mathrm{gr}}$ at the node $(0,n)$ of the grid true.
 
 \begin{lemma}[orders and indices]\label{l:order}
 Let $P$ be parameters, $D$ admissible data and $n$ a natural number. There is a complex number $\rC$ such that for
-every $m$-fold twist $\vartheta$:
+every $m(D)$-fold twist $\vartheta$:
 $\mathrm{ord}_{D,\mathrm{false}}(\vartheta,n)=\rC\cdot\mathrm{i}^{\mathrm{gr}}_{D,n}(\vartheta)$, where
 $\mathrm{i}^{\mathrm{gr}}_{D,n}(\vartheta)$ is the index of the level of the node $(0,n)$ of the grid false for
 $\vartheta$ (Definition~\ref{d:paths}\,(e)).
@@ -930,21 +928,21 @@ multiplies the counts by a fixed power of the norms of the chosen places.
 \leanline{\lean{triangleOrdereqmullevelIndex}}
 
 \begin{lemma}[translations]\label{l:transl}
-Let $P$ be parameters, $D$ admissible data and $\vartheta$ an $m$-fold twist.
+Let $P$ be parameters, $D$ admissible data and $\vartheta$ an $m(D)$-fold twist.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item Let $j\le m$ and $\sh$ a real point. For every finite point $\su$ of $\U(\sV_{j,j}(D))$, every form $y$ at
+\item Let $j\le m(D)$ and $\sh$ a real point. For every finite point $\su$ of $\U(\sV_{j,j}(D))$, every form $y$ at
 the node $(j,j)$ of the grid false and every form $y'$ at the node $(j,j)$ of the grid true: the form
 $\diagonalPeriodForm{\vartheta}{j}{\sh}$ takes the same value at $(y,y')$ and at the translates of $y$ by $\su$
 and of $y'$ by $\su\oplus1$.
-\item Let $\sg$ be a family of invertible matrices at the nodes with value $1$ at the nodes $(0,m)$ of both
-grids. Let $o$ be a flag, $n$ a natural number, $\sS$ a tuple, $F$ a form at $(0,m)$ of the grid $o$, and $\sk$
+\item Let $\sg$ be a family of invertible matrices at the nodes with value $1$ at the nodes $(0,m(D))$ of both
+grids. Let $o$ be a flag, $n$ a natural number, $\sS$ a tuple, $F$ a form at $(0,m(D))$ of the grid $o$, and $\sk$
 an element of the maximal compact subgroup whose reduction modulo $\gridModulus{\vartheta}$ is the value of $\sg$
-at $(o,0,n)$, with $\sk=1$ if $n=m$. Then the translate by $\sk$ of
+at $(o,0,n)$, with $\sk=1$ if $n=m(D)$. Then the translate by $\sk$ of
 $\legDescents{\tupleAction{\sg}{\sS}{\cdot}}{o}{n}{F}$ is
 $\edgeCharProd{\sg}{\legEdges{o}{n}}\cdot\legDescents{\sS}{o}{n}{F}$.
 \item Let $\sg$ be as in \textup{(b)} and suppose moreover that its value at $(\mathrm{true},0,0)$ is the block
 extension through $\gridDiagEquiv{D}{0}$ of its value at $(\mathrm{false},0,0)$. For a real point $\sh$, forms
-$F$, $F'$ at the nodes $(0,m)$ of the grids false and true and a tuple $\sS$:
+$F$, $F'$ at the nodes $(0,m(D))$ of the grids false and true and a tuple $\sS$:
 \begin{multline*}
 \diagonalPeriodForm{\vartheta}{0}{\sh}\bigl(\legDescents{\tupleAction{\sg}{\sS}{\cdot}}{\mathrm{false}}{0}{F},\legDescents{\tupleAction{\sg}{\sS}{\cdot}}{\mathrm{true}}{0}{F'}\bigr)\\
 =\edgeCharProd{\sg}{\stagePath{0}}\cdot\diagonalPeriodForm{\vartheta}{0}{\sh}\bigl(\legDescents{\sS}{\mathrm{false}}{0}{F},\legDescents{\sS}{\mathrm{true}}{0}{F'}\bigr).
@@ -965,40 +963,40 @@ and (b) turns each moved descent into the old one times the product of the edge 
 \begin{proposition}[the descents of unit 141 as tidy data]\label{p:tidy0}
 Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item Let $\vartheta$ be an $m$-fold twist and $n\le m$. There is a datum $\cL_1\in\GridDatum{\vartheta}$ with
-$\IsLevelTidy{2(m-n)}{\legEdges{\mathrm{false}}{n}\cup\legEdges{\mathrm{true}}{n}}{\cL_1}$ such that for every
-bilinear form $B_1$ and all forms $F$, $F'$ at the nodes $(0,m)$ of the two grids:
+\item Let $\vartheta$ be an $m(D)$-fold twist and $n\le m(D)$. There is a datum $\cL_1\in\GridDatum{\vartheta}$ with
+$\IsLevelTidy{2(m(D)-n)}{\legEdges{\mathrm{false}}{n}\cup\legEdges{\mathrm{true}}{n}}{\cL_1}$ such that for every
+bilinear form $B_1$ and all forms $F$, $F'$ at the nodes $(0,m(D))$ of the two grids:
 \begin{multline*}
 B_1\bigl(\dn{\vartheta}{\mathrm{false},n}F,\dn{1}{\mathrm{true},n}F'\bigr)
-=\prod_{n\le n'<m}\mathrm{ord}_{D,\mathrm{false}}(\vartheta,n')\,\mathrm{ord}_{D,\mathrm{true}}(\vartheta,n')\\
+=\prod_{n\le n'<m(D)}\mathrm{ord}_{D,\mathrm{false}}(\vartheta,n')\,\mathrm{ord}_{D,\mathrm{true}}(\vartheta,n')\\
 \cdot\ \cL_1\bigl(\sS\mapsto B_1(\legDescents{\sS}{\mathrm{false}}{n}{F},\legDescents{\sS}{\mathrm{true}}{n}{F'})\bigr).
 \end{multline*}
-\item There are a complex number $\rC$ and a family $\cL$ of data such that for every $m$-fold twist $\vartheta$:
-$\IsTidy{4m}{\stagePath{0}}{\cL_\vartheta}$ holds, and for every real point $\sh$ and all forms $F$, $F'$ at the nodes
-$(0,m)$ of the two grids
-\[\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m)\cdot\diagonalPeriodForm{\vartheta}{0}{\sh}\bigl(\dn{\vartheta}{\mathrm{false},0}F,\dn{1}{\mathrm{true},0}F'\bigr)
-=\rC\cdot\gridPeriod{\cL}{(\vartheta,F,F')}{0}{\sh}.\]
+\item There are a complex number $\rC$ and a family $\cL$ of data such that for every $m(D)$-fold twist $\vartheta$:
+$\IsTidy{4m(D)}{\stagePath{0}}{\cL_\vartheta}$ holds, and for every real point $\sh$ and all forms $F$, $F'$ at the nodes
+$(0,m(D))$ of the two grids
+\[\begin{aligned}&\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m(D))\cdot\diagonalPeriodForm{\vartheta}{0}{\sh}\bigl(\dn{\vartheta}{\mathrm{false},0}F,\dn{1}{\mathrm{true},0}F'\bigr)\\
+&\qquad=\rC\cdot\gridPeriod{\cL}{(\vartheta,F,F')}{0}{\sh}.\end{aligned}\]
 \end{enumerate}
 \end{proposition}
 \begin{proof}
-(a) Decreasing induction on $n$ from $m$. A descent with the point datum of the inclusion is a sum of descents
+(a) Decreasing induction on $n$ from $m(D)$. A descent with the point datum of the inclusion is a sum of descents
 with indicator data over the matrices that reduce to the inclusion; binding the datum with these matrices for
 the two new edges keeps level-tidiness, with one more edge and order two more per step (Lemma~\ref{l:bind}).
 (b) Average the datum of (a) for $n=0$ over representatives of the cosets of the levels of the nodes, weighted by
-their edge characters. This makes it equivariant for all admissible families, hence tidy, of order $4m$. The
+their edge characters. This makes it equivariant for all admissible families, hence tidy, of order $4m(D)$. The
 identity follows from Lemma~\ref{l:transl}\,(c) and from the ratios of indices of Lemma~\ref{l:order}.
 \end{proof}
 \leanline{\lean{existsisLevelTidyiotaPluseq}\sep \lean{existsisTidydiagonalPeriodFormeq}}
 
 \begin{lemma}[restriction to the rows]\label{l:restrict}
-Let $P$ be parameters, $D$ admissible data and $\sh$ a real point. There is a linear map $\mathbf{r}_0$ from
+Let $P$ be parameters, $D$ admissible data and $\sh$ a real point. There is a linear map $\mathbf{H}_0$ from
 $\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D)$ to the forms on $\sY_0(D)$ of the level of the chosen places such that for every
-$F'\in\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D)$, every $m$-fold twist $\vartheta$ and every form $y$ on $\sY_0(D)$ of principal
+$F'\in\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D)$, every $m(D)$-fold twist $\vartheta$ and every form $y$ on $\sY_0(D)$ of principal
 level at the level places of $\vartheta$:
-$\pet{y}{\mathbf{r}_0(F')}=\diagonalPeriodForm{\vartheta}{0}{\sh}(\bar y,F')$.
+$\pet{y}{\mathbf{H}_0(F')}=\diagonalPeriodForm{\vartheta}{0}{\sh}(\bar y,F')$.
 \end{lemma}
 \begin{proof}
-On the finite-dimensional space of forms of the level of the chosen places, $\mathbf{r}_0$ is the adjoint of the
+On the finite-dimensional space of forms of the level of the chosen places, $\mathbf{H}_0$ is the adjoint of the
 period functional for the trivial twist. For a general $\vartheta$ the period of a form of the level of
 $\vartheta$ equals that of its average over the level of the chosen places, because the twisted and untwisted
 periods differ by translations that fix $F'$.
@@ -1008,13 +1006,13 @@ periods differ by translations that fix $F'$.
 \begin{lemma}[the descent is adjoint to the weighted chain]\label{l:adjchain}
 Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item Let $o$ be a flag, $\vartheta$ an $m$-fold twist, $n\le m$ and $y$ a form at the node $(0,0)$ of the grid
+\item Let $o$ be a flag, $\vartheta$ an $m(D)$-fold twist, $n\le m(D)$ and $y$ a form at the node $(0,0)$ of the grid
 $o$; let $y_n$ be the image of $y$ under the chain of the first $n$ lifts of the triangle of the data, each
 weighted by its triangle order. If $n\ne0$, then every $\dn{\vartheta}{o,n-1}F'$ and $y_n$ are fixed by the elements
 of the maximal compact subgroup that reduce to $1$ modulo $\triangleModulus{o}{\vartheta}$; and for every form
-$F'$ at $(0,m)$ the integral of $\dn{\vartheta}{o,n}F'\cdot y_n$ over the quotient at $(0,n)$ equals the integral
+$F'$ at $(0,m(D))$ the integral of $\dn{\vartheta}{o,n}F'\cdot y_n$ over the quotient at $(0,n)$ equals the integral
 of $\dn{\vartheta}{o,0}F'\cdot y$ over the quotient at $(0,0)$.
-\item $\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D)$ is the image of $\mathcal{A}^{\pi_{\mathrm{gr}}}_m(D)$ under the untwisted descent
+\item $\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D)$ is the image of $\mathcal{A}^{\pi_{\mathrm{gr}}}_{m(D)}(D)$ under the untwisted descent
 $\dn{1}{\mathrm{true},0}$.
 \end{enumerate}
 \end{lemma}
@@ -1022,7 +1020,7 @@ $\dn{1}{\mathrm{true},0}$.
 (a) Induction on $n$: a descent and a lift through an edge family are adjoint (Input~2), and both transform under
 the elements of the level by the character of the grid, which is trivial on those that reduce to $1$. (b) The
 image lies in the target by the invariance in (a). A form in the target that is orthogonal to the image has, by
-(a), a weighted chain orthogonal to all forms of level $\pi_{\mathrm{gr}}$ at $(0,m)$, among them the chain itself; so the
+(a), a weighted chain orthogonal to all forms of level $\pi_{\mathrm{gr}}$ at $(0,m(D))$, among them the chain itself; so the
 chain vanishes, and the form vanishes because weighted chains of the triangle are injective (Input~1).
 \end{proof}
 \leanline{\lean{iotaPlusadjointweightedChain}\sep \lean{gridLevelFormseqmapiotaPlus}}
@@ -1083,55 +1081,55 @@ coefficient is the Laplace method for the steep parameters of Lemma~\ref{l:steep
 
 \begin{proof}[Proof of Theorem 3]
 Let $\sh$ be the point of Corollary~\ref{c:rows}, $\cL$ and $\rC$ as in Proposition~\ref{p:tidy0}\,(b), and
-$\mathbf{r}_0$ the map of Lemma~\ref{l:restrict} for $\sh$. Put $\mathbf{r}=\mathbf{r}_0\circ\dn{1}{\mathrm{true},0}$
-on $\mathcal{A}^{\pi_{\mathrm{gr}}}_m(D)$ and $\mathrm{a}=\rC$. \emph{Surjectivity.} By Lemma~\ref{l:adjchain}\,(b) the image of
-$\mathbf{r}$ is $\mathbf{r}_0(\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D))$. A form $y$ of principal level orthogonal to it satisfies
+$\mathbf{H}_0$ the map of Lemma~\ref{l:restrict} for $\sh$. Put $\mathbf{H}=\mathbf{H}_0\circ\dn{1}{\mathrm{true},0}$
+on $\mathcal{A}^{\pi_{\mathrm{gr}}}_{m(D)}(D)$ and $\mathrm{a}=\rC$. \emph{Surjectivity.} By Lemma~\ref{l:adjchain}\,(b) the image of
+$\mathbf{H}$ is $\mathbf{H}_0(\mathcal{A}^{\pi_{\mathrm{gr}}}_0(D))$. A form $y$ of principal level orthogonal to it satisfies
 $\diagonalPeriodForm{1}{0}{\sh}(\bar y,F')=0$ for all $F'$ by Lemma~\ref{l:restrict}, that is, $y$ is orthogonal
 to all restrictions, and $y=0$ by Corollary~\ref{c:rows}. \emph{The identity.} By Lemma~\ref{l:restrict}, applied
 to the conjugate of $\dn{\vartheta}{\mathrm{false},0}F$, which has the level of $\vartheta$ by
-Lemma~\ref{l:adjchain}\,(a), the Petersson product of that form with $\mathbf{r}(F')$ is
+Lemma~\ref{l:adjchain}\,(a), the Petersson product of that form with $\mathbf{H}(F')$ is
 $\diagonalPeriodForm{\vartheta}{0}{\sh}(\dn{\vartheta}{\mathrm{false},0}F,\dn{1}{\mathrm{true},0}F')$, which
 Proposition~\ref{p:tidy0}\,(b) expresses by the period of stage $0$. On the other hand, by
-Lemma~\ref{l:adjchain}\,(a) for $n=m$, the same Petersson product is the integral of $F$ against the weighted
-chain of $\mathbf{r}(F')$, and the weighted chain is the chain of the $m$ lifts up to the orders and indices that
-appear on the two sides: the factor $\mathrm{i}_D(\vartheta)$ on the left is $\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m)$,
-the order of the invertible matrices of the rank of $\sY_m(D)$ modulo $\fm_D(\vartheta,1)$, while the period
+Lemma~\ref{l:adjchain}\,(a) for $n=m(D)$, the same Petersson product is the integral of $F$ against the weighted
+chain of $\mathbf{H}(F')$, and the weighted chain is the chain of the $m(D)$ lifts up to the orders and indices that
+appear on the two sides: the factor $\mathrm{i}_D(\vartheta)$ on the left is $\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m(D))$,
+the order of the invertible matrices of the rank of $\sY_{m(D)}(D)$ modulo $\fm_D(\vartheta,1)$, while the period
 carries $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$ inside.
 \end{proof}
 
-\sect{The end: stage $m$}{s:end}
+\sect{The end: stage $m(D)$}{s:end}
 \begin{definition}[the last row of the grids and the end period]\label{d:end}
 Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item For a flag $o$ and a natural number $j$, $\EndIndex{o}{j}=\GridIndex{D}{o}{j}{m}$ is the index set of the
-\kw{end node} $(j,m)$; the spaces at the end nodes are definite and standard (an instance). $\finWeightData{o}$
+\item For a flag $o$ and a natural number $j$, $\EndIndex{o}{j}=\GridIndex{D}{o}{j}{m(D)}$ is the index set of the
+\kw{end node} $(j,m(D))$; the spaces at the end nodes are definite and standard (an instance). $\finWeightData{o}$
 is a chosen weight for the forms at the end nodes of the grid $o$, with exponents $\finDetExp{o}$, which goes up
 from each end node to the next and is the Harish-Chandra datum of minus the parameter of each end node.
-\item For an $m$-fold twist $\vartheta_1$, a flag $o$ and a natural number $j$: $\finLevel{\vartheta_1}{o}{j}$ is
+\item For an $m(D)$-fold twist $\vartheta_1$, a flag $o$ and a natural number $j$: $\finLevel{\vartheta_1}{o}{j}$ is
 the level of the elements whose reduction modulo $\gridModulus{\vartheta_1}$ lies in the level of the node
-$(j,m)$; $\finKernel{\vartheta_1}{o}{j}$ is the theta kernel from the end node $(j,m)$ to $(j+1,m)$ for this
+$(j,m(D))$; $\finKernel{\vartheta_1}{o}{j}$ is the theta kernel from the end node $(j,m(D))$ to $(j+1,m(D))$ for this
 weight, the characters of the grid, the jet scale of the data and that level.
-\item The \kw{branching matrix} is a chosen integer matrix that pairs the weights at the nodes $(m,m)$ of the two
+\item The \kw{branching matrix} is a chosen integer matrix that pairs the weights at the nodes $(m(D),m(D))$ of the two
 grids (it exists by the interlacing of their parameters), and the \kw{end pairing}
-$\langle\ ,\ \rangle_{\mathrm{end}}$ is its bilinear form. For a point $\sh$ of $\U(\sV_{m,m}(D))$,
-$\finBlockPoint{\vartheta_1}{\sh}$ is the point $\sh\oplus\su^{\,m}$ of the group of the node $(m,m)$ of the grid
-true, read through $\gridDiagEquiv{D}{m}$.
-\item $\finToAlgForm{o}$ is the isomorphism from the forms at the node $(0,m)$ of the grid $o$ to the algebraic
+$\langle\ ,\ \rangle_{\mathrm{end}}$ is its bilinear form. For a point $\sh$ of $\U(\sV_{m(D),m(D)}(D))$,
+$\finBlockPoint{\vartheta_1}{\sh}$ is the point $\sh\oplus\su^{\,m(D)}$ of the group of the node $(m(D),m(D))$ of the grid
+true, read through $\gridDiagEquiv{D}{m(D)}$.
+\item $\finToAlgForm{o}$ is the isomorphism from the forms at the node $(0,m(D))$ of the grid $o$ to the algebraic
 forms of the weight of \textup{(a)}. For a pair $y=(y_{\mathrm{false}},y_{\mathrm{true}})$ of forms at the nodes
-$(0,m)$ of the two grids, $\FixedByEndLevels{\vartheta_1}{y}$ holds if for both $o$ the algebraic form
+$(0,m(D))$ of the two grids, $\FixedByEndLevels{\vartheta_1}{y}$ holds if for both $o$ the algebraic form
 $\finToAlgForm{o}(y_o)$ is fixed by $\finLevel{\vartheta_1}{o}{0}$.
 \item For a tuple $\sS$ (for a twist $\vartheta$), a flag $o$ and $j$: $\finDatum{\sS}{o}{j}$ is the vacuum scale
 to the power of the number of entries, times the datum of the indicator of the matrix that $\sS$ puts on
-$\rowEdge{o}{j}{m}$; and for a form $F$, $\finChain{\sS}{o}{j}{F}$ is the chain of the first $j$ lifts of
+$\rowEdge{o}{j}{m(D)}$; and for a form $F$, $\finChain{\sS}{o}{j}{F}$ is the chain of the first $j$ lifts of
 $\finToAlgForm{o}(F)$ along the end nodes, with the kernels $\finKernel{\vartheta}{o}{\cdot}$ and the data
 $\finDatum{\sS}{o}{\cdot}$.
 \item For a datum $\cL_0\in\GridDatum{\vartheta}$ and a pair $y$ of forms, the \kw{end period} is
 \begin{multline*}
 \finPeriod{\cL_0}{y}
-=\cL_0\Bigl(\sS\mapsto\sum_{\sh}\bigl\langle\finChain{\sS}{\mathrm{false}}{m}{y_{\mathrm{false}}}(\sh),\\
-\finChain{\sS}{\mathrm{true}}{m}{y_{\mathrm{true}}}(\finBlockPoint{\vartheta}{\sh})\bigr\rangle_{\mathrm{end}}\Bigr),
+=\cL_0\Bigl(\sS\mapsto\sum_{\sh}\bigl\langle\finChain{\sS}{\mathrm{false}}{m(D)}{y_{\mathrm{false}}}(\sh),\\
+\finChain{\sS}{\mathrm{true}}{m(D)}{y_{\mathrm{true}}}(\finBlockPoint{\vartheta}{\sh})\bigr\rangle_{\mathrm{end}}\Bigr),
 \end{multline*}
-the sum being the class integral over $\U(\sV_{m,m}(D))$ at the level of the last end node.
+the sum being the class integral over $\U(\sV_{m(D),m(D)}(D))$ at the level of the last end node.
 \end{enumerate}
 \end{definition}
 \leanline{\lean{EndIndex}\sep \lean{endWeightData}\sep \lean{endDetExp}\sep \lean{endLevel}\sep \lean{endKernel}\sep
@@ -1141,16 +1139,16 @@ the sum being the class integral over $\U(\sV_{m,m}(D))$ at the level of the las
 \begin{lemma}[the end nodes]\label{l:endeq}
 Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item For an $m$-fold twist $\vartheta_1$, a flag $o$ and a natural number $j$: $\finLevel{\vartheta_1}{o}{j}$ is
+\item For an $m(D)$-fold twist $\vartheta_1$, a flag $o$ and a natural number $j$: $\finLevel{\vartheta_1}{o}{j}$ is
 contained in the principal level of $\pi_{\mathrm{gr}}$.
 \item For a family $\cL$ of data and a real point $\sh$ there is a complex number $\mathrm{b}$ such that for every
 triple $(\vartheta,F,F')$:
-$\gridPeriod{\cL}{(\vartheta,F,F')}{m}{\sh}=\mathrm{b}\cdot\finPeriod{\cL_\vartheta}{(F,F')}$.
+$\gridPeriod{\cL}{(\vartheta,F,F')}{m(D)}{\sh}=\mathrm{b}\cdot\finPeriod{\cL_\vartheta}{(F,F')}$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
 (a) An element of the level reduces into the level of the node, which lies in the kernel of the reduction modulo
-the chosen places to the power $b_1(D)$. (b) At stage $m$ the path consists of the $m$ lifts along the end nodes,
+the chosen places to the power $b_1(D)$. (b) At stage $m(D)$ the path consists of the $m(D)$ lifts along the end nodes,
 and these lifts of a form are the chains of theta kernels of Definition~\ref{d:end}; the diagonal period of two
 such chains, an integral over a compact quotient, is a class sum, and it is a constant multiple of their
 branching pairing (Input~3).
@@ -1158,11 +1156,11 @@ branching pairing (Input~3).
 \leanline{\lean{endLevelleprincipalLevel}\sep \lean{gridPeriodeqendPeriod}}
 
 \begin{proposition}[the end period as a short sum of pairings]\label{p:endmem}
-Let $P$ be parameters, $D$ admissible data, $\vartheta$ an $m$-fold twist, $n$ a natural number, $\cL_0$ a datum
-with $\IsTidy{n}{\stagePath{m}}{\cL_0}$ and $y$ a pair of forms with $\FixedByEndLevels{\vartheta}{y}$. Let
+Let $P$ be parameters, $D$ admissible data, $\vartheta$ an $m(D)$-fold twist, $n$ a natural number, $\cL_0$ a datum
+with $\IsTidy{n}{\stagePath{m(D)}}{\cL_0}$ and $y$ a pair of forms with $\FixedByEndLevels{\vartheta}{y}$. Let
 $\mathcal{S}$ be a property of quadruples (flag, index, point, vector), $\mathsf{F}$ a normed field,
 $\sigma_1\colon\CC\to\mathsf{F}$ a ring homomorphism, $\mathrm{M}_1$ a complex number and $\mathrm{R}_1$ a real number. Assume:
-$\mathcal{S}$ is preserved by the kernels, that is, for every tuple $\sx$, flag $o$, $j<m$, points $\sg$, $\sh$ and
+$\mathcal{S}$ is preserved by the kernels, that is, for every tuple $\sx$, flag $o$, $j<m(D)$, points $\sg$, $\sh$ and
 vector $\mathsf{v}$ with $\mathcal{S}(o,j,\sg,\mathsf{v})$, the property $\mathcal{S}(o,j+1,\sh,\cdot)$ holds for
 the image of $\mathsf{v}$ under the jet matrix of $\finKernel{\vartheta}{o}{j}$ at the datum
 $\finDatum{\sx}{o}{j}$ moved by $(\sg,\sh)$; $\mathcal{S}$ holds at the start,
@@ -1200,24 +1198,24 @@ $x(D)^{200}b(D)^2$.
 \end{proof}
 
 \sect{Proof of Theorem 1}{s:proof}
-Let $\cL$, $\sh$, $\mathrm{a}$ and $\mathbf{r}$ be as in Theorem~3, and $\mathrm{d}_{\mathrm{end}}$ as in Theorem~4\,(a). By
-Theorem~2 for $j=m$ there are a function $\rc$ with $\Cost{D}{2m^2}{\rc}$ and a family $\cL'$, tidy of order
-$4m+2m^2$ on the path of stage $m$, such that proportionalities of the periods of stage $m$ of $\cL'$ descend to
+Let $\cL$, $\sh$, $\mathrm{a}$ and $\mathbf{H}$ be as in Theorem~3, and $\mathrm{d}_{\mathrm{end}}$ as in Theorem~4\,(a). By
+Theorem~2 for $j=m(D)$ there are a function $\rc$ with $\Cost{D}{2m(D)^2}{\rc}$ and a family $\cL'$, tidy of order
+$4m(D)+2m(D)^2$ on the path of stage $m(D)$, such that proportionalities of the periods of stage $m(D)$ of $\cL'$ descend to
 those of stage $0$ of $\cL$, with the factor $1/\rc(\vartheta)$. By Lemma~\ref{l:endeq}\,(b) the periods of stage
-$m$ of $\cL'$ are a constant multiple of the end periods. So there is a constant $\mathrm{b}$ with
-\[\mathrm{i}_D(\vartheta)\int F\cdot\bigl(\text{chain of lifts of }\mathbf{r}(F')\bigr)
+$m(D)$ of $\cL'$ are a constant multiple of the end periods. So there is a constant $\mathrm{b}$ with
+\[\mathrm{i}_D(\vartheta)\int F\cdot\bigl(\text{chain of lifts of }\mathbf{H}(F')\bigr)
 =\frac{\mathrm{b}}{\rc(\vartheta)}\;\finPeriod{\cL'_\vartheta}{(F,F')}\]
 for all triples. The constant $\mathrm{b}$ may be zero, and the proof does not divide by it: there is a unit
 $\mathrm{t}_0$ with $\mathrm{b}\,\mathrm{t}_0=\mathrm{b}'$, where $\mathrm{b}'$ is $1$ if $\mathrm{b}\ne0$ and $0$ if
 $\mathrm{b}=0$.
 
-\emph{From periods to coordinates.} A dual pairing of the weights of $\sY_m(D)$ (Input~3; the parameter of
-$\sY_m(D)$ is a Harish-Chandra parameter by the second note) expresses the coordinates of the value of an
+\emph{From periods to coordinates.} A dual pairing of the weights of $\sY_{m(D)}(D)$ (Input~3; the parameter of
+$\sY_{m(D)}(D)$ is a Harish-Chandra parameter by the second note) expresses the coordinates of the value of an
 algebraic form at a point $\sx$ through its pairings with delta forms: for a vector $\mathsf{v}$, the delta form
 at $\sx$ with value $\mathsf{v}$ is an algebraic form of the last level, and the integral of its product with
 another form is a class sum with one term. Taking for $F$ the form whose algebraic form is this delta form, the
 identity above shows that the coordinates at $\sx$ of
-\[\frac{\rc(\vartheta)}{\rc(1)}\cdot\Tlev{\vartheta}\Bigl(\mathrm{t}_0\,\rc(1)\,\frac{\mathrm{d}_{\mathrm{end}}}{w_0}\,\mathbf{r}(F')\Bigr),\]
+\[\frac{\rc(\vartheta)}{\rc(1)}\cdot\Tlev{\vartheta}\Bigl(\mathrm{t}_0\,\rc(1)\,\frac{\mathrm{d}_{\mathrm{end}}}{w_0}\,\mathbf{H}(F')\Bigr),\]
 with $w_0$ the number of elements of the Weyl index set and $\mathrm{t}_0$ the unit above, are integer multiples of
 $\mathrm{b}'\,\mathrm{d}_{\mathrm{end}}\cdot\finPeriod{\cL'_\vartheta}{(F,F')}$, up to the hook number of the weight.
 
@@ -1226,7 +1224,7 @@ are integral and small in every conjugate. The pair $(F,F')$ of a delta form and
 levels (Lemma~\ref{l:endeq}\,(a) and the level of the delta form). By Theorem~4\,(a) the numbers
 $\mathrm{d}_{\mathrm{end}}\cdot\finPeriod{\cL'_\vartheta}{(F,F')}$ are $\iota$-integral for every prime $\ell$ prime to
 $\Np Q(\vartheta)$ and every ring homomorphism $\iota\colon\CC\to\CC_\ell$; this is property~(1) for the row
-$y=\mathrm{t}_0\,\rc(1)\,\mathrm{d}_{\mathrm{end}}\,w_0^{-1}\,\mathbf{r}(F')$. For property~(2), take $\vartheta=1$ and an automorphism
+$y=\mathrm{t}_0\,\rc(1)\,\mathrm{d}_{\mathrm{end}}\,w_0^{-1}\,\mathbf{H}(F')$. For property~(2), take $\vartheta=1$ and an automorphism
 $\sigma$; a point at which the Weyl norm of the conjugate vector is attained and the dual pairing reduce the bound to
 the end period of the conjugated delta form, which Theorem~4\,(b) bounds by
 $\exp(x(D)^{200}b(D)^2)$ times the square roots of the bounds for the delta form and for the short form; with the
@@ -1234,7 +1232,7 @@ bounds for the hook number, for $\mathrm{d}_{\mathrm{end}}$ and the comparison o
 squared Weyl norm is at most $\exp(x_1(D)^2b(D)^2)$.
 
 \emph{They span.} The short forms span the forms of level $\pi_{\mathrm{gr}}$ on the large definite space (Input~3), and
-$\mathbf{r}$ is surjective and linear. So the rows $y$ above span the forms of principal level on $\sY_0(D)$.
+$\mathbf{H}$ is surjective and linear. So the rows $y$ above span the forms of principal level on $\sY_0(D)$.
 \leanline{the formal proof of \lean{cruderows} uses \lean{existsisTidyintegraleqgridPeriod}, \lean{gridPeriodclimb},
 \lean{gridPeriodeqendPeriod}, \lean{existsmulendPeriodmemembValRing} and \lean{endPeriodle} as here}
 
@@ -1243,7 +1241,7 @@ $\mathbf{r}$ is surjective and linear. So the rows $y$ above span the forms of p
 \item \emph{Theorem~1 and the overview.} The overview of the handout says that in the proof of Theorem~C ``the
 family is completed to a basis by crude rows''. Theorem~1 provides them: rows that span, whose twisted chains of
 lifts are integral after the factor $\rc(\vartheta)/\rc(1)$, and whose untwisted lifts are bounded by
-$\exp(x_1(D)^2b(D)^2)$ at every conjugate. The cost $2m^2$ of $\rc$ is what the fit families of twists have to pay for
+$\exp(x_1(D)^2b(D)^2)$ at every conjugate. The cost $2m(D)^2$ of $\rc$ is what the fit families of twists have to pay for
 these rows. In the formal statement the forms $y$ are the forms of principal level on $\sY_0(D)$, a space that
 contains the rows; property~(2) is stated for the chain of lifts on all such forms. In property~(1) the formal
 statement quantifies over all $\ell$-adic places, that is, over all ring homomorphisms $\iota\colon\CC\to\CC_\ell$,
@@ -1259,14 +1257,14 @@ $\mathrm{b}=0$ is not excluded, and cancelling $\mathrm{b}$ would lose it (secon
 \item \emph{What Theorem~1 does not say.} It is a spanning statement: the quantifiers over twists, primes,
 automorphisms and points apply to each generator $y$, and the statement names no basis and no extension of a
 given independent family; the completion to a basis is made where the theorem is used. Theorem~4\,(b) is proved
-for the trivial twist only, and the order $4m+2m^2$ is the order $4m$ of the data of Theorem~3 plus the bound
-$2m^2$ of the climb.
+for the trivial twist only, and the order $4m(D)+2m(D)^2$ is the order $4m(D)$ of the data of Theorem~3 plus the bound
+$2m(D)^2$ of the climb.
 \item \emph{Two census entries that are not arguments.} For the maps along a path
 (Definition~\ref{d:paths}\,(b), (c)) the tool that reads the statements takes the arrow of the type ``linear
 map'' for a premise. In the Lean text these definitions take the tuple, the flag and the indices and return a
 linear map; here the form to which the map is applied fills the last slot of the notation.
 \item \emph{Proofs as arguments.} The formal definitions of the diagonal period, of the period of a stage and of
-a route take proofs of inequalities $j\le m$ as arguments; in the notation their place is taken by the index.
+a route take proofs of inequalities $j\le m(D)$ as arguments; in the notation their place is taken by the index.
 \item \emph{Arguments that only Lean can settle.} For the declarations that the dossier marks so, the list of
 arguments was derived by Lean's rules by hand; no compiler was run. Among the statements above they are
 Theorem~4\,(a), Proposition~\ref{p:move}, Proposition~\ref{p:endmem}, Proposition~\ref{p:tidy0}\,(b),
@@ -1281,7 +1279,7 @@ grid, which has more arguments than a notation can carry and is described in wor
 in the concordance.
 \item \emph{Two indices.} The number $\mathrm{i}_D(\vartheta)$ of Theorem~3 and the number
 $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$ inside the period of a stage are different: the first is the order of the
-invertible matrices of the rank of $\sY_m(D)$ over the residue ring of $\fm_D(\vartheta,1)$, the second the same
+invertible matrices of the rank of $\sY_{m(D)}(D)$ over the residue ring of $\fm_D(\vartheta,1)$, the second the same
 order over the residue ring of $\gridModulus{\vartheta}$, whose exponent at the chosen places is $b_1(D)$. An
 earlier edition wrote both with one symbol. They differ by a factor that does not depend on $\vartheta$
 (Lemma~\ref{l:order}).
@@ -1328,44 +1326,44 @@ Legend: {\leanfont D} is the data $D$; {\leanfont c} is $\rc$; {\leanfont CostsS
 {\leanfont iotaAtLevel} is $\Tlev{\vartheta}$ and {\leanfont D.ι .one} is $\Tall{1}$; {\leanfont ϑ.levelNorm} is
 $\Np Q(\vartheta)$; {\leanfont Λ}, {\leanfont Φ} are families of data $\cL$, $\cL'$; {\leanfont IsTidy} and
 {\leanfont D.path} are tidiness and the path of a stage; {\leanfont z} is the flag $o$; {\leanfont S} is a tuple
-$\sS$; {\leanfont levelIndex} at the node $(0,m)$ of the grid false is $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$; the
+$\sS$; {\leanfont levelIndex} at the node $(0,m(D))$ of the grid false is $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$; the
 embedding {\leanfont ι} of the first text is the ring homomorphism $\iota\colon\CC\to\CC_\ell$ (an $\ell$-adic place).
 
 \head{Notation}
 \begingroup\fontsize{8.6}{10.9}\selectfont\raggedright
 \setlength{\columnsep}{9mm}\setlength{\parskip}{0pt}
 \begin{multicols}{2}
-\nt{$P$, $D$, $E(D)$, $m$, $r(D)$, $k(D)$, $t(D)$, $f(D)$, $g(D)$, $x(D)$, $x_1(D)$, $b(D)$, $b_1(D)$}{parameters and admissible data (Convention~0.1) and their field; the number of lifts; the ranks of rows and columns; the step of the ranks; the number of infinite places; the second level; the three scales; an exponent of the data}
+\nt{$P$, $D$, $E(D)$, $m(D)$, $r(D)$, $k(D)$, $t(D)$, $f(D)$, $g(D)$, $x(D)$, $x_1(D)$, $b(D)$, $b_1(D)$}{parameters and admissible data (Convention~0.1) and their field; the number of lifts; the ranks of rows and columns; the step of the ranks; the number of infinite places; the second level; the three scales; an exponent of the data}
 \nt{$\vartheta$, $\vartheta_1$, $Q(\vartheta)$, $\Np Q(\vartheta)$, $\theta$, $\theta_{\ell,\iota}$}{twists, their set of places and its norm; a fit family of twists, indexed by the pairs $(\ell,\iota)$}
-\nt{$\tau$; $\sigma$; $\ell$, $\iota$, $\iota$, $\CC_\ell$; $\bar\pi_g$, $\pi_{\mathrm{gr}}$}{an infinite place; an automorphism of $\CC$; a prime, an isomorphism of $\CC$ with an algebraic closure of the $\ell$-adic numbers, a ring homomorphism from $\CC$ to the completion $\CC_\ell$ of that closure (an $\ell$-adic place); the conjugate of the integer of norm $g(D)$, the generator of the grid}
+\nt{$\tau$; $\sigma$; $\ell$, $\iota$, $\iota$, $\CC_\ell$; $\bar\pi_g(D)$, $\pi_{\mathrm{gr}}$}{an infinite place; an automorphism of $\CC$; a prime, an isomorphism of $\CC$ with an algebraic closure of the $\ell$-adic numbers, a ring homomorphism from $\CC$ to the completion $\CC_\ell$ of that closure (an $\ell$-adic place); the conjugate of the integer of norm $g(D)$, the generator of the grid}
 \nt{$o$, $o'$, $[o]$, $\mathrm{d}$}{flags (false or true), the number $0$ or $1$ of a flag; a direction or a function of twists}
 \nt{$j$, $j'$, $j_1$, $n$, $n'$, $n_0$, $n_1$, $e$}{natural numbers: indices of nodes, stages, offsets, orders of tidiness, costs}
 \nt{$\bn$, $|\bn|$; $\fp$; $\A$, $\CC$, $\cO_E$}{a finite index set and its size; a finite place; adeles, complex numbers, integers}
 \nt{$\GridIndex{D}{o}{j}{n}$, $\gridNumber{D}{o}$, $\gridBlockEquiv{D}$, $\gridDiagEquiv{D}{j}$}{the index set of a node, the numbering of its base, the listing of its indices, the diagonal bijection (Definition~\ref{d:grid})}
 \nt{$\gridSigns{D}{o}{n'}{j}{n}{\mathsf{x}}$, $\gridParam{D}{o}{n'}{j}{n}{\tau}$, $\signsY{D}{n}{\mathsf{x}}$, $\paramY{D}{n}{\tau}{\mathsf{x}}$, $\gridWeight{D}{o'}{j'}{\bn}{\tau}$}{signs, doubled parameters and weights of the grids (Definition~\ref{d:grid})}
-\nt{$\sV_{j,n}(D)$, $\sZ_{j,n}(D)$, $\sY_n(D)$, $\sW_{j}(D)$, $\sV$, $\sV\oplus\langle1\rangle$; $\U(\sV)$, $d\sx$}{the spaces of the two grids, of the chain and of the auxiliary pairs; a hermitian space and its sum with a positive line; the unitary group, integration for an invariant measure}
+\nt{$\sV_{j,n}(D)$, $\sZ_{j,n}(D)$, $\sY_n(D)$, $\sW_{j}(D)$, $\sV$, $\sV\oplus\langle1\rangle$; $\U(\sV)$, $d\sx$}{hermitian spaces: the spaces of the two grids, of the chain and of the auxiliary pairs, a space and its sum with a positive line; the unitary group, integration for an invariant measure}
 \nt{$\gridModulus{\vartheta}$, $\triangleModulus{o}{\vartheta}$, $\reduceToTriangle{\vartheta}{o}$, $\sR_\vartheta$; $\fm_D(\vartheta,e)$}{the moduli of the grid and of the triangle, the reduction between their residue rings, the residue ring of the grid; the modulus of the chosen places to the power $e$ times $Q(\vartheta)$}
-\nt{$\pow{\vartheta}{n}$, $\MFoldTwist{D}$, $\powTwist{\vartheta}{n}$, $\chainChar{D}{\vartheta}{j}$, $\vartheta^{\mathrm{t}}_{\fp}$}{powers of tame characters, the $m$-fold twists, the characters of a chain, a local tame part (Definition~\ref{d:twists})}
+\nt{$\pow{\vartheta}{n}$, $\MFoldTwist{D}$, $\powTwist{\vartheta}{n}$, $\chainChar{D}{\vartheta}{j}$, $\vartheta^{\mathrm{t}}_{\fp}$}{powers of tame characters, the $m(D)$-fold twists, the characters of a chain, a local tame part (Definition~\ref{d:twists})}
 \nt{$\pp$, $\omega_{\pp}$, $e_{\pp}$, $\pairRatio{\pp}{\vartheta}{\pm}$; $\omega$, $\omega^{\mathrm{t}}$, $\kappa$}{a pair of the data, its character and point, the ratio of $L$-values; a character of $\U(1)(\A)$, its tame part, weights}
 \nt{$L^{\Sigma\cup\bar\Sigma}(s,\omega^{\mathrm{bc}})$; $\omega^{\mathrm{bc}}$; $\Sigma$, $\bar\Sigma$, $\Sigma_D$}{the Hecke $L$-function of the base change without the Euler factors at $\Sigma$ and at the conjugate places; the base change of $\omega$; a set of finite places, the set of their conjugates, the chosen places}
 \nt{$s$}{not the exponent of the data (Convention~0.6) but the complex variable of the $L$-function, here a real number $\ge1$}
 \nt{$\nStar{D}$, $\orderW{j}{\mathsf{x}}$, $\conjHolWeight{j}{\tau}$, $\kernelWeight{j}{\tau}$}{a size, an order of a basis, a lowest $K$-type, a kernel weight (Definition~\ref{d:wts})}
 \nt{$\fl$, $\fa$}{an $L$-value datum, an auxiliary pair}
 \nt{$\sS$, $\sS_{\mathsf{x}}$, $\EdgeTuple{\vartheta}$; $\cL$, $\cL'$, $\cL_0$, $\cL_1$, $\GridDatum{\vartheta}$}{tuples of matrices on the edges; data and families of data}
-\nt{$\mathbf{p}$, $\mathbf{p}'$, $\sq$, $\mathsf{v}$, $\mathsf{Q}$, $\mathsf{U}$, $\mathsf{R}$, $\mathsf{r}$; $\mathsf{b}$}{nodes; an edge}
+\nt{$\mathbf{p}$, $\mathbf{p}'$, $\mathbf{V}$, $\mathbf{Q}$, $\mathbf{U}$, $\mathbf{G}$, $\mathbf{q}$; $\mathbf{l}$}{nodes; an edge}
 \nt{$\cE$, $\cE'$}{in this note also finite sets of edges (not the polar functions of Convention~0.8)}
-\nt{$\IsMuEdge{\mathbf{p}}{\sq}$, $\edgeChar{\vartheta}{\mathsf{b}}$, $\IsAdmissibleFamily{\sg}$, $\tupleAction{\sg}{\sS}{\mathsf{b}}$, $\edgeCharProd{\sg}{\cE}$, $\tupleBound{\vartheta}$, $\LeftInvOnMuEdges{\sS}{\cE}$}{edges that carry the twist, edge characters, admissible families, their action, products of edge characters, the tuple bound, left inverses (Definition~\ref{d:tuples})}
+\nt{$\IsMuEdge{\mathbf{p}}{\mathbf{p}'}$, $\edgeChar{\vartheta}{\mathbf{l}}$, $\IsAdmissibleFamily{\sg}$, $\tupleAction{\sg}{\sS}{\mathbf{l}}$, $\edgeCharProd{\sg}{\cE}$, $\tupleBound{\vartheta}$, $\LeftInvOnMuEdges{\sS}{\cE}$}{edges that carry the twist, edge characters, admissible families, their action, products of edge characters, the tuple bound, left inverses (Definition~\ref{d:tuples})}
 \nt{$\IsShortSum{n}{\cE}{\cL_0}$, $\bind{\cL_0}{\mathrm{k}}{\mathrm{t}}$, $\IsTidy{n}{\cE}{\cL_0}$, $\IsLevelTidy{n}{\cE}{\cL_0}$; $\mathcal{W}$, $\mathcal{X}$, $\rc_{\mathsf{x}}$, $\mathrm{k}$, $\mathrm{t}$}{short sums, binding, tidy and level-tidy data (Definition~\ref{d:tuples}); the sets, coefficients, weights and tuples in them}
 \nt{$\verticalEdge{o}{j}{n}$, $\rowEdge{o}{j}{n}$, $\legEdges{o}{n}$, $\gridPath{o}{j}{n}$, $\stagePath{n}$}{edges and paths (Definition~\ref{d:paths})}
 \nt{$\legDescents{\sS}{o}{n}{F}$, $\gridPathMap{\sS}{o}{j}{n}{F}$, $\diagonalPeriodForm{\vartheta_1}{j}{\sh}$, $\gridPeriod{\cL}{(\vartheta,F,F')}{j}{\sh}$}{the maps along a path, the diagonal period, the period of a stage (Definition~\ref{d:paths})}
 \nt{$\HasRoute{D}{j}{j'}{e}$; $T$, $\mathrm{b}$, $\mathrm{b}'$, $\mathrm{t}_0$}{routes (Definition~\ref{d:route}); a function of triples, constants of proportionality, a unit}
-\nt{$F$, $F'$, $y$, $y'$, $y_n$, $y_o$; $\pet{y}{y'}$; $\mathsf{l}$, $\mathsf{l}_{\sS}$; $G$, $\cG$, $\cG'$, $\cG_{\mathsf{j}}$; $B_0$, $B_1$}{forms; the Petersson product; linear functionals; functions of tuples and of matrices; a bound, a bilinear form}
-\nt{$\sg$, $\sh$, $\sk$, $\sx$, $\su$, $\mathsf{x}$, $\mathsf{y}$, $\mathsf{w}_\tau$; $\mathsf{e}$, $\mathsf{e}_1$, $\mathsf{e}_2$, $\mathsf{e}_3$; $\mathsf{j}$, $\mathcal{J}$, $\mathcal{I}_0$}{points of groups, families of matrices, matrices and indices; identifications and bijections of index sets; an index, a set, a finite index set}
+\nt{$F$, $F'$, $y$, $y'$, $y_n$, $y_o$; $\pet{y}{y'}$; $\mathsf{l}$, $\mathsf{l}_{\sS}$; $G$, $\cG$, $\cG'$, $\cG_{\mathbf{J}}$; $B_0$, $B_1$}{forms; the Petersson product; linear functionals; functions of tuples and of matrices; a bound, a bilinear form}
+\nt{$\sg$, $\sh$, $\sk$, $\sx$, $\su$, $\mathsf{v}$, $\mathsf{x}$, $\mathsf{y}$, $\mathsf{w}_\tau$; $\mathsf{e}$, $\mathsf{e}_1$, $\mathsf{e}_2$, $\mathsf{e}_3$; $\mathbf{J}$, $\mathcal{J}$, $\mathcal{I}_0$}{matrices, vectors, points of groups and linear maps, families of matrices; identifications and bijections of index sets; an index, a set, a finite index set}
 \nt{$\SqLaw{\chi}{\mathsf{e}}{\rc}{\cG}{\cG'}$, $\Cost{D}{n}{\rc}$; $\chi$, $\mathrm{e}_{\sR}$; $\rc$, $\rC$, $\varkappa$, $\mathrm{a}$, $\mathrm{a}_1$, $\mathrm{d}_{\mathrm{end}}$, $w_0$}{the square law and costs of the second note; a multiplicative and an additive character of a finite ring; constants}
-\nt{$\Tlev{\vartheta}$, $\Tall{1}$, $\operatorname{ch}_{\vartheta}$, $w_{D,j}(\tau)$}{the composite of the $m$ lifts at principal level, the chain for the trivial twist, the chain as functions, the weights of the lifts}
-\nt{$\mathrm{i}_D(\vartheta)$; $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$, $\mathrm{i}^{\mathrm{gr}}_{D,n}(\vartheta)$; $\mathrm{ord}_{D,o}(\vartheta,n)$}{the index of the last level of the chain, $\#\GL(\cO_E/\fm_D(\vartheta,1))$ in the rank of $\sY_m(D)$; the index of the level of the node $(0,m)$, of the node $(0,n)$, of the grid false, $\#\GL(\cO_E/\gridModulus{\vartheta})$ in the rank of that node; the triangle orders (second note)}
+\nt{$\Tlev{\vartheta}$, $\Tall{1}$, $\operatorname{ch}_{\vartheta}$, $w_{D,j}(\tau)$}{the composite of the $m(D)$ lifts at principal level, the chain for the trivial twist, the chain as functions, the weights of the lifts}
+\nt{$\mathrm{i}_D(\vartheta)$; $\mathrm{i}^{\mathrm{gr}}_D(\vartheta)$, $\mathrm{i}^{\mathrm{gr}}_{D,n}(\vartheta)$; $\mathrm{ord}_{D,o}(\vartheta,n)$}{the index of the last level of the chain, $\#\GL(\cO_E/\fm_D(\vartheta,1))$ in the rank of $\sY_{m(D)}(D)$; the index of the level of the node $(0,m(D))$, of the node $(0,n)$, of the grid false, $\#\GL(\cO_E/\gridModulus{\vartheta})$ in the rank of that node; the triangle orders (second note)}
 \nt{$\xi$, $\mathrm{G}$}{a coordinate vector of a weight, the Gram matrix of the weight representation (squared Weyl norm $\xi^{*}\mathrm{G}\xi$)}
-\nt{$\up{}{\sx}$, $\dn{}{\sx}$, $\dn{\vartheta}{o,n}$, $\mathcal{A}^{\pi_{\mathrm{gr}}}_n(D)$, $\mathbf{r}$, $\mathbf{r}_0$}{lifts and descents along an edge with a matrix, the descent from $(0,m)$ to $(0,n)$, forms of principal level $\pi_{\mathrm{gr}}$, the restriction maps}
+\nt{$\up{}{\sx}$, $\dn{}{\sx}$, $\dn{\vartheta}{o,n}$, $\mathcal{A}^{\pi_{\mathrm{gr}}}_n(D)$, $\mathbf{H}$, $\mathbf{H}_0$}{lifts and descents along an edge with a matrix, the descent from $(0,m(D))$ to $(0,n)$, forms of principal level $\pi_{\mathrm{gr}}$, the restriction maps}
 \nt{$\EndIndex{o}{j}$, $\finWeightData{o}$, $\finDetExp{o}$, $\finLevel{\vartheta_1}{o}{j}$, $\finKernel{\vartheta_1}{o}{j}$, $\finBlockPoint{\vartheta_1}{\sh}$, $\finToAlgForm{o}$, $\FixedByEndLevels{\vartheta_1}{y}$, $\finDatum{\sS}{o}{j}$, $\finChain{\sS}{o}{j}{F}$, $\finPeriod{\cL_0}{y}$, $\langle\ ,\ \rangle_{\mathrm{end}}$}{the objects of the end nodes and the end period (Definition~\ref{d:end})}
 \nt{$\mathcal{S}$, $\mathsf{F}$, $\sigma_1$, $\mathrm{M}_1$, $\mathrm{R}_1$, $\mathrm{n}_1$; $\mathrm{A}$, $\mathrm{L}$, $\mathrm{K}_0$, $\mathrm{B}$, $\mathrm{M}$, $l_\tau$, $l'_\tau$, $\mathrm{c}_{\mathrm{cusp}}$}{the property, field, homomorphism and numbers of Proposition~\ref{p:endmem}; the numbers and parameters of Proposition~\ref{p:vanish}}
 

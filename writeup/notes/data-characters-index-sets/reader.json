@@ -5,7 +5,7 @@
  "unit": "141",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "data-characters-index-sets.pdf",
- "pdf_sha256": "60f9091349062979d806f325ce9addd5100d26d12549182a74de46ba85620887",
+ "pdf_sha256": "b4f842c1825f29f014c1978267a0f0391eba7e93d56326c60323bf1354f21b6d",
  "pages": 26,
  "items": [
   {
@@ -130,15 +130,6 @@
    ]
   },
   {
-   "item": "d:target",
-   "title": "Definition 5.2",
-   "page": 8,
-   "dest": "theorem.5.2",
-   "declarations": [
-    "logLevelTarget"
-   ]
-  },
-  {
    "item": "l:sizes",
    "title": "Lemma 5.1",
    "page": 8,
@@ -167,15 +158,12 @@
    ]
   },
   {
-   "item": "d:tame",
-   "title": "Definition 6.1",
+   "item": "d:target",
+   "title": "Definition 5.2",
    "page": 9,
-   "dest": "theorem.6.1",
+   "dest": "theorem.5.2",
    "declarations": [
-    "TameChar",
-    "levelNorm",
-    "Twist",
-    "one"
+    "logLevelTarget"
    ]
   },
   {
@@ -190,20 +178,6 @@
    ]
   },
   {
-   "item": "d:index",
-   "title": "Definition 7.3",
-   "page": 10,
-   "dest": "theorem.7.3",
-   "declarations": [
-    "decle",
-    "InitIndex",
-    "X",
-    "shape",
-    "RowIndex",
-    "Y"
-   ]
-  },
-  {
    "item": "d:liftchar",
    "title": "Definition 6.2",
    "page": 10,
@@ -215,13 +189,29 @@
    ]
   },
   {
-   "item": "l:block",
-   "title": "Lemma 7.2",
+   "item": "d:tame",
+   "title": "Definition 6.1",
    "page": 10,
-   "dest": "theorem.7.2",
+   "dest": "theorem.6.1",
    "declarations": [
-    "instFintypeYT",
-    "card"
+    "TameChar",
+    "levelNorm",
+    "Twist",
+    "one"
+   ]
+  },
+  {
+   "item": "d:index",
+   "title": "Definition 7.3",
+   "page": 11,
+   "dest": "theorem.7.3",
+   "declarations": [
+    "decle",
+    "InitIndex",
+    "X",
+    "shape",
+    "RowIndex",
+    "Y"
    ]
   },
   {
@@ -234,6 +224,16 @@
     "basisNumber",
     "paramW",
     "signsW"
+   ]
+  },
+  {
+   "item": "l:block",
+   "title": "Lemma 7.2",
+   "page": 11,
+   "dest": "theorem.7.2",
+   "declarations": [
+    "instFintypeYT",
+    "card"
    ]
   },
   {
@@ -919,7 +919,7 @@
    "in_unit": true,
    "item": "d:target",
    "where": "Definition 5.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "logLevelTargetmemIcc",
@@ -1069,7 +1069,7 @@
    "in_unit": true,
    "item": "d:tame",
    "where": "Definition 6.1",
-   "page": 9
+   "page": 10
   },
   {
    "key": "levelNorm",
@@ -1084,7 +1084,7 @@
    "in_unit": true,
    "item": "d:tame",
    "where": "Definition 6.1",
-   "page": 9
+   "page": 10
   },
   {
    "key": "Twist",
@@ -1099,7 +1099,7 @@
    "in_unit": true,
    "item": "d:tame",
    "where": "Definition 6.1",
-   "page": 9
+   "page": 10
   },
   {
    "key": "one",
@@ -1114,7 +1114,7 @@
    "in_unit": true,
    "item": "d:tame",
    "where": "Definition 6.1",
-   "page": 9
+   "page": 10
   },
   {
    "key": "decld",
@@ -1264,7 +1264,7 @@
    "in_unit": true,
    "item": "l:block",
    "where": "Lemma 7.2",
-   "page": 10
+   "page": 11
   },
   {
    "key": "card",
@@ -1279,7 +1279,7 @@
    "in_unit": true,
    "item": "l:block",
    "where": "Lemma 7.2",
-   "page": 10
+   "page": 11
   },
   {
    "key": "decle",
@@ -1294,7 +1294,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 7.3",
-   "page": 10
+   "page": 11
   },
   {
    "key": "InitIndex",
@@ -1309,7 +1309,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 7.3",
-   "page": 10
+   "page": 11
   },
   {
    "key": "X",
@@ -1324,7 +1324,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 7.3",
-   "page": 10
+   "page": 11
   },
   {
    "key": "shape",
@@ -1339,7 +1339,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 7.3",
-   "page": 10
+   "page": 11
   },
   {
    "key": "RowIndex",
@@ -1354,7 +1354,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 7.3",
-   "page": 10
+   "page": 11
   },
   {
    "key": "Y",
@@ -1369,7 +1369,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 7.3",
-   "page": 10
+   "page": 11
   },
   {
    "key": "cardrowIndex",

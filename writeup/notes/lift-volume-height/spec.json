@@ -20,7 +20,7 @@
   "Nonempty n": "non-empty",
   "Nonempty n'": "non-empty",
   "NeZero N": "\\m{N\\ge1}",
-  "NeZero m": "\\m{m\\ge1}",
+  "NeZero m": "\\m{m(D)\\ge1}",
   "Fact l.Prime": "prime",
   "PadicPlace l": "embedding",
   "HasFiniteType Γ K": "double coset space is finite",
@@ -134,7 +134,7 @@
    "name": "carrierForm_spec",
    "id": "New.Rows.NaturalFormNear:23:7",
    "binders": {
-    "he": "Let $m$ be even",
+    "he": "Let $m(D)$ be even",
     "hc": "tame for"
    }
   },
@@ -262,7 +262,7 @@
    "id": "New.Rows.Separation:163:7",
    "binders": {
     "F": "\\m{F\\in\\Mgood{j}}",
-    "d": "divisible by~\\m{\\bar\\pi_g}",
+    "d": "divisible by~\\m{\\bar\\pi_g(D)}",
     "a": "integer~$a$"
    }
   },
@@ -670,7 +670,7 @@
    },
    "binders": {
     "h": "integers \\m{h\\ge0}",
-    "i": "\\m{0\\le i<m}"
+    "i": "\\m{0\\le i<m(D)}"
    }
   },
   {

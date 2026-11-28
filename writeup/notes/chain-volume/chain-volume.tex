@@ -190,9 +190,9 @@ mathematics\par}}
 \thispagestyle{empty}
 
 \textbf{Summary.} The rows of the proof are the good automorphic forms on an indefinite unitary group of rank~$r$,
-and the chain of lifts sends them, through $m$ theta lifts, to algebraic modular forms on a definite unitary group.
+and the chain of lifts sends them, through $m(D)$ theta lifts, to algebraic modular forms on a definite unitary group.
 This note proves that the volume of the chain on the rows, the determinant of its Gram operator, is a constant to
-the power of the dimension of the rows times the product of the volumes of $m$ single lifts, each taken at a
+the power of the dimension of the rows times the product of the volumes of $m(D)$ single lifts, each taken at a
 definite group of fixed rank and at the matching power of the twist. The constant depends on the twist, but only
 through quantities whose ratio to the untwisted one has controlled height. The proof compares Gram forms: by the
 artifact's inner product formula, a coset-sum form of the Rallis inner product formula, each Gram form is a constant
@@ -221,23 +221,23 @@ Definition~\ref{d:vol}.
 
 \statement{arith}{\phantomsection\label{t:A}\textbf{Theorem A} (the volume of the chain is a product).\enspace
 \emph{In Setting~\ref{set:data}, for all parameters~$P$ and all admissible data~$D$ for~$P$, with number of
-lifts~$m$, there is a function~$c$ from the $m$-fold twists of~$D$ to~$\CC$ with the following two properties.
+lifts~$m(D)$, there is a function~$c$ from the $m(D)$-fold twists of~$D$ to~$\CC$ with the following two properties.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=2pt]
-\item For every family $\theta=(\theta_{\ell,\iota})$ of $m$-fold twists of~$D$ that is fit for~$D$, the family
-\m{(\ell,\iota)\mapsto|c(\theta_{\ell,\iota})/c(1)|^{-2}} has height at most \m{m^2\cdot2\,t(D)\,x(D)^{999}}, where $x(D)$ is
+\item For every family $\theta=(\theta_{\ell,\iota})$ of $m(D)$-fold twists of~$D$ that is fit for~$D$, the family
+\m{(\ell,\iota)\mapsto|c(\theta_{\ell,\iota})/c(1)|^{-2}} has height at most \m{m(D)^2\cdot2\,t(D)\,x(D)^{999}}, where $x(D)$ is
 the first scale of~$D$ and \m{t(D)=5r}.
-\item For every $m$-fold twist~$\vartheta$ of~$D$,
+\item For every $m(D)$-fold twist~$\vartheta$ of~$D$,
 \[\chainVolume{D}{\vartheta}\ne0\qquad\text{and}\qquad
-\chainVolume{D}{\vartheta}=|c(\vartheta)|^{\dim\Row(D)}\cdot\prod_{j=1}^{m}\liftVolume{D}{\vartheta}{j}.\]
+\chainVolume{D}{\vartheta}=|c(\vartheta)|^{\dim\Row(D)}\cdot\prod_{j=1}^{m(D)}\liftVolume{D}{\vartheta}{j}.\]
 \end{enumerate}}}
-\leanline{\lean{volumeProduct}\sep property (a) is the formal text's ``$c$ costs \m{m\cdot m} squares''
+\leanline{\lean{volumeProduct}\sep property (a) is the formal text's ``$c$ costs \m{m(D)\cdot m(D)} squares''
 (Input~7)}
 
-Here $\chainVolume{D}{\vartheta}$ is the volume of the chain $\chainTheta{D}{\vartheta}$ of $m$ lifts on the rows,
+Here $\chainVolume{D}{\vartheta}$ is the volume of the chain $\chainTheta{D}{\vartheta}$ of $m(D)$ lifts on the rows,
 and $\liftVolume{D}{\vartheta}{j}$ is the volume of the $j$-th single lift, formed with the twist~$\vartheta^{j}$,
 on the good forms of its own source. The exponent \m{\dim\Row(D)} appears because all the volumes are determinants
 on spaces of this one dimension. Since \m{\dim\Row(D)>0} (Theorem~B of the handout), property~(b) gives
-\m{c(\vartheta)\ne0} for every $m$-fold twist~$\vartheta$, so that the family in~(a) is defined. The formal text does
+\m{c(\vartheta)\ne0} for every $m(D)$-fold twist~$\vartheta$, so that the family in~(a) is defined. The formal text does
 not need this remark, since it reads a quotient by zero as zero.
 
 \sect{The setting}{s:setting}
@@ -256,13 +256,13 @@ uses it.
 \begin{setting}[data, forms and lifts; all taken from other units]\label{set:data}
 \emph{Data.} $P=(N_0,d)$ are parameters and $D$ is admissible data for~$P$ (Setting~1 of the overview of the
 handout; the notes on Chapter~III). Attached to~$D$ are the CM field \m{E(D)} with its ring of
-integers~$\mathfrak{o}$, the number~$m$ of lifts, the rank~$r$, the step \m{t(D)=5r}, the first scale~\m{x(D)}, the second
-level \m{g(D)=g_0g_1} and the level \m{N(D)}, a prime (Setting~2 of the overview), the finite set of \kw{chosen
+integers~$\mathfrak{o}$, the number~$m(D)$ of lifts, the rank~$r$, the step \m{t(D)=5r}, the first scale~\m{x(D)}, the second
+level \m{g(D)=g_0(D)g_1(D)} and the level \m{N(D)}, a prime (Setting~2 of the overview), the finite set of \kw{chosen
 primes} of \m{E(D)}, and the finite group $\sfG(D)$, the product of the groups $\mathrm{GL}_r$ of the residue fields of the chosen primes. A
-\kw{lift index} is an integer~$j$ with \m{1\le j\le m}.
+\kw{lift index} is an integer~$j$ with \m{1\le j\le m(D)}.
 
-\emph{Spaces.} $Y_0(D),\dots,Y_m(D)$ are hermitian spaces over \m{E(D)}, the space $Y_i(D)$ of rank \m{r+i\,t(D)};
-$Y_0(D)$ is indefinite and $Y_m(D)$ is definite. For a lift index~$j$, $W_j(D)$ is a diagonal hermitian space of
+\emph{Spaces.} $Y_0(D),\dots,Y_{m(D)}(D)$ are hermitian spaces over \m{E(D)}, the space $Y_i(D)$ of rank \m{r+i\,t(D)};
+$Y_0(D)$ is indefinite and $Y_{m(D)}(D)$ is definite. For a lift index~$j$, $W_j(D)$ is a diagonal hermitian space of
 rank~$r$.
 
 \emph{Forms of principal level.} For a hermitian space~$V$ of rank~$r$ over \m{E(D)}, $\Mf_D(V)$ is the space of
@@ -284,9 +284,9 @@ Hecke operators, and \m{\Mf_D(V)[p]} is the space of the forms on which each of 
 \emph{Twists.} A \kw{tame character} of~$D$ is a character~$\vartheta$ of the norm-one ideles of \m{E(D)}, trivial
 on the norm-one elements of \m{E(D)} and at the infinite places, at most tamely ramified, with a finite
 set~\m{Q(\vartheta)} of primes outside of which it is unramified; \m{Q(\vartheta)} contains the complex conjugate
-of none of its members, and the norms of its members are prime to \m{g(D)N(D)}. It is an \kw{$m$-fold twist} if
-$\vartheta^{n}$ is ramified at every prime of \m{Q(\vartheta)} for \m{1\le n\le m}. The trivial character~$1$ is
-an $m$-fold twist with \m{Q(1)=\emptyset}, and every power $\vartheta^{n}$ is a tame character with
+of none of its members, and the norms of its members are prime to \m{g(D)N(D)}. It is an \kw{$m(D)$-fold twist} if
+$\vartheta^{n}$ is ramified at every prime of \m{Q(\vartheta)} for \m{1\le n\le m(D)}. The trivial character~$1$ is
+an $m(D)$-fold twist with \m{Q(1)=\emptyset}, and every power $\vartheta^{n}$ is a tame character with
 \m{Q(\vartheta^{n})=Q(\vartheta)}. For an integer \m{e\ge0}, \m{\mathfrak{m}_D(\vartheta,e)} is the ideal of
 \m{E(D)} equal to the $e$-th power of the product of the chosen primes times the product of the primes in
 \m{Q(\vartheta)}, and \m{|\mathfrak{o}/\mathfrak{m}_D(\vartheta,e)|} is the number of elements of its residue ring.
@@ -299,10 +299,10 @@ determinant polynomials and the carrier}). The \kw{adjoint lift}
 \[\alift_D(\vartheta,j)\colon\Mf_D(W_j(D))\longrightarrow\Ff(O_D(\vartheta,j))\]
 is the adjoint of a theta lift from the definite space to~$W_j(D)$.
 
-\emph{The chain.} For an $m$-fold twist~$\vartheta$, the linear map
-\m{\chain_D(\vartheta)\colon\Mf_D(Y_0(D))\to\mathcal{A}_{D,\vartheta}} is the composite of $m$ theta lifts
-\m{Y_0(D)\to Y_1(D)\to\dots\to Y_m(D)}, the $i$-th formed with~$\vartheta^{i}$, with values in a finite-dimensional
-inner product space $\mathcal{A}_{D,\vartheta}$ of algebraic modular forms on the definite space~$Y_m(D)$.
+\emph{The chain.} For an $m(D)$-fold twist~$\vartheta$, the linear map
+\m{\chain_D(\vartheta)\colon\Mf_D(Y_0(D))\to\mathcal{A}_{D,\vartheta}} is the composite of $m(D)$ theta lifts
+\m{Y_0(D)\to Y_1(D)\to\dots\to Y_{m(D)}(D)}, the $i$-th formed with~$\vartheta^{i}$, with values in a finite-dimensional
+inner product space $\mathcal{A}_{D,\vartheta}$ of algebraic modular forms on the definite space~$Y_{m(D)}(D)$.
 
 \emph{Heights and fit families.} A family \m{Z=(Z_{\ell,\iota})} of complex numbers, indexed by the pairs of a
 prime~$\ell$ and a field isomorphism~$\iota$ from~$\CC$ to an algebraic closure of~$\mathbb{Q}_\ell$, has
@@ -310,7 +310,7 @@ prime~$\ell$ and a field isomorphism~$\iota$ from~$\CC$ to an algebraic closure 
 and real numbers~$\eta_\ell$ with \m{|\sigma(H)|\le e^{\alpha}} for all \m{\sigma\in\AutC},
 \m{|\iota(H\,Z_{\ell,\iota})|_\ell\le e^{\eta_\ell}} for all \m{(\ell,\iota)}, and such that $\alpha$ plus the sum of
 the~$\eta_\ell$ over the primes~$\ell$ below any sufficiently large bound is at most~$h$. A family
-\m{\theta=(\theta_{\ell,\iota})} of $m$-fold twists of~$D$, with the same index set, may be \kw{fit for~$D$}; the
+\m{\theta=(\theta_{\ell,\iota})} of $m(D)$-fold twists of~$D$, with the same index set, may be \kw{fit for~$D$}; the
 definition belongs to Chapter~VIII and enters this note only through Input~7.
 \end{setting}
 
@@ -319,13 +319,13 @@ For a linear map~$u$ between finite-dimensional inner product spaces, the \kw{vo
 real number \m{\ge0} with \m{\vol(u)^2=\det(u^{*}u)}; it vanishes exactly when $u$ is not injective. In
 Setting~\ref{set:data}:
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.3em,itemsep=2pt]
-\item for an $m$-fold twist~$\vartheta$ of~$D$ and a lift index~$j$, the \kw{lift volume} is
+\item for an $m(D)$-fold twist~$\vartheta$ of~$D$ and a lift index~$j$, the \kw{lift volume} is
 \[\liftVolume{D}{\vartheta}{j}=\vol(u)^2=\det(u^{*}u),\]
 where \m{u\colon\Mg_D(W_j(D))\to\Ff(O_D(\vartheta^{j},j))} is the restriction of \m{\alift_D(\vartheta^{j},j)}, the
 adjoint lift for the twist~$\vartheta^{j}$, to the good forms;
-\item for an $m$-fold twist~$\vartheta$ of~$D$, the \kw{chain of lifts on the rows} is the restriction
+\item for an $m(D)$-fold twist~$\vartheta$ of~$D$, the \kw{chain of lifts on the rows} is the restriction
 \[\chainTheta{D}{\vartheta}=\chain_D(\vartheta)\big|_{\Row(D)}\colon\ \Row(D)\to\mathcal{A}_{D,\vartheta};\]
-\item for an $m$-fold twist~$\vartheta$ of~$D$, the \kw{volume of the chain} is
+\item for an $m(D)$-fold twist~$\vartheta$ of~$D$, the \kw{volume of the chain} is
 \[\chainVolume{D}{\vartheta}=\vol(\chainTheta{D}{\vartheta})^2=\det(\chainTheta{D}{\vartheta}^{*}\,\chainTheta{D}{\vartheta}).\]
 \end{enumerate}
 Both volumes are real numbers \m{\ge0}, regarded as complex numbers.
@@ -348,34 +348,34 @@ unconditionally, and \m{\delta_D(\vartheta)\ne0} is the \kw{Gram factor}: a rati
 groups that depends only on the chosen primes and on \m{Q(\vartheta)}.
 
 \vspace{3pt}\textbf{Input 2} (unit \emph{Exchange}; the first lift of each row of the triangle).\enspace For every
-$m$-fold twist~$\vartheta$ there are a family of inner product spaces of forms \m{F_\vartheta(i,n)}, for
-\m{i+n\le m}, with linear maps \m{a_\vartheta(i,n)\colon F_\vartheta(i,n)\to F_\vartheta(i,n+1)}, which are theta
+$m(D)$-fold twist~$\vartheta$ there are a family of inner product spaces of forms \m{F_\vartheta(i,n)}, for
+\m{i+n\le m(D)}, with linear maps \m{a_\vartheta(i,n)\colon F_\vartheta(i,n)\to F_\vartheta(i,n+1)}, which are theta
 lifts, isometric embeddings \m{\jmath_i\colon\Mf_D(Y_0(D))\to F_\vartheta(i,0)}, and positive integers
-\m{N_n(\vartheta)}, for \m{0\le n\le m}. For every \m{i<m} there is \m{C_i\in\CC} such that for every $m$-fold
+\m{N_n(\vartheta)}, for \m{0\le n\le m(D)}. For every \m{i<m(D)} there is \m{C_i\in\CC} such that for every $m(D)$-fold
 twist~$\vartheta$ and all \m{z,y\in\Mf_D(Y_0(D))}
 \[N_0(\vartheta)\,\ip{a_\vartheta(i,0)\jmath_i z}{a_\vartheta(i,0)\jmath_i y}=C_i\sum_{\gamma}R_{D}(\vartheta^{i+1},i+1,Y_0(D);z,y;\gamma).\]
 
 \vspace{3pt}\textbf{Input 3} (unit \emph{Exchange}; the Gram form of the weighted chain).\enspace Let
-\m{u_\vartheta\colon F_\vartheta(0,0)\to F_\vartheta(0,m)} be the composite of the maps
-\m{N_n(\vartheta)\,a_\vartheta(0,n)}, \m{0\le n<m}. Suppose that for every $m$-fold twist~$\vartheta$ and every
-\m{i<m} an endomorphism \m{S(\vartheta,i)} of \m{\Row(D)} is given with
+\m{u_\vartheta\colon F_\vartheta(0,0)\to F_\vartheta(0,m(D))} be the composite of the maps
+\m{N_n(\vartheta)\,a_\vartheta(0,n)}, \m{0\le n<m(D)}. Suppose that for every $m(D)$-fold twist~$\vartheta$ and every
+\m{i<m(D)} an endomorphism \m{S(\vartheta,i)} of \m{\Row(D)} is given with
 \m{N_0(\vartheta)\ip{a_\vartheta(i,0)\jmath_i z}{a_\vartheta(i,0)\jmath_i y}=\ip{z}{S(\vartheta,i)y}} for all
-\m{z\in\Mf_D(Y_0(D))} and \m{y\in\Row(D)}. Then there is a function~$\kappa$ from the $m$-fold twists to~$\CC$ that
-costs \m{m\cdot m} squares (Input~7), and for every $m$-fold twist~$\vartheta$ there is an endomorphism \m{T(\vartheta)}
-of \m{\Row(D)} with \m{\det T(\vartheta)=\prod_{i<m}\det S(\vartheta,i)} and
-\[\ip{u_\vartheta\jmath_0z}{u_\vartheta\jmath_0y}=\kappa(\vartheta)\,\frac{N_0(\vartheta)\,N_1(\vartheta)^{m}}{N_m(\vartheta)}\,\ip{z}{T(\vartheta)y}\]
+\m{z\in\Mf_D(Y_0(D))} and \m{y\in\Row(D)}. Then there is a function~$\kappa$ from the $m(D)$-fold twists to~$\CC$ that
+costs \m{m(D)\cdot m(D)} squares (Input~7), and for every $m(D)$-fold twist~$\vartheta$ there is an endomorphism \m{T(\vartheta)}
+of \m{\Row(D)} with \m{\det T(\vartheta)=\prod_{i<m(D)}\det S(\vartheta,i)} and
+\[\ip{u_\vartheta\jmath_0z}{u_\vartheta\jmath_0y}=\kappa(\vartheta)\,\frac{N_0(\vartheta)\,N_1(\vartheta)^{m(D)}}{N_{m(D)}(\vartheta)}\,\ip{z}{T(\vartheta)y}\]
 for all \m{z\in\Mf_D(Y_0(D))} and \m{y\in\Row(D)}.}
 
 \inputbox{\textbf{Inputs from other units, continued.}
 
-\vspace{4pt}\textbf{Input 4} (unit \emph{Exchange}; the chain at its level).\enspace For every $m$-fold
+\vspace{4pt}\textbf{Input 4} (unit \emph{Exchange}; the chain at its level).\enspace For every $m(D)$-fold
 twist~$\vartheta$ the map \m{\chain_D(\vartheta)} is injective. Let \m{I(\vartheta)} be the index of the level of
-\m{\mathcal{A}_{D,\vartheta}} in the stabiliser of the standard lattice of~$Y_m(D)$, and let $\omega$ be the dimension
+\m{\mathcal{A}_{D,\vartheta}} in the stabiliser of the standard lattice of~$Y_{m(D)}(D)$, and let $\omega$ be the dimension
 of the weight of \m{\mathcal{A}_{D,\vartheta}}, a positive integer that does not depend on~$\vartheta$. Then
 \m{\ip{\chain_D(\vartheta)z}{\chain_D(\vartheta)y}=I(\vartheta)\,\omega\,\ip{u_\vartheta\jmath_0z}{u_\vartheta\jmath_0y}}
 for all \m{z,y\in\Mf_D(Y_0(D))}. Moreover there are a number~$G$ and an integer~$l$ with
-\[I(\vartheta)=G\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}\cdot\delta_D(\vartheta)^{m}\cdot\frac{N_m(\vartheta)}{N_0(\vartheta)\,N_1(\vartheta)^{m}}
-\qquad\text{for every $m$-fold twist }\vartheta.\]
+\[\begin{aligned}I(\vartheta)&=G\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}\cdot\delta_D(\vartheta)^{m(D)}\cdot\frac{N_{m(D)}(\vartheta)}{N_0(\vartheta)\,N_1(\vartheta)^{m(D)}}\\
+&\qquad\text{for every $m(D)$-fold twist }\vartheta.\end{aligned}\]
 
 \vspace{3pt}\textbf{Input 5} (unit \emph{Trace}; one Hecke element for two Rallis series).\enspace Let
 $\vartheta$ be a tame character of~$D$ and $j$ a lift index, let $V$ and~$V'$ be hermitian spaces of rank~$r$ over
@@ -391,15 +391,15 @@ index~$j$ and every \m{T\in\Hk_D}, the determinants of~$T$ on \m{\Mg_D(Y_0(D))} 
 and \m{\dim\Row(D)=\dim\Mg_D(W_j(D))}.
 
 \vspace{3pt}\textbf{Input 7} (unit \emph{Exchange}; the cost of squares).\enspace For an integer \m{n\ge0}, a
-function~$c$ from the $m$-fold twists of~$D$ to~$\CC$ \kw{costs $n$ squares} if, for every family~$\theta$ of
-$m$-fold twists that is fit for~$D$, the family \m{(\ell,\iota)\mapsto|c(\theta_{\ell,\iota})/c(1)|^{-2}} has height
+function~$c$ from the $m(D)$-fold twists of~$D$ to~$\CC$ \kw{costs $n$ squares} if, for every family~$\theta$ of
+$m(D)$-fold twists that is fit for~$D$, the family \m{(\ell,\iota)\mapsto|c(\theta_{\ell,\iota})/c(1)|^{-2}} has height
 at most \m{n\cdot2\,t(D)\,x(D)^{999}}. (i) If $c$ costs $n$ squares, $c'$ costs $n'$ squares and \m{n+n'\le n''}, then
 the product \m{c\,c'} costs $n''$ squares. (ii) If there are a real number~$G'$, an integer \m{e\ge0} and an
-integer~$l'$ with \m{|c(\vartheta)|^2=G'\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,e)|^{\,l'}} for every $m$-fold
+integer~$l'$ with $|c(\vartheta)|^2=G'\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,e)|^{\,l'}$ for every $m(D)$-fold
 twist~$\vartheta$, then $c$ costs $0$ squares.}
 
-Property~(a) of Theorem~A says that $c$ costs \m{m\cdot m} squares, and the function~$\kappa$ of Input~3 costs
-\m{m\cdot m} squares. Inputs 1 and~2 rest on the artifact's coset-sum (doubling) form of the Rallis inner product
+Property~(a) of Theorem~A says that $c$ costs \m{m(D)\cdot m(D)} squares, and the function~$\kappa$ of Input~3 costs
+\m{m(D)\cdot m(D)} squares. Inputs 1 and~2 rest on the artifact's coset-sum (doubling) form of the Rallis inner product
 formula for a theta lift~$L$ in the stable range,
 \[\ip{Ly'}{Ly}=A\,c_F\sum_\gamma\rho(\gamma)\,\ip{y'}{R(\gamma)y},\]
 with a constant \m{A\ne0}, the mass~$c_F$ of the finite datum, a right translation \m{R(\gamma)} and a matrix
@@ -410,7 +410,7 @@ arithmetic quotients}, J.\ reine angew.\ Math.\ 428 (1992), §2, Theorem~2.1, eq
 classes these as analogues: that the formal statement is a special case of the cited ones is not supported by the
 citations, and the uniform constant, the measures, the evaluation as a coset sum and the injectivity would each
 need an argument. So the note does not call Inputs 1 and~2 instances of the classical formula. In Input~2 the spaces \m{F_\vartheta(i,n)} form a triangle whose row \m{i=0} is the chain
-\m{Y_0(D)\to\dots\to Y_m(D)}; the other rows serve the proof of Input~3 only.
+\m{Y_0(D)\to\dots\to Y_{m(D)}(D)}; the other rows serve the proof of Input~3 only.
 
 \sect{Proofs}{s:proofs}
 \begin{lemma}[a Gram form determines the volume]\label{l:gram}
@@ -430,7 +430,7 @@ So \m{u^{*}u=aS}, and
 Fix $P$ and~$D$, and write \m{n_0=\dim\Row(D)}.
 
 \emph{The single lifts.} Take the numbers \m{A_j\ne0} of Input~1 and the numbers~$C_i$ of Input~2. Let
-$\vartheta$ be an $m$-fold twist and \m{0\le i<m}. The power \m{\vartheta^{i+1}} is a tame character with
+$\vartheta$ be an $m(D)$-fold twist and \m{0\le i<m(D)}. The power \m{\vartheta^{i+1}} is a tame character with
 \m{Q(\vartheta^{i+1})=Q(\vartheta)}, so \m{\delta_D(\vartheta^{i+1})=\delta_D(\vartheta)}. Input~1, for the tame
 character \m{\vartheta^{i+1}} and the lift index \m{i+1}, and Input~2 give two series of Rallis terms with the same
 parameters \m{(\vartheta^{i+1},i+1)}, one on \m{W_{i+1}(D)} with the constant \m{A_{i+1}\delta_D(\vartheta)} and one
@@ -452,21 +452,21 @@ the first identity the hypothesis of Input~3 holds. Take $\kappa$ and the endomo
 Input~3. With Input~4, for \m{z,y\in\Row(D)},
 \begin{align*}
 \ip{\chainTheta{D}{\vartheta}z}{\chainTheta{D}{\vartheta}y}
-&=I(\vartheta)\,\omega\,\kappa(\vartheta)\,\frac{N_0(\vartheta)N_1(\vartheta)^{m}}{N_m(\vartheta)}\,\ip{z}{T(\vartheta)y}\\
-&=G\,|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}\,\delta_D(\vartheta)^{m}\,\omega\,\kappa(\vartheta)\,\ip{z}{T(\vartheta)y}.
+&=I(\vartheta)\,\omega\,\kappa(\vartheta)\,\frac{N_0(\vartheta)N_1(\vartheta)^{m(D)}}{N_{m(D)}(\vartheta)}\,\ip{z}{T(\vartheta)y}\\
+&=G\,|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}\,\delta_D(\vartheta)^{m(D)}\,\omega\,\kappa(\vartheta)\,\ip{z}{T(\vartheta)y}.
 \end{align*}
 By Lemma~\ref{l:gram} and the formula for \m{\det T(\vartheta)},
 \begin{equation}\label{e:chain}
-\chainVolume{D}{\vartheta}=\bigl(G\,|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}\,\delta_D(\vartheta)^{m}\,\omega\,\kappa(\vartheta)\bigr)^{n_0}
-\cdot\prod_{i<m}C_i^{\,n_0}\det\bigl(T_{\vartheta,i}\mid\Row(D)\bigr).
+\chainVolume{D}{\vartheta}=\bigl(G\,|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}\,\delta_D(\vartheta)^{m(D)}\,\omega\,\kappa(\vartheta)\bigr)^{n_0}
+\cdot\prod_{i<m(D)}C_i^{\,n_0}\det\bigl(T_{\vartheta,i}\mid\Row(D)\bigr).
 \end{equation}
 
 \emph{Comparison.} By Input~6 the determinants of $T_{\vartheta,i}$ on \m{\Row(D)=\Mg_D(Y_0(D))} and on
 \m{\Mg_D(W_{i+1}(D))} agree. Insert this into \eqref{e:chain} and write
 \[C_i^{\,n_0}\,\delta_D(\vartheta)^{n_0}=(C_i/A_{i+1})^{n_0}\,(A_{i+1}\,\delta_D(\vartheta))^{n_0},\]
-which is allowed since \m{A_{i+1}\ne0}. By the identities \eqref{e:single} for \m{i<m},
-\[\chainVolume{D}{\vartheta}=c(\vartheta)^{n_0}\cdot\prod_{j=1}^{m}\liftVolume{D}{\vartheta}{j},\qquad
-c(\vartheta)=\kappa(\vartheta)\cdot\prod_{i<m}\frac{C_i}{A_{i+1}}\cdot\omega\cdot G\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}.\]
+which is allowed since \m{A_{i+1}\ne0}. By the identities \eqref{e:single} for \m{i<m(D)},
+\[\chainVolume{D}{\vartheta}=c(\vartheta)^{n_0}\cdot\prod_{j=1}^{m(D)}\liftVolume{D}{\vartheta}{j},\qquad
+c(\vartheta)=\kappa(\vartheta)\cdot\prod_{i<m(D)}\frac{C_i}{A_{i+1}}\cdot\omega\cdot G\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{\,l}.\]
 The volumes are real and \m{\ge0}. Taking absolute values on both sides gives the formula of~(b), with
 \m{|c(\vartheta)|^{n_0}} in the place of \m{c(\vartheta)^{n_0}}.
 
@@ -475,8 +475,8 @@ The volumes are real and \m{\ge0}. Taking absolute values on both sides gives th
 
 \emph{The cost.} Write \m{c=\kappa\cdot c_0}. The function~$c_0$ satisfies
 \m{|c_0(\vartheta)|^2=G'\cdot|\mathfrak{o}/\mathfrak{m}_D(\vartheta,0)|^{2l}} with a real number~$G'$ that does not
-depend on~$\vartheta$, so it costs $0$ squares by Input~7\,(ii). The function~$\kappa$ costs \m{m\cdot m}
-squares. By Input~7\,(i), with \m{m\cdot m+0\le m\cdot m}, the function~$c$ costs \m{m\cdot m} squares, which
+depend on~$\vartheta$, so it costs $0$ squares by Input~7\,(ii). The function~$\kappa$ costs \m{m(D)\cdot m(D)}
+squares. By Input~7\,(i), with \m{m(D)\cdot m(D)+0\le m(D)\cdot m(D)}, the function~$c$ costs \m{m(D)\cdot m(D)} squares, which
 is~(a).
 \end{proof}
 \leanline{\lean{volumeProduct}\sep the formal proof takes absolute values of the two identities given by
@@ -562,7 +562,7 @@ the lift index \m{i+1}. That the terms of the first series are the Rallis terms 
 to the same terms. Input~2 above is worded with these identifications made.
 \item \emph{Arguments that the formal statements leave to Lean.} In the definition of the volume of the chain the
 twist is written without its type, and in the definition of the lift volume the index~$j$ is; Lean infers that
-the first is an $m$-fold twist and the second a lift index, from the maps they are given to. In
+the first is an $m(D)$-fold twist and the second a lift index, from the maps they are given to. In
 Lemma~\ref{l:equiv} the form~$y$ and in Lemmas \ref{l:equiv} and~\ref{l:range} the twist~$\vartheta$ are written
 without types as well; that $\vartheta$ is a tame character, not necessarily a twist, was read off the definition
 of the adjoint lift.
@@ -580,7 +580,7 @@ eight declarations, and the Lean statements of the inputs in their files: the co
 the inner product formula for one lift, the formula for the first lift of a row, the statement about the Gram
 form of a weighted chain in a triangle together with the definition of a triangle, the index of the last level
 and the norm of the chain at its level, the common Hecke element, and the two statements about good forms on
-different spaces; also the Lean definitions of tame characters, twists, $m$-fold twists, forms of principal level,
+different spaces; also the Lean definitions of tame characters, twists, $m(D)$-fold twists, forms of principal level,
 good forms, rows, heights and fit families. I did not read the proofs of the inputs. The reader of the dossier
 notes that no second reader had looked at it. After the dossier was frozen, the second reader of the write-up compared the readings of all statements of the unit
 with the Lean text and sampled its structured proofs (her message to the writer of 26 November 2026); for this note
@@ -607,7 +607,7 @@ integers are introduced in the Setting; the implicit arguments of the last three
 \quoted{liftVolume}
 \quoted{chainTheta}
 \quoted{chainVolume}
-In these texts {\leanfont D.MFoldTwist} is the type of the $m$-fold twists of~$D$, {\leanfont D.goodLift} the
+In these texts {\leanfont D.MFoldTwist} is the type of the $m(D)$-fold twists of~$D$, {\leanfont D.goodLift} the
 adjoint lift restricted to the good forms, {\leanfont D.iotaAtLevel} the map \m{\chain_D(\vartheta)},
 {\leanfont D.rows} the space \m{\Row(D)}, {\leanfont D.rowDim} its dimension, {\leanfont normDet} the volume
 factor, and {\leanfont D.CostsSquares} the notion of Input~7.
@@ -618,15 +618,15 @@ factor, and {\leanfont D.CostsSquares} the notion of Input~7.
 \begin{multicols}{2}
 \nt{$P=(N_0,d)$, $D$}{parameters; admissible data for~$P$}
 \nt{$E(D)$}{the CM field of the data}
-\nt{$m$, $r$, $t(D)$, $x(D)$}{number of lifts; rank of the rows; the step \m{5r}; the first scale}
+\nt{$m(D)$, $r$, $t(D)$, $x(D)$}{number of lifts; rank of the rows; the step \m{5r}; the first scale}
 \nt{$g(D)$, $N(D)$}{the two levels of the data}
 \nt{$\sfG(D)$}{the finite group of the chosen primes}
-\nt{$j$, $i$, $n$, $e$}{a lift index; a row index \m{<m}; integers \m{\ge0}}
+\nt{$j$, $i$, $n$, $e$}{a lift index; a row index \m{<m(D)}; integers \m{\ge0}}
 \nt{$Y_i(D)$, $W_j(D)$}{the hermitian spaces of the chain; of the $j$-th single lift}
 \nt{$V$, $V'$}{hermitian spaces of rank~$r$}
 \nt{$\Mf_D(V)$, $\Mg_D(V)$}{forms of principal level on~$V$; the good ones}
 \nt{$\Row(D)$, $n_0$}{the rows; their dimension}
-\nt{$e_0(D)$, $\idem(\mathbf{c})$, $\mathbf{c}$}{the good idempotent; the idempotent of a tuple of labels; a tuple}
+\nt{$e_0(D)$, $\idem(\mathbf{c})$, $\mathbf{c}$}{the good idempotent; the idempotent of a tuple of labels; a tuple of labels}
 \nt{$\Hk_D$, $T$, $T_V$, $T_{\vartheta,i}$}{the Hecke algebra; an element; its action on~$\Mf_D(V)$; the element
 of the proof}
 \nt{$p$, $\Mf_D(V)[p]$}{a Hecke eigensystem; its eigenspace}
@@ -635,7 +635,7 @@ of the proof}
 \m{Q(\vartheta)}; the ring of integers of \m{E(D)}}
 \nt{$O_D(\vartheta,j)$, $\Ff(O_D(\vartheta,j))$}{the auxiliary pair; its space of algebraic forms}
 \nt{$\alift_D(\vartheta,j)$}{the adjoint lift}
-\nt{$\chain_D(\vartheta)$, $\mathcal{A}_{D,\vartheta}$}{the chain of $m$ lifts; its target}
+\nt{$\chain_D(\vartheta)$, $\mathcal{A}_{D,\vartheta}$}{the chain of $m(D)$ lifts; its target}
 \nt{$\chainTheta{D}{\vartheta}$}{the chain restricted to the rows}
 \nt{$\vol(u)$, $u^{*}$}{the volume factor of a linear map~$u$; its adjoint}
 \nt{$\liftVolume{D}{\vartheta}{j}$, $\chainVolume{D}{\vartheta}$}{the lift volume; the volume of the chain}
@@ -643,9 +643,9 @@ of the proof}
 lift}
 \nt{$\ell$, $\iota$, $\sigma$}{a prime; a field isomorphism from~$\CC$ to an algebraic closure of~$\mathbb{Q}_\ell$;
 an automorphism of~$\CC$}
-\nt{$\theta=(\theta_{\ell,\iota})$}{a family of $m$-fold twists}
+\nt{$\theta=(\theta_{\ell,\iota})$}{a family of $m(D)$-fold twists}
 \nt{$Z$, $h$, $H$, $\alpha$, $\eta_\ell$}{a family of complex numbers; the objects of a height bound}
-\nt{$c$, $c'$, $c_0$, $\kappa$}{functions on the $m$-fold twists}
+\nt{$c$, $c'$, $c_0$, $\kappa$}{functions on the $m(D)$-fold twists}
 \nt{$A_j$, $C_i$, $G$, $G'$, $l$, $l'$, $\omega$}{the constants of the inputs}
 \nt{$\delta_D(\vartheta)$, $I(\vartheta)$, $N_n(\vartheta)$}{the Gram factor; the index of the last level; the
 weights of the triangle}

@@ -5,7 +5,7 @@
  "unit": "148",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "filling-box-partitions.pdf",
- "pdf_sha256": "050c8fbd0b44dfdfd64546d9be24c98f97e80a910ce179e55459a467af80fde0",
+ "pdf_sha256": "c33a0e7496cf60385bd22d53d545b027d23e3e6b4cae05ccbd99f4f84e5e3cc5",
  "pages": 34,
  "items": [
   {
@@ -20,7 +20,7 @@
   {
    "item": "t:B",
    "title": "Theorem B",
-   "page": 2,
+   "page": 3,
    "dest": "section*.2",
    "declarations": [
     "tsumclassCutoffboxle"
@@ -47,7 +47,7 @@
   {
    "item": "t:E",
    "title": "Theorem E",
-   "page": 3,
+   "page": 4,
    "dest": "section*.5",
    "declarations": [
     "hasSumamplitudeSumchangeofweight"
@@ -667,7 +667,7 @@
    "in_unit": true,
    "item": "t:E",
    "where": "Theorem E",
-   "page": 3
+   "page": 4
   },
   {
    "key": "amplitudeSummove",
@@ -1507,7 +1507,7 @@
    "in_unit": true,
    "item": "t:B",
    "where": "Theorem B",
-   "page": 2
+   "page": 3
   },
   {
    "key": "existsclassUnipmulmemboxedPoints",

@@ -298,6 +298,7 @@
 \newcommand{\gpar}[5]{\operatorname{gpar}^{#1,#2}_{#3,#4}(D,#5)}
 \newcommand{\gwt}[3]{\operatorname{gw}_{D}(#1,#2,#3)}
 \newcommand{\ghar}[9]{\operatorname{har}_{D}(#1,#2,#3,#4;#5;#6,#7;#8,#9)}
+\newcommand{\muD}[1]{\mu(#1)}                      % the exponent of the data
 \newcommand{\gmod}[1]{\mathfrak{m}_{D}(#1)}
 \newcommand{\tmod}[2]{\mathfrak{m}^{\triangle}_{D}(#1,#2)}
 \newcommand{\lmod}[2]{\mathfrak{m}_{D}(#1;#2)}
@@ -357,7 +358,7 @@ owner. The Lean text read is \PinText; Appendix~A is the concordance of \ConcDec
 
 \sect{The statements}{s:intro}
 The notation is that of Section~\ref{s:setting}. In particular $D$ is admissible data for parameters $P=(N_0,d)$,
-with scales $x,x_1,b$, exponent~$\mu$ and number of lifts~$m$; $\ED{D}$ is its CM field, with infinite
+with scales $\xD{D}$, $\xoD{D}$, $\bD{D}$, exponent~$\muD{D}$ and number of lifts~$\mD{D}$; $\ED{D}$ is its CM field, with infinite
 places~$\tau$; $\wt{D}{j}{\tau}$ are the weights of Chapter~III; and $\logTarget{D}$, $\levelN{D}$, $\piN{D}$,
 $\omD{D}{w}$, $\muZero{D}{j}$, $\liftChar{D}{\vartheta}{j}$, $\liftTame{D}{\vartheta}{j}$ are defined in
 Sections \ref{s:chosen} to~\ref{s:tame}.
@@ -400,8 +401,8 @@ Section~\ref{s:branching}.
 \statement{arith}{\phantomsection\label{t:C}\textbf{Theorem C (branching pairing).}\enspace Let $E$ be a CM field
 with a CM type, $n$ a non-empty finite index set and $n'$ a finite index set, $(\kappa,e)$ and $(\kappa',e')$
 weights for~$E$, $l=(l_\tau)$ and $l'=(l'_\tau)$ families of maps $l_\tau\colon n\to\ZZ$, $l'_\tau\colon n'\to\ZZ$,
-$\sigma\colon n\sqcup\{\pt\}\to n'$ a bijection, and $\mathbf{s}$, $\mathbf{r}$, $\mathbf{t}$ signs on $n$, on
-$\{\pt\}$ and on~$n'$. Suppose that $(\mathbf{s}\sqcup\mathbf{r})\circ\sigma^{-1}=\mathbf{t}$ and $\mathbf{t}=1$;
+$\sigma\colon n\sqcup\{\pt\}\to n'$ a bijection, and $\mathbf{s}$, $\mathfrak{Y}$, $\mathbf{t}$ signs on $n$, on
+$\{\pt\}$ and on~$n'$. Suppose that $(\mathbf{s}\sqcup\mathfrak{Y})\circ\sigma^{-1}=\mathbf{t}$ and $\mathbf{t}=1$;
 that $l'$ is the doubled Harish-Chandra parameter of $(\kappa,e)$ and $-l$ is the
 doubled Harish-Chandra parameter of $(\kappa',e')$; and that $l$ and $l'$ interlace: for every infinite
 place~$\tau$ and every integer~$y$,
@@ -438,7 +439,7 @@ natural number~$j$; $\vartheta$ is a tame character of~$D$ (Definition~\ref{d:ta
 $\mD{D}$-fold twist; $\psi$ is a family $(\psi_w)_w$ of characters of the residue fields of~$\ED{D}$. In
 Definition~\ref{d:block} and Lemma~\ref{l:block}, $S$, $T$ and $\alpha$ are sets. In Theorem~C, $E$ is a CM field,
 $n$ and $n'$ are finite index sets, $n$ non-empty, and $\kappa,\kappa'$, $e,e'$, $l,l'$,
-$\mathbf{s},\mathbf{r},\mathbf{t}$, $\sigma$ are as stated there; in Lemma~\ref{l:gridcharweight}, $n$ and $n'$ are
+$\mathbf{s},\mathfrak{Y},\mathbf{t}$, $\sigma$ are as stated there; in Lemma~\ref{l:gridcharweight}, $n$ and $n'$ are
 finite index sets. In Section~\ref{s:grid}, $z$ and $c$ are elements of $\{0,1\}$, $I$ is a set, and
 $i,i',j,j',a,l$ are natural numbers, and the offsets $u$, $v$ of a node on the grids (Definition~\ref{d:grid}) are natural numbers. Every other letter is bound by the statement that uses it.
 \end{conventions}
@@ -446,22 +447,22 @@ $i,i',j,j',a,l$ are natural numbers, and the offsets $u$, $v$ of a node on the g
 \begin{setting}[parameters and data]\label{set:data}
 \kw{Parameters} are a pair $P=(N_0,d)$: a positive multiple $N_0$ of $18480$ and a prime $d\equiv N_0/2-1$
 modulo~$N_0$; put $\KP{P}=\QQ(\sqrt{-d})$. \kw{Admissible data} for $P$ are a record $D$ with these components: real
-scales $\xD{D}$, $\xoD{D}$, $\bD{D}$; natural numbers $\mu$ (the exponent), $\mD{D}$ (the number of lifts) and $\rD{D}$ (the rank); a set
+scales $\xD{D}$, $\xoD{D}$, $\bD{D}$; natural numbers $\muD{D}$ (the exponent), $\mD{D}$ (the number of lifts) and $\rD{D}$ (the rank); a set
 $\thick{D}$ of infinite places of the field $\ED{D}$ below; two primes $g_0\ne g_1$; and an integer $\pi_g$ of $\KP{P}$
 with \m{\pi_g\cj{\pi_g}=g_0g_1}. They satisfy the conditions of Chapter~III. This note uses the following ones, in
 which $\cP{P}\ge64$ is the constant of~$P$ of Chapter~III:
 \begin{enumerate}[label=(D\arabic*)]
 \item the scales satisfy $10^{12}\,\cP{P}\le\log\log \bD{D}$, $100\log\log \bD{D}\le\log \xD{D}$, $10^6\log \xD{D}\le\log \xoD{D}$ and
 $10^6\log \xoD{D}\le\log \bD{D}$;
-\item $\mD{D}$ is a power of $2$, $\mD{D}\ge2$, and $2^\mu=\mD{D}^{22}$;
-$\sqrt{\xD{D}}\le \mD{D}\le2\sqrt{\xD{D}}$; $\mu\le32\log \xD{D}$; $\rD{D}$ is a power of $3$ with $\xD{D}^5\le \rD{D}\le3\xD{D}^5$;
-\item for $i\in\{0,1\}$: \m{g_i\equiv1} modulo $\None{D}\,d$, the square of $\Mom{P}{\mu}$ divides $g_i-1$, and
+\item $\mD{D}$ is a power of $2$, $\mD{D}\ge2$, and $2^{\muD{D}}=\mD{D}^{22}$;
+$\sqrt{\xD{D}}\le \mD{D}\le2\sqrt{\xD{D}}$; $\muD{D}\le32\log \xD{D}$; $\rD{D}$ is a power of $3$ with $\xD{D}^5\le \rD{D}\le3\xD{D}^5$;
+\item for $i\in\{0,1\}$: \m{g_i\equiv1} modulo $\None{D}\,d$, the square of $\Mom{P}{\muD{D}}$ divides $g_i-1$, and
 \m{\bD{D}^{10}\le g_i\le \bD{D}^{11}};
-\item for every real $U$ with \m{100\log \bD{D}\le U\le2^\mu} there is a prime $p\equiv1$ modulo $\Mom{P}{\mu}^2$ with
+\item for every real $U$ with \m{100\log \bD{D}\le U\le2^{\muD{D}}} there is a prime $p\equiv1$ modulo $\Mom{P}{\muD{D}}^2$ with
 \m{U\le\log p\le U+\sqrt{\log \bD{D}}}.
 \end{enumerate}
 The following objects of Chapter~III are attached to $P$ and~$D$. The number
-$\None{D}=N_0\cdot3^{\lfloor\log_3\mu\rfloor+5}\cdot2^{\mu}$ and the field $\ED{D}$, generated over $\KP{P}$ by a
+$\None{D}=N_0\cdot3^{\lfloor\log_3\muD{D}\rfloor+5}\cdot2^{\muD{D}}$ and the field $\ED{D}$, generated over $\KP{P}$ by a
 root of unity $\rtu{D}$ of order $\None{D}$: a CM field, with complex conjugation $y\mapsto\cj{y}$ and ring of
 integers $\OO_{\ED{D}}$. The set $\PlD{D}$ of its infinite places, of cardinality $\fD{D}$; each $\tau\in\PlD{D}$
 comes with an embedding \m{\ED{D}\to\CC}, also written~$\tau$, and \m{|y|_\tau=|\tau(y)|}. The root
@@ -473,8 +474,8 @@ multiples $\bone{D}$, $\btwo{D}$ of $\None{D}$ that are at least $\aD{D}/\xD{D}$
 \[\wt{D}{j}{\tau}=\begin{cases}\bone{D}+j\,\hD{D}+\hhD{D}&\text{if }\tau\in\thick{D},\\
 \btwo{D}+j\,\hD{D}+\hhD{D}&\text{otherwise,}\end{cases}\]
 and the \kw{nominal weight} $\nw{D}{\tau}$, equal to $\aD{D}/\xD{D}$ if $\tau\in\thick{D}$ and to $\aD{D}/\xoD{D}$ otherwise.
-The number \m{\gD{D}=g_0g_1}. Finally \m{\Mom{P}{\mu}=(N_0d)^{\mu+6}}; $\vpi{P}{\mu}$ is the purely imaginary generator
-of the different of $\ED{D}$ of Chapter~III; and \m{\OmP{P}{\mu}=e^{\chow{d}}\cdot2\pi/\rdD{D}}, where $\chow{d}$ is
+The number $\gD{D}=g_0g_1$. Finally $\Mom{P}{\muD{D}}=(N_0d)^{\muD{D}+6}$; $\vpi{P}{\muD{D}}$ is the purely imaginary generator
+of the different of $\ED{D}$ of Chapter~III; and \m{\OmP{P}{\muD{D}}=e^{\chow{d}}\cdot2\pi/\rdD{D}}, where $\chow{d}$ is
 Euler's constant minus the real part of the logarithmic derivative at $1$ of the $L$-function of the quadratic
 character of~$\KP{P}$.
 \end{setting}
@@ -489,11 +490,11 @@ norm~$p$.
 from $\ED{D}$ to~$\KP{P}$, for every $y\in\ED{D}$; the cyclotomic polynomial of order $\None{D}$ is irreducible
 over~$\KP{P}$.
 
-(I3) $\None{D}\,d$ divides $\Mom{P}{\mu}$.
+(I3) $\None{D}\,d$ divides $\Mom{P}{\muD{D}}$.
 
-(I4) For every $\tau\in\PlD{D}$: \m{|\vpi{P}{\mu}|_\tau=\sqrt d\cdot|\Psi'(\rtu{D})|_\tau}, where $\Psi$ is the
+(I4) For every $\tau\in\PlD{D}$: \m{|\vpi{P}{\muD{D}}|_\tau=\sqrt d\cdot|\Psi'(\rtu{D})|_\tau}, where $\Psi$ is the
 cyclotomic polynomial of order~$\None{D}$; and \m{\Psi(X)=\Psi_0(X^{\None{D}/N_0})}, where $\Psi_0$ is the cyclotomic
-polynomial of order~$N_0$. Moreover \m{\prod_{\tau\in\PlD{D}}|\vpi{P}{\mu}|_\tau=\rdD{D}^{\,\fD{D}}}.
+polynomial of order~$N_0$. Moreover \m{\prod_{\tau\in\PlD{D}}|\vpi{P}{\muD{D}}|_\tau=\rdD{D}^{\,\fD{D}}}.
 
 (I5) \m{\cP{P}\ge d}, \m{\cP{P}\ge N_0}, \m{\cP{P}\ge|\chow{d}|}, and
 \m{\cP{P}\ge\bigl|\log|\Psi_0'(\rtuz)|\bigr|} for every primitive root of unity $\rtuz\in\CC$ of order~$N_0$.}
@@ -503,18 +504,18 @@ CM type, so that every infinite place $\tau$ has an embedding $\tau\colon E\to\C
 consists of the adeles $u$ of $E$ with $u\cj{u}=1$; it contains the group $\Un(1)(E)$ of the elements of $E$ of
 norm one to the totally real subfield. A \kw{character of $\Un(1)$ of $E$} is a continuous homomorphism from
 $\Un(1)(\Ad_E)$ to the unit circle that is trivial on $\Un(1)(E)$. Such a character $\nu$ has \kw{weight}
-$\mathbf{e}=(\mathbf{e}(\tau))_\tau$, a family of integers, and \kw{tame part} $\psi=(\psi_w)_w$, a family of
+$\mathfrak{W}=(\mathfrak{W}(\tau))_\tau$, a family of integers, and \kw{tame part} $\psi=(\psi_w)_w$, a family of
 multiplicative characters $\psi_w$ of the residue fields $\FF_w$, if $\psi_w$ is trivial for all but finitely many $w$
 and
-\[\nu(u)=\prod_\tau u_\tau^{\mathbf{e}(\tau)}\cdot\prod_w\psi_w(u_w\bmod w)\]
+\[\nu(u)=\prod_\tau u_\tau^{\mathfrak{W}(\tau)}\cdot\prod_w\psi_w(u_w\bmod w)\]
 for every $u\in\Un(1)(\Ad_E)$ whose finite part is integral; here $u_\tau\in\CC$ is the component of $u$ at~$\tau$.
 
 \statement{ana}{\textbf{Inputs from the background library.}\enspace Let $E$ be a CM field with a CM type.
 
-(I6) \emph{Existence} (unit~104). Let $\mathbf{e}$ be a family of integers indexed by the infinite places and
+(I6) \emph{Existence} (unit~104). Let $\mathfrak{W}$ be a family of integers indexed by the infinite places and
 $\psi$ a family of characters of the residue fields, trivial outside a finite set $\Sigma$ of finite places. If
-\m{\prod_\tau\tau(u)^{\mathbf{e}(\tau)}\cdot\prod_{w\in\Sigma}\psi_w(u\bmod w)=1} for every integer $u$ of $E$ with
-$u\cj{u}=1$, then there is a character of $\Un(1)$ of $E$ of weight $\mathbf{e}$ and tame part~$\psi$.
+\m{\prod_\tau\tau(u)^{\mathfrak{W}(\tau)}\cdot\prod_{w\in\Sigma}\psi_w(u\bmod w)=1} for every integer $u$ of $E$ with
+$u\cj{u}=1$, then there is a character of $\Un(1)$ of $E$ of weight $\mathfrak{W}$ and tame part~$\psi$.
 \emph{Status.} The statement is of the type of the existence of algebraic Hecke characters with prescribed
 infinity type, for which the catalogue cites A.~Weil~[W] and A.~Raghuram~[R]. It records the verdict of its second
 reading: the cited existence result, for characters of the full idele class group, has a different domain and a
@@ -522,9 +523,9 @@ different compatibility condition, and the existence theorem of~[R] prescribes t
 (I6) is not established as a special case of the cited results; the relation is unresolved, and (I6) is used here
 as the library proves it.
 
-(I7) \emph{Products} (unit~104). If $\nu$, $\nu'$ have weights $\mathbf{e}$, $\mathbf{e}'$ and tame parts $\psi$,
-$\psi'$, then $\nu\nu'$ has weight $\mathbf{e}+\mathbf{e}'$ and tame part $\psi\psi'$, and $\nu^{y}$ has weight
-$y\,\mathbf{e}$ and tame part $\psi^{y}$ for every integer~$y$.
+(I7) \emph{Products} (unit~104). If $\nu$, $\nu'$ have weights $\mathfrak{W}$, $\mathfrak{W}'$ and tame parts $\psi$,
+$\psi'$, then $\nu\nu'$ has weight $\mathfrak{W}+\mathfrak{W}'$ and tame part $\psi\psi'$, and $\nu^{y}$ has weight
+$y\,\mathfrak{W}$ and tame part $\psi^{y}$ for every integer~$y$.
 
 (I8) \emph{The splitting character.} If $E$ carries Weil data, with splitting character $\ups$ restricted to
 $\Un(1)(\Ad_E)$, then $\ups^{y}$ has the constant weight $y$ and trivial tame part, for every integer~$y$. The field
@@ -566,19 +567,19 @@ $g_0$ and $g_1$ are distinct. (iii) If $\piGbar{D}\in w$ then $g_0g_1\in w$ by~(
 \begin{lemma}\label{l:reschar}
 In Setting~\ref{set:data}, let $P$ be parameters, $D$ admissible data for~$P$ and $w$ a finite place of $\ED{D}$
 with $\isChosen{D}{w}$. Then there is a multiplicative character $T$ of the residue field $\FF_w$, with values
-in~$\CC$, of order exactly~$\Mom{P}{\mu}^2$.
+in~$\CC$, of order exactly~$\Mom{P}{\muD{D}}^2$.
 \end{lemma}
 \begin{proof}
 By Lemma~\ref{l:chosen}(iii) and~(iv), $\FF_w$ has $g_i$ elements for some~$i$, so $\FF_w^\times$ is cyclic of order
-$g_i-1$, which $\Mom{P}{\mu}^2$ divides by~(D3). Map a generator to a primitive root of unity of order
-$\Mom{P}{\mu}^2$ in~$\CC$.
+$g_i-1$, which $\Mom{P}{\muD{D}}^2$ divides by~(D3). Map a generator to a primitive root of unity of order
+$\Mom{P}{\muD{D}}^2$ in~$\CC$.
 \end{proof}
 \leanline{\lean{existsresiduecharoforder}}
 
 \begin{definition}[the residue characters]\label{d:omega}
 In Setting~\ref{set:data}, let $D$ be admissible data and $w$ a finite place of~$\ED{D}$. If $w$ is a chosen place
-of~$D$, then \m{\omD{D}{w}=T_w^{\,\Mom{P}{\mu}}}, where $T_w$ is a chosen character of $\FF_w$ of order
-$\Mom{P}{\mu}^2$ (Lemma~\ref{l:reschar}); otherwise $\omD{D}{w}$ is the trivial character of~$\FF_w$. We write
+of~$D$, then \m{\omD{D}{w}=T_w^{\,\Mom{P}{\muD{D}}}}, where $T_w$ is a chosen character of $\FF_w$ of order
+$\Mom{P}{\muD{D}}^2$ (Lemma~\ref{l:reschar}); otherwise $\omD{D}{w}$ is the trivial character of~$\FF_w$. We write
 $\omD{D}{\bullet}$ for the family $(\omD{D}{w})_w$.
 \end{definition}
 \leanline{\lean{decla}}
@@ -586,21 +587,21 @@ $\omD{D}{\bullet}$ for the family $(\omD{D}{w})_w$.
 \begin{lemma}\label{l:omega}
 In Setting~\ref{set:data}, let $P$ be parameters, $D$ admissible data for~$P$ and $w$ a finite place of~$\ED{D}$.
 \begin{enumerate}[label=(\roman*)]
-\item If $\isChosen{D}{w}$, then $\omD{D}{w}$ has order exactly~$\Mom{P}{\mu}$.
+\item If $\isChosen{D}{w}$, then $\omD{D}{w}$ has order exactly~$\Mom{P}{\muD{D}}$.
 \item If $\notChosen{D}{w}$, then $\omD{D}{w}=1$.
 \item Let $n$ be an integer and $\psi$ a family of characters of the residue fields with $\psi_w=1$. Then
-\m{\bigl(\omD{D}{w}^{\,n}\,\psi_w\bigr)^{\Mom{P}{\mu}}=1}.
+\m{\bigl(\omD{D}{w}^{\,n}\,\psi_w\bigr)^{\Mom{P}{\muD{D}}}=1}.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
 (i) A power $T^{M}$ of an element $T$ of order $M^2$ has order~$M$. (ii) By definition. (iii) By (i) and (ii),
-\m{\omD{D}{w}^{\,\Mom{P}{\mu}}=1} in both cases.
+\m{\omD{D}{w}^{\,\Mom{P}{\muD{D}}}=1} in both cases.
 \end{proof}
 \leanline{\lean{orderOf}\sep \lean{omegaeqoneofnotisChosen}\sep \lean{omegazpowmulpoweqone}}
 
 \sect{The characters of the data}{s:chars}
 \begin{proof}[Proof of Theorem~B(i)]
-Put \m{\mathbf{e}(\tau)=-c\,\wt{D}{0}{\tau}} and \m{\psi_w=\omD{D}{w}^{\,n}}. By Lemma~\ref{l:omega}(ii) and
+Put \m{\mathfrak{W}(\tau)=-c\,\wt{D}{0}{\tau}} and \m{\psi_w=\omD{D}{w}^{\,n}}. By Lemma~\ref{l:omega}(ii) and
 Lemma~\ref{l:chosen}(v), $\psi$ is trivial outside the finite set $\Sigma$ of the chosen places, so by~(I6) it
 suffices to show
 \begin{equation}\label{e:unit}
@@ -614,9 +615,9 @@ unity (Kronecker), and \m{u=\rtu{D}^{\,q}} for some natural number~$q$ by~(I2). 
 \[\Bigl(\prod_{\tau\in\PlD{D}}\tau(\rtu{D})\Bigr)^{-c\,q\,\hhD{D}}.\]
 By (I2) the product in brackets is the norm of $\rtu{D}$ to $\KP{P}$, and the minimal polynomial of $\rtu{D}$ over
 $\KP{P}$ is the cyclotomic polynomial $\Psi$ of order~$\None{D}$. Its degree is even and $\Psi(0)=1$, because
-$\None{D}>2$; so the norm is~$1$. For the second product, let $w\in\Sigma$. Then \m{\omD{D}{w}=T_w^{\,\Mom{P}{\mu}}}, and
-\m{\rtu{D}^{\,\Mom{P}{\mu}}=1} because $\None{D}$ divides $\Mom{P}{\mu}$ by~(I3); hence
-\m{\omD{D}{w}(\rtu{D}\bmod w)=T_w(\rtu{D}^{\,\Mom{P}{\mu}}\bmod w)=1}. This proves~\eqref{e:unit}.
+$\None{D}>2$; so the norm is~$1$. For the second product, let $w\in\Sigma$. Then \m{\omD{D}{w}=T_w^{\,\Mom{P}{\muD{D}}}}, and
+\m{\rtu{D}^{\,\Mom{P}{\muD{D}}}=1} because $\None{D}$ divides $\Mom{P}{\muD{D}}$ by~(I3); hence
+\m{\omD{D}{w}(\rtu{D}\bmod w)=T_w(\rtu{D}^{\,\Mom{P}{\muD{D}}}\bmod w)=1}. This proves~\eqref{e:unit}.
 \end{proof}
 
 \begin{definition}[the three characters]\label{d:muflat}
@@ -666,24 +667,24 @@ $\psi_w=1$ for every finite place $w$ that is not a chosen place of~$D$; \m{1\le
 \begin{lemma}[sizes]\label{l:sizes}
 In Setting~\ref{set:data}, let $P$ be parameters and $D$ admissible data for~$P$. Then
 \begin{enumerate}[label=(\roman*)]
-\item \m{\xD{D}^{10}\le|\vpi{P}{\mu}|_\tau\le \xD{D}^{12}} for every infinite place $\tau$ of $\ED{D}$;
+\item \m{\xD{D}^{10}\le|\vpi{P}{\muD{D}}|_\tau\le \xD{D}^{12}} for every infinite place $\tau$ of $\ED{D}$;
 \item \m{\xD{D}^{10}\le\rdD{D}\le \xD{D}^{12}};
-\item \m{\xD{D}^{-13}\le\OmP{P}{\mu}\le1}.
+\item \m{\xD{D}^{-13}\le\OmP{P}{\muD{D}}\le1}.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
 (i) By (I4), \m{\Psi'(\rtu{D})=M_0\,\rtu{D}^{\,M_0-1}\,\Psi_0'(\rtu{D}^{\,M_0})} with
 \m{M_0=\None{D}/N_0}, and $\rtu{D}^{\,M_0}$ is a primitive root of unity of order~$N_0$; so
-\[\log|\vpi{P}{\mu}|_\tau=\tfrac12\log d+\log M_0+\log\bigl|\Psi_0'(\rtuz)\bigr|\]
+\[\log|\vpi{P}{\muD{D}}|_\tau=\tfrac12\log d+\log M_0+\log\bigl|\Psi_0'(\rtuz)\bigr|\]
 for a primitive root of unity $\rtuz\in\CC$ of order~$N_0$. Here
-\[\log M_0=(\lfloor\log_3\mu\rfloor+5)\log3+\mu\log2.\]
-By (D2), \m{2^\mu=\mD{D}^{22}} lies between $\xD{D}^{11}$ and $2^{22}\xD{D}^{11}$, and
-\[1\le3^{\lfloor\log_3\mu\rfloor+5}\le243\,\mu\le7776\log \xD{D}.\]
+\[\log M_0=(\lfloor\log_3\muD{D}\rfloor+5)\log3+\muD{D}\log2.\]
+By (D2), \m{2^{\muD{D}}=\mD{D}^{22}} lies between $\xD{D}^{11}$ and $2^{22}\xD{D}^{11}$, and
+\[1\le3^{\lfloor\log_3\muD{D}\rfloor+5}\le243\,\muD{D}\le7776\log \xD{D}.\]
 By (I5) the other two terms have absolute value at most $2\,\cP{P}$, and $10^{14}\,\cP{P}\le\log \xD{D}$ by~(D1).
 Hence
-\begin{multline*}11\log \xD{D}-2\,\cP{P}\le\log|\vpi{P}{\mu}|_\tau\\\le11\log \xD{D}+22\log2+\log(7776\log \xD{D})+2\,\cP{P},\end{multline*}
+\begin{multline*}11\log \xD{D}-2\,\cP{P}\le\log|\vpi{P}{\muD{D}}|_\tau\\\le11\log \xD{D}+22\log2+\log(7776\log \xD{D})+2\,\cP{P},\end{multline*}
 which lies between $10\log \xD{D}$ and $12\log \xD{D}$. (ii) By (I4), $\rdD{D}$ is the geometric mean of the numbers
-$|\vpi{P}{\mu}|_\tau$; apply~(i).
+$|\vpi{P}{\muD{D}}|_\tau$; apply~(i).
 (iii) By (I5), \m{e^{-\cP{P}}\le e^{\chow{d}}\le e^{\cP{P}}}; apply (ii) and~(D1).
 \end{proof}
 \leanline{\lean{hasLogBoundvarpi}\sep \lean{hasLogBoundrootDisc}}
@@ -699,7 +700,7 @@ In Setting~\ref{set:data}, let $D$ be admissible data. Then
 
 \begin{proof}[Proof of Theorem~A(i)]
 By Setting~\ref{set:data}, $\xD{D}\,\bD{D}\le\aD{D}<\xD{D}\,\bD{D}+\None{D}$, and
-$\None{D}\le\cP{P}\cdot243\,\mu\cdot2^{22}\xD{D}^{11}\le \bD{D}$ by (I5), (D2) and~(D1). So $\bD{D}\le\aD{D}/\xD{D}\le2\bD{D}$ and
+$\None{D}\le\cP{P}\cdot243\,\muD{D}\cdot2^{22}\xD{D}^{11}\le \bD{D}$ by (I5), (D2) and~(D1). So $\bD{D}\le\aD{D}/\xD{D}\le2\bD{D}$ and
 $1\le \xD{D}\,\bD{D}/\xoD{D}\le\aD{D}/\xoD{D}\le2\bD{D}$, whence $0\le\log\nw{D}{\tau}\le2\log \bD{D}$ for every~$\tau$. By (D3),
 $\bD{D}^{20}\le\gD{D}\le \bD{D}^{22}$; with Lemma~\ref{l:sizes}(ii) and $2\pi\le \xD{D}^{10}$, $\xD{D}^{12}\le \bD{D}^{5}$, this gives
 $\bD{D}^{2}\le\gD{D}\,\rdD{D}/(2\pi)\le \bD{D}^{27}$. Therefore
@@ -709,15 +710,15 @@ and \m{\mD{D}\ge10} by (D2) and~(D1).
 
 \begin{definition}[the level]\label{d:level}
 In Setting~\ref{set:data}, let $D$ be admissible data. By Theorem~A(i), (D1) and~(D2),
-$100\log \bD{D}\le\logTarget{D}\le29\,\mD{D}\log \bD{D}\le \mD{D}^{22}=2^\mu$. The \kw{level} $\levelN{D}$ is a chosen prime number
-with \m{\levelN{D}\equiv1} modulo $\Mom{P}{\mu}^2$ and
+$100\log \bD{D}\le\logTarget{D}\le29\,\mD{D}\log \bD{D}\le \mD{D}^{22}=2^{\muD{D}}$. The \kw{level} $\levelN{D}$ is a chosen prime number
+with \m{\levelN{D}\equiv1} modulo $\Mom{P}{\muD{D}}^2$ and
 $\logTarget{D}\le\log\levelN{D}\le\logTarget{D}+\sqrt{\log \bD{D}}$; one exists by~(D4), applied to $U=\logTarget{D}$.
 \end{definition}
 \leanline{\lean{N}}
 
 \begin{proof}[Proof of Theorem~A(ii) and (iii)]
-(ii) $\levelN{D}$ is prime and lies in the window by its choice. By (I3), $\None{D}\,d$ divides $\Mom{P}{\mu}$, hence
-$\Mom{P}{\mu}^2$, so \m{\levelN{D}\equiv1} modulo $\None{D}\,d$. The last two inequalities follow from (i) and
+(ii) $\levelN{D}$ is prime and lies in the window by its choice. By (I3), $\None{D}\,d$ divides $\Mom{P}{\muD{D}}$, hence
+$\Mom{P}{\muD{D}}^2$, so \m{\levelN{D}\equiv1} modulo $\None{D}\,d$. The last two inequalities follow from (i) and
 $\sqrt{\log \bD{D}}\le\log \bD{D}\le \mD{D}\log \bD{D}$.
 
 (iii) Since $16$ divides $N_0$ and $N_0$ divides $\None{D}$, (ii) gives \m{\levelN{D}\equiv1} modulo~$4$. By Fermat's
@@ -878,8 +879,8 @@ with $i\in\{0,1\}$ and $w\in\ChPl{D}{i}$: a finite group, the product of the gro
 of the chosen places.
 \item $\goodFam{D}$ is the finite set of the families \m{(c_x)_x} of monic polynomials \m{c_x} of degree $r$ over
 $\FF_{\chosenOf{D}{x}}$ such that, for each $i\in\{0,1\}$, the tuple \m{(c_{(i,w)})_{w\in\ChPl{D}{i}}} is \kw{good}
-for $\Mom{P}{\mu}$ and~$\rD{D}$: every $c_{(i,w)}$ is squarefree with non-zero constant term and has no root $y$ in
-$\FF_w$ with \m{y^{\Mom{P}{\mu}}=1}, and at least one $c_{(i,w)}$ is irreducible with a root of multiplicative order
+for $\Mom{P}{\muD{D}}$ and~$\rD{D}$: every $c_{(i,w)}$ is squarefree with non-zero constant term and has no root $y$ in
+$\FF_w$ with \m{y^{\Mom{P}{\muD{D}}}=1}, and at least one $c_{(i,w)}$ is irreducible with a root of multiplicative order
 \m{(\Nm w)^r-1} in an algebraic closure of~$\FF_w$.
 \item \m{\ezero{D}=\sum_{c\in\goodFam{D}}\bigotimes_x e_{c_x}} in the group algebra $\CC[\Ggrp{D}]$, where $e_{c_x}$ is
 the idempotent of Green's character with the label $c_x$ in the group algebra of
@@ -966,7 +967,7 @@ where $y=(y_\infty,h)$. The functions $\Fof{-l}{\mathbf{s}}{\eta}$ are automorph
 
 \begin{proof}[Proof of Theorem~C]
 Since $\sigma$ is a bijection, \m{|n'|=|n|+1}; write $N=|n|$. By the two hypotheses on the signs, all of
-$\mathbf{s}$, $\mathbf{r}$, $\mathbf{t}$ are~$1$. Since $-l$ is a doubled Harish-Chandra parameter in rank~$N$, the
+$\mathbf{s}$, $\mathfrak{Y}$, $\mathbf{t}$ are~$1$. Since $-l$ is a doubled Harish-Chandra parameter in rank~$N$, the
 values of each $l_\tau$ are distinct and congruent to $N-1$ modulo~$2$; by~(I9), $l$ is the doubled Harish-Chandra
 parameter of a weight $(\knat,\enat)$. For $0\le p\le N$ and $0\le q<N$ put
 \[\lambda_\tau(p)=e_\tau+\sum_{p<h<N+1}\kappa_\tau(h),\qquad
@@ -1070,8 +1071,8 @@ $\lmod{\vartheta}{q}$ is the ideal of $\OO_{\ED{D}}$ that is the $q$-th power of
 of~$D$, times the product of the places of~$Q(\vartheta)$; its prime divisors are the chosen places and the places
 of~$Q(\vartheta)$. For an $\mD{D}$-fold twist~$\vartheta$: \m{\gmod{\vartheta}=\lmod{\vartheta}{\bone{D}}},
 \m{\tmod{0}{\vartheta}=\lmod{\vartheta}{1}} and \m{\tmod{1}{\vartheta}=\lmod{\oneT}{\bone{D}}}, which divides
-$\gmod{\vartheta}$. For a finite index set $n$ and each of these ideals $\mathfrak{a}$, reduction from the stabiliser $\Kmax$ of the
-standard lattice in $\Un_n(\Af)$ to \m{\GL_n(\OO_{\ED{D}}/\mathfrak{a})} is surjective.
+$\gmod{\vartheta}$. For a finite index set $n$ and each of these ideals $\mathfrak{I}$, reduction from the stabiliser $\Kmax$ of the
+standard lattice in $\Un_n(\Af)$ to \m{\GL_n(\OO_{\ED{D}}/\mathfrak{I})} is surjective.
 
 (I16) \emph{Kernels and lifts} (background library). For a parameter $l$ and signs $\mathbf{s}$ on a finite index
 set, the \kw{kernel pair} of $(l,\mathbf{s})$ sends $0$ to the product over the infinite places of the discrete series
@@ -1096,9 +1097,9 @@ criterion. So the formal statement is not a special case or a weaker form of the
 and its relation to the literature is unresolved. It is used here as the library proves it.
 
 (I17) \emph{Determinants} (background library). If a character $\nu$ of $\Un(1)$ of $\ED{D}$ has a weight and a tame
-part $\psi$ that is trivial outside the prime divisors of an ideal $\mathfrak{a}$, then for every finite index set $n'$,
+part $\psi$ that is trivial outside the prime divisors of an ideal $\mathfrak{I}$, then for every finite index set $n'$,
 all signs $\mathbf{s}$ on $n'$ and every $\mathbf{k}\in\Kmax\subseteq\Un_{n'}(\Af)$: the value of $\nu$ at the determinant of
-the adelic point $(1,\mathbf{k})$ is \m{\prod_{w\mid\mathfrak{a}}\psi_w\bigl(\det(\mathbf{k}\bmod w)\bigr)}.}
+the adelic point $(1,\mathbf{k})$ is \m{\prod_{w\mid\mathfrak{I}}\psi_w\bigl(\det(\mathbf{k}\bmod w)\bigr)}.}
 
 \begin{definition}[nodes and their spaces]\label{d:grid}
 In Setting~\ref{set:data}, let $D$ be admissible data.
@@ -1341,7 +1342,7 @@ Lemma~\ref{l:gridkernel} replace Lean's automatic comparisons of sizes by explic
 and are mine; so are the proof of Theorem~A(iii) and the wording of the interlacing in the proof of Theorem~C, which
 the formal text does by a case analysis left to automation. Two step claims of the dossier were corrected against
 the Lean text: in Theorem~B(i) the residue characters are trivial at the root of unity (the dossier says that their
-order divides $\Mom{P}{\mu}$), and in Theorem~C(a3) the vector of equal norm is attached to $\brm\,v$, not to~$v'$.
+order divides $\Mom{P}{\muD{D}}$), and in Theorem~C(a3) the vector of equal norm is attached to $\brm\,v$, not to~$v'$.
 The program check of the unit's dossier covered \UnitSteps{} leaf steps of \UnitProofs{} proofs.
 
 \subhead{Revision.} After an independent referee's report and the second reading of the catalogue, Inputs (I6)
@@ -1351,8 +1352,8 @@ unresolved), and the index of the middle vector of the shape is written $\diamon
 \head{Appendix A. Concordance with the Lean artifact}
 The formal names of the objects: \texttt{P.N₀}, \texttt{P.d} are $N_0$, $d$; the fields \texttt{D.logX},
 \texttt{D.logB}, \texttt{D.s}, \texttt{D.m}, \texttt{D.r}, \texttt{D.g}, \texttt{D.piG} are $\log \xD{D}$, $\log \bD{D}$,
-$\mu$, $\mD{D}$, $\rD{D}$, $(g_0,g_1)$, $\pi_g$; \texttt{D.Φ} is $\PlD{D}$, \texttt{D.w j τ} is $\wt{D}{j}{\tau}$,
-\texttt{D.nominalWeight} the nominal weight, \texttt{D.gProd} is $\gD{D}$, \texttt{P.Mω D.s} is $\Mom{P}{\mu}$;
+$\muD{D}$, $\mD{D}$, $\rD{D}$, $(g_0,g_1)$, $\pi_g$; \texttt{D.Φ} is $\PlD{D}$, \texttt{D.w j τ} is $\wt{D}{j}{\tau}$,
+\texttt{D.nominalWeight} the nominal weight, \texttt{D.gProd} is $\gD{D}$, \texttt{P.Mω D.s} is $\Mom{P}{\muD{D}}$;
 \texttt{star} is complex conjugation; \texttt{w.q} is $\Nm w$; \texttt{AutChar} is the group of characters of
 $\Un(1)$ and \texttt{HasWeight} the relation ``has weight and tame part''; \texttt{WeilData.upsilonU1} is~$\ups$;
 truth values are written $1$ and~$0$. Three statements as they stand in the artifact:
@@ -1375,7 +1376,7 @@ truth values are written $1$ and~$0$. Three statements as they stand in the arti
 \nt{$d$}{the prime of the parameters $P=(N_0,d)$, $d\equiv N_0/2-1$ modulo $N_0$ (Convention~0.1)}
 \nt{$D$}{admissible data for~$P$ (Setting~\ref{set:data})}
 \nt{$\xD{D}$, $\xoD{D}$, $\bD{D}$}{the three scales of~$D$}
-\nt{$\mu$, $\mD{D}$, $\rD{D}$}{the exponent, the number of lifts and the rank of~$D$}
+\nt{$\muD{D}$, $\mD{D}$, $\rD{D}$}{the exponent, the number of lifts and the rank of~$D$}
 \nt{$g_0$, $g_1$, $\gD{D}$, $\pi_g$}{the two primes of~$D$, their product, an integer of $\KP{P}$ of norm $g_0g_1$}
 \nt{$\cP{P}$}{the constant of~$P$ of Chapter~III}
 \nt{$\ED{D}$, $\None{D}$, $\rtu{D}$}{the CM field of~$D$; the order of its root of unity; that root}
@@ -1383,9 +1384,9 @@ truth values are written $1$ and~$0$. Three statements as they stand in the arti
 \nt{$\thick{D}$}{the thick places}
 \nt{$w$, $\cj{w}$, $\FF_w$, $\Nm w$}{a finite place of $\ED{D}$; its conjugate; residue field; absolute norm}
 \nt{$\OO$, $\Af$}{rings of integers; the finite adeles of the field in question}
-\nt{$\rdD{D}$, $\vpi{P}{\mu}$, $\OmP{P}{\mu}$, $\chow{d}$}{root discriminant; generator of the different; the period;
+\nt{$\rdD{D}$, $\vpi{P}{\muD{D}}$, $\OmP{P}{\muD{D}}$, $\chow{d}$}{root discriminant; generator of the different; the period;
 a constant of~$d$}
-\nt{$\Mom{P}{\mu}$}{the number \m{(N_0d)^{\mu+6}}}
+\nt{$\Mom{P}{\muD{D}}$}{the number \m{(N_0d)^{\muD{D}+6}}}
 \nt{$\kD{D}$, $\tD{D}$, $\hhD{D}$, $\hD{D}$, $\nD{D}{j}$}{the numbers $r+1-m$, $5r$, $r^8$, $2r^8$,
 \m{\kD{D}+j(\tD{D}+1)}}
 \nt{$\aD{D}$, $\bone{D}$, $\btwo{D}$}{least multiples of $\None{D}$ above $xb$, $\aD{D}/x$, $\aD{D}/x_1$}
@@ -1394,9 +1395,9 @@ a constant of~$d$}
 \nt{$\isChosen{D}{w}$, $\notChosen{D}{w}$}{$w$ is, is not, a chosen place of~$D$}
 \nt{$\ChPl{D}{i}$, $\chosenOf{D}{x}$}{chosen places above $g_i$; the place of a pair $x=(i,w)$ (see $x$ below)}
 \nt{$x$}{in Definition~\ref{d:chosen} and Definition~\ref{d:G} also a pair $(i,w)$ of an index $i\in\{0,1\}$ and a chosen place $w$ (the scale of $D$ is written $\xD{D}$)}
-\nt{$\omD{D}{w}$, $\omD{D}{\bullet}$, $T_w$}{residue character at~$w$; the family; the set of characters of order $\Mom{P}{\mu}^2$}
+\nt{$\omD{D}{w}$, $\omD{D}{\bullet}$, $T_w$}{residue character at~$w$; the family; the set of characters of order $\Mom{P}{\muD{D}}^2$}
 \nt{$\Un(1)$, $\Un_n$}{the norm-one group; the unitary group of the identity matrix}
-\nt{$\nu$, $\mathbf{e}$, $\psi$}{a character of $\Un(1)$ (in Definition~\ref{d:block}, a bijection); a weight; a
+\nt{$\nu$, $\mathfrak{W}$, $\psi$}{a character of $\Un(1)$ (in Definition~\ref{d:block}, a bijection); a weight; a
 tame part}
 \nt{$\ups$}{the splitting character on~$\Un(1)$}
 \nt{$\muFlat{D}$, $\chiCirc{D}$, $\muZero{D}{j}$}{the three characters of Definition~\ref{d:muflat}}
@@ -1428,7 +1429,7 @@ a polynomial and its idempotent}
 \nt{$\kup$, $\kdn$}{the two parts of $\kappa$ in (I11)}
 \nt{$l$, $l'$, $\hc{\kappa}{e}{N}{\tau,p}$}{families of parameters; the doubled Harish-Chandra parameter; $l$ also a natural number in Section~\ref{s:grid}}
 \nt{$\lambda_\tau(p)$, $\lambda^{\natural}_\tau(q)$, $\delta_\tau(q)$}{highest weights; their difference}
-\nt{$\mathbf{s}$, $\mathbf{r}$, $\mathbf{t}$, $\sigma$}{signs; a bijection \m{n\sqcup\{\pt\}\to n'}}
+\nt{$\mathbf{s}$, $\mathfrak{Y}$, $\mathbf{t}$, $\sigma$}{signs; a bijection \m{n\sqcup\{\pt\}\to n'}}
 \nt{$\wrep{\kappa}{e}$, $\cj{\wrep{\kappa}{e}}$}{the representation of weight $(\kappa,e)$; at conjugate matrices}
 \nt{$\langle v',v\rangle$, $(v',v)$, $\wn{v}$}{dot product; Gram form; Weyl norm}
 \nt{$\boxes{\kappa}{N}$}{the number of boxes of $\kappa$ in rank~$N$}
@@ -1448,7 +1449,7 @@ offsets of a node; $u$ also an element or adele of norm one in Section~\ref{s:ch
 \nt{$\GrIdx{z}{i}{j}$, $\gsigns{z}{o}{i}{j}$, $\gpar{z}{o}{i}{j}{\tau}$}{index set, signs and doubled parameter of a
 node}
 \nt{$\gwt{c}{l}{n}$, $\ghar{o}{\delta}{c}{l}{z}{u}{v}{i}{j}$}{grid weight; joint harmonic}
-\nt{$\lmod{\vartheta}{q}$, $\gmod{\vartheta}$, $\tmod{z}{\vartheta}$, $\mathfrak{a}$}{moduli; an ideal}
+\nt{$\lmod{\vartheta}{q}$, $\gmod{\vartheta}$, $\tmod{z}{\vartheta}$, $\mathfrak{I}$}{moduli; an ideal}
 \nt{$\nodeIdx{p}$}{the index set of a node $p=(z,u,v)$ (Section~\ref{s:grid})}
 \nt{$\gridSp{o}{z}{i}{j}$}{the space at a node}
 \nt{$\gridKer{z}{i}{j}$, $\gridForm{z}{u}{v}$, $\gridLevForms{i}$}{kernel pair; forms at a node; forms of level}

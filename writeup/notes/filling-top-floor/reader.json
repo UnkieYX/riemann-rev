@@ -5,8 +5,8 @@
  "unit": "148",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "filling-top-floor.pdf",
- "pdf_sha256": "8c7b11d5b71ff91142e596fcf875df53217b7cb14f0b456b7cdebdb448122e5b",
- "pages": 26,
+ "pdf_sha256": "03739753b293a49e35a4f739985dc18b03ff3e9195d831f98a324b98dc9a8c42",
+ "pages": 27,
  "items": [
   {
    "item": "t:A",
@@ -29,7 +29,7 @@
   {
    "item": "t:C",
    "title": "Theorem C",
-   "page": 2,
+   "page": 3,
    "dest": "section*.3",
    "declarations": [
     "floorFormtopeqintegral",
@@ -84,7 +84,7 @@
   {
    "item": "l:phase",
    "title": "Lemma 4.1",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.1",
    "declarations": [
     "existsbesselUofphasenezero",
@@ -100,7 +100,7 @@
   {
    "item": "l:cong",
    "title": "Lemma 4.4",
-   "page": 12,
+   "page": 13,
    "dest": "theorem.4.4",
    "declarations": [
     "floorZeroFormoncongGroup"
@@ -109,7 +109,7 @@
   {
    "item": "l:inner",
    "title": "Lemma 4.3",
-   "page": 12,
+   "page": 13,
    "dest": "theorem.4.3",
    "declarations": [
     "existsofinnerbesselVectornezero"
@@ -118,7 +118,7 @@
   {
    "item": "l:int",
    "title": "Lemma 4.2",
-   "page": 12,
+   "page": 13,
    "dest": "theorem.4.2",
    "declarations": [
     "unipotentMassnezeroandnetop",
@@ -132,7 +132,7 @@
   {
    "item": "l:cut",
    "title": "Lemma 4.5",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.4.5",
    "declarations": [
     "isCutbesselVector"
@@ -141,7 +141,7 @@
   {
    "item": "p:pn",
    "title": "Proposition 4.7",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.4.7",
    "declarations": [
     "pairingNormmullemassRatio"
@@ -150,7 +150,7 @@
   {
    "item": "p:unfold",
    "title": "Proposition 4.6",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.4.6",
    "declarations": [
     "unipotentMassmulinnerbesselVector"
@@ -159,7 +159,7 @@
   {
    "item": "l:avg",
    "title": "Lemma 4.8",
-   "page": 14,
+   "page": 15,
    "dest": "theorem.4.8",
    "declarations": [
     "enormintegralphaseequpperPairing"
@@ -168,7 +168,7 @@
   {
    "item": "l:mass",
    "title": "Lemma 4.9",
-   "page": 14,
+   "page": 15,
    "dest": "theorem.4.9",
    "declarations": [
     "invtwopowlegroupMeasure"
@@ -177,7 +177,7 @@
   {
    "item": "l:close",
    "title": "Lemma 5.2",
-   "page": 15,
+   "page": 16,
    "dest": "theorem.5.2",
    "declarations": [
     "existscloseofinnernezero"
@@ -186,7 +186,7 @@
   {
    "item": "l:val",
    "title": "Lemma 5.1",
-   "page": 15,
+   "page": 16,
    "dest": "theorem.5.1",
    "declarations": [
     "existsunitmemfloorValues"
@@ -195,7 +195,7 @@
   {
    "item": "p:depth",
    "title": "Proposition 5.3",
-   "page": 15,
+   "page": 16,
    "dest": "theorem.5.3",
    "declarations": [
     "existsgaugedepthofnezero"
@@ -204,7 +204,7 @@
   {
    "item": "p:shells",
    "title": "Proposition 5.4",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.5.4",
    "declarations": [
     "lintegralshellsle"
@@ -213,7 +213,7 @@
   {
    "item": "c:finite",
    "title": "Corollary 5.5",
-   "page": 17,
+   "page": 18,
    "dest": "theorem.5.5",
    "declarations": [
     "lintegralformMajorantnetop"
@@ -222,7 +222,7 @@
   {
    "item": "l:heads",
    "title": "Lemma 6.1",
-   "page": 19,
+   "page": 20,
    "dest": "theorem.6.1",
    "declarations": [
     "existsgaugeisHead"
@@ -231,7 +231,7 @@
   {
    "item": "p:const",
    "title": "Proposition 6.2",
-   "page": 19,
+   "page": 20,
    "dest": "theorem.6.2",
    "declarations": [
     "eventuallycorrelationeq"
@@ -349,7 +349,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "normphaseleone",
@@ -364,7 +364,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "phaseeq",
@@ -379,7 +379,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "phasebesselSmul",
@@ -394,7 +394,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "phasemulofmemunitaryLevel",
@@ -409,7 +409,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "phasebesselUmul",
@@ -424,7 +424,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "continuousphase",
@@ -439,7 +439,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "unitaryLevelleunitaryLevelone",
@@ -454,7 +454,7 @@
    "in_unit": true,
    "item": "l:phase",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "IntermediateGroup",
@@ -559,7 +559,7 @@
    "in_unit": true,
    "item": "l:int",
    "where": "Lemma 4.2",
-   "page": 12
+   "page": 13
   },
   {
    "key": "existsofinnerbesselVectornezero",
@@ -574,7 +574,7 @@
    "in_unit": true,
    "item": "l:inner",
    "where": "Lemma 4.3",
-   "page": 12
+   "page": 13
   },
   {
    "key": "isOpen",
@@ -589,7 +589,7 @@
    "in_unit": true,
    "item": "l:int",
    "where": "Lemma 4.2",
-   "page": 12
+   "page": 13
   },
   {
    "key": "existscoset",
@@ -604,7 +604,7 @@
    "in_unit": true,
    "item": "l:int",
    "where": "Lemma 4.2",
-   "page": 12
+   "page": 13
   },
   {
    "key": "invmdeqsqrtgenIndexsq",
@@ -619,7 +619,7 @@
    "in_unit": true,
    "item": "l:int",
    "where": "Lemma 4.2",
-   "page": 12
+   "page": 13
   },
   {
    "key": "groupMeasurenetop",
@@ -634,7 +634,7 @@
    "in_unit": true,
    "item": "l:int",
    "where": "Lemma 4.2",
-   "page": 12
+   "page": 13
   },
   {
    "key": "massRationezeroandnetop",
@@ -649,7 +649,7 @@
    "in_unit": true,
    "item": "l:int",
    "where": "Lemma 4.2",
-   "page": 12
+   "page": 13
   },
   {
    "key": "floorZeroFormoncongGroup",
@@ -664,7 +664,7 @@
    "in_unit": true,
    "item": "l:cong",
    "where": "Lemma 4.4",
-   "page": 12
+   "page": 13
   },
   {
    "key": "isCutbesselVector",
@@ -679,7 +679,7 @@
    "in_unit": true,
    "item": "l:cut",
    "where": "Lemma 4.5",
-   "page": 13
+   "page": 14
   },
   {
    "key": "unipotentMassmulinnerbesselVector",
@@ -694,7 +694,7 @@
    "in_unit": true,
    "item": "p:unfold",
    "where": "Proposition 4.6",
-   "page": 13
+   "page": 14
   },
   {
    "key": "pairingNormmullemassRatio",
@@ -709,7 +709,7 @@
    "in_unit": true,
    "item": "p:pn",
    "where": "Proposition 4.7",
-   "page": 13
+   "page": 14
   },
   {
    "key": "enormintegralphaseequpperPairing",
@@ -724,7 +724,7 @@
    "in_unit": true,
    "item": "l:avg",
    "where": "Lemma 4.8",
-   "page": 14
+   "page": 15
   },
   {
    "key": "invtwopowlegroupMeasure",
@@ -739,7 +739,7 @@
    "in_unit": true,
    "item": "l:mass",
    "where": "Lemma 4.9",
-   "page": 14
+   "page": 15
   },
   {
    "key": "existsunitmemfloorValues",
@@ -754,7 +754,7 @@
    "in_unit": true,
    "item": "l:val",
    "where": "Lemma 5.1",
-   "page": 15
+   "page": 16
   },
   {
    "key": "existscloseofinnernezero",
@@ -769,7 +769,7 @@
    "in_unit": true,
    "item": "l:close",
    "where": "Lemma 5.2",
-   "page": 15
+   "page": 16
   },
   {
    "key": "existsgaugedepthofnezero",
@@ -784,7 +784,7 @@
    "in_unit": true,
    "item": "p:depth",
    "where": "Proposition 5.3",
-   "page": 15
+   "page": 16
   },
   {
    "key": "lintegralshellsle",
@@ -799,7 +799,7 @@
    "in_unit": true,
    "item": "p:shells",
    "where": "Proposition 5.4",
-   "page": 16
+   "page": 17
   },
   {
    "key": "lintegralformMajorantnetop",
@@ -814,7 +814,7 @@
    "in_unit": true,
    "item": "c:finite",
    "where": "Corollary 5.5",
-   "page": 17
+   "page": 18
   },
   {
    "key": "enormfloorFormle",
@@ -904,7 +904,7 @@
    "in_unit": true,
    "item": "l:heads",
    "where": "Lemma 6.1",
-   "page": 19
+   "page": 20
   },
   {
    "key": "eventuallycorrelationeq",
@@ -919,7 +919,7 @@
    "in_unit": true,
    "item": "p:const",
    "where": "Proposition 6.2",
-   "page": 19
+   "page": 20
   },
   {
    "key": "eventuallysumpacketsleenergy",
@@ -949,7 +949,7 @@
    "in_unit": true,
    "item": "t:C",
    "where": "Theorem C",
-   "page": 2
+   "page": 3
   },
   {
    "key": "lintegralenergyletopKernel",
@@ -979,7 +979,7 @@
    "in_unit": true,
    "item": "t:C",
    "where": "Theorem C",
-   "page": 2
+   "page": 3
   },
   {
    "key": "instFintypeCosets",

@@ -685,10 +685,10 @@ and similarly for $w$ and for~$\varphi x'$, whose components in \m{\WC\otimes C_
 
 \emph{The cochain.} By Input~\ref{j:asw}(a) there is \m{y_0\in\mathbb{M}_M} with
 $\varphi y_0-y_0=\mathsf{B}(\xi_w,\varphi\xi'-\xi')$. For \m{g\in\Gamma'} put
-\[\mathsf{D}_g=p^{e_1}\mathsf{B}(\mathsf{a}_g,g\xi')-\mathsf{B}(\xi,g\xi'-\xi')-p^{e_2}\mathsf{B}(\xi,\mathsf{a}'_g)
+\[\mathsf{J}_g=p^{e_1}\mathsf{B}(\mathsf{a}_g,g\xi')-\mathsf{B}(\xi,g\xi'-\xi')-p^{e_2}\mathsf{B}(\xi,\mathsf{a}'_g)
 +(gy_0-y_0)\ \in\ \mathbb{M}_M .\]
 A direct computation with Lemma~\ref{l:comp}(b) and~\eqref{e:comp} gives
-\begin{align*}\varphi \mathsf{D}_g-\mathsf{D}_g={}&\mathsf{B}\bigl(\projY{S}(gw-w),\projY{S'}(g(\varphi x'-x'))\bigr)\\
+\begin{align*}\varphi \mathsf{J}_g-\mathsf{J}_g={}&\mathsf{B}\bigl(\projY{S}(gw-w),\projY{S'}(g(\varphi x'-x'))\bigr)\\
 &-\mathsf{B}\bigl(\projY{S}(\varphi x-w),\projY{S'}(g\varphi x'-\varphi x')\bigr)
 -\mathsf{B}\bigl(\projY{S}(w-x),\projY{S'}(gx'-x')\bigr):\end{align*}
 on the right the terms with~$\xi_w$ combine to
@@ -697,10 +697,10 @@ with \m{\mathsf{a}_g} to $p^{e_1}\mathsf{B}(\mathsf{a}_g,g(\varphi\xi'-\xi'))$, 
 \m{\mathsf{a}'_g} to $-p^{e_2}\mathsf{B}(\varphi\xi-\xi,\mathsf{a}'_g)$, and the rest to
 $-\mathsf{B}(\varphi\xi,g\varphi\xi'-\varphi\xi')+\mathsf{B}(\xi,g\xi'-\xi')$. The three terms on the right
 lie in~$\mathfrak{s}_M$ by the last three hypotheses. By Input~\ref{j:asw}(b) there is
-\m{k(g)\in\mathbb{Z}/p^{M}} with $\mathsf{D}_g-1\otimes k(g)\in\mathfrak{s}_M$.
+\m{k(g)\in\mathbb{Z}/p^{M}} with $\mathsf{J}_g-1\otimes k(g)\in\mathfrak{s}_M$.
 
 \emph{The coboundary.} For \m{g,\mathsf{h}\in\Gamma'} the cocycle relations give
-\[g\mathsf{D}_\mathsf{h}-\mathsf{D}_{g\mathsf{h}}+\mathsf{D}_g=-p^{e_1}\mathsf{B}\bigl(\mathsf{a}_g,g(\mathsf{h}\xi'-\xi')\bigr)
+\[g\mathsf{J}_\mathsf{h}-\mathsf{J}_{g\mathsf{h}}+\mathsf{J}_g=-p^{e_1}\mathsf{B}\bigl(\mathsf{a}_g,g(\mathsf{h}\xi'-\xi')\bigr)
 -\mathsf{B}\bigl(g\xi-\xi,g(\mathsf{h}\xi'-\xi')\bigr)-p^{e_2}\mathsf{B}\bigl(g\xi-\xi,g\mathsf{a}'_\mathsf{h}\bigr),\]
 the terms with~$y_0$ cancelling. On the other hand the first hypothesis says that
 \[\mathsf{B}\bigl(g\xi-\xi+p^{e_1}\mathsf{a}_g,\ g(\mathsf{h}\xi'-\xi')+p^{e_2}g\mathsf{a}'_\mathsf{h}\bigr)\in\mathfrak{s}_M .\]
@@ -720,7 +720,7 @@ p^{e}\langle a(g),g\,a'(\mathsf{h})\rangle=\mathsf{r}\,\bigl(\mathrm{cyc}(g)k(\m
 and \m{gt-t\in p^{M}Y_{S'}} near~$1$ for each \m{t\in Y_{S'}}. Hence the function
 \[\mathsf{c}(g,\mathsf{h})=\mathsf{e}_M\bigl(p^{e}\langle a(g),g\,a'(\mathsf{h})\rangle\bigr)\qquad(g,\mathsf{h}\in\Gamma)\]
 is locally constant on \m{\Gamma\times\Gamma}; it
-is a $2$-cocycle, being a cup product of cocycles. For $\mathsf{h}$ near~$1$ we have \m{\mathsf{D}_\mathsf{h}\in\mathfrak{s}_M}: the terms
+is a $2$-cocycle, being a cup product of cocycles. For $\mathsf{h}$ near~$1$ we have \m{\mathsf{J}_\mathsf{h}\in\mathfrak{s}_M}: the terms
 with \m{\mathsf{a}_\mathsf{h}}, \m{\mathsf{a}'_\mathsf{h}} vanish because $p^{M}$ kills~$\mathbb{M}_M$, and
 \m{\mathsf{B}(\xi,\mathsf{h}\xi'-\xi')} and \m{hy_0-y_0} lie in~$\mathfrak{s}_M$ by Input~\ref{j:asw}(d), applied
 to~$Y_{S'}$ and to \m{\mathbb{Z}/p^{M}(1)}. So \m{k(\mathsf{h})=0} for $\mathsf{h}$ near~$1$ (Input~\ref{j:asw}(c)); the
@@ -741,9 +741,9 @@ Let $i$ be a letter and $o$, $o_1$, $o_2$, $o_3$ exponent functions.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=2pt]
 \item For \m{y\in\WC\otimes Y_S}: $\projY{S}\bigl((1\otimes\inclY{S})(y)\bigr)=y$ and
 $(1\otimes\projC{S})\bigl((1\otimes\inclY{S})(y)\bigr)=0$.
-\item Let \m{e\ge0} be an integer, $\mathsf{A}$ an additive map with \m{\Reaches{S}{e}{\mathsf{A}}}, and $\mathsf{N}$ a
-$\Zp$-submodule of \m{\Mloc(\extL{S})} with $\locKP{\kerX{S}{i}{o}}\subseteq \mathsf{N}$. If \m{x\in \mathsf{N}} and
-\m{x\in\deepE{S}{i}{o}}, then \m{\mathsf{A}(x)\in \mathsf{N}}.
+\item Let \m{e\ge0} be an integer, $\mathsf{A}$ an additive map with \m{\Reaches{S}{e}{\mathsf{A}}}, and $\mathsf{L}$ a
+$\Zp$-submodule of \m{\Mloc(\extL{S})} with $\locKP{\kerX{S}{i}{o}}\subseteq \mathsf{L}$. If \m{x\in \mathsf{L}} and
+\m{x\in\deepE{S}{i}{o}}, then \m{\mathsf{A}(x)\in \mathsf{L}}.
 \item $\locKP{\kerX{S}{i}{o}}\subseteq\deepE{S}{i}{o}$.
 \item Let \m{c\in C_S}, \m{e\ge0}, $x\in\ptsOver{S}{c}{i}{e}{o_1}{o}$ and \m{g\in\Gamma'}. Then
 $(z\tau)^{-1}(gx-x)\in\kerX{S}{i}{o}$.
@@ -1034,13 +1034,13 @@ We apply Theorem~B with every letter a cut, so that \m{\mathsf{l}(i)=1} for all~
 $e=\kappa+(48(\rho+\eta+W)+4)\fd$ and an integer \m{e'\le e}, and with
 $\mathfrak{z}(i)=\mathfrak{z}'(i)=\raisedE{-\rho}{\cdot}{\cdot}$, which is non-increasing in~$u$; the third points exist by
 Lemma~\ref{l:first} and hypothesis~(i). Then \m{e+e'+\kappa\le H} by~(v). Put \m{n_0=6(\rho+\eta+W)} and
-$\mathsf{D}=\raisedE{2\rho+\eta}{\cdot}{\cdot}$. Write $i^-$ for~\m{i^{p^{-1}}}.
+$\mathsf{J}=\raisedE{2\rho+\eta}{\cdot}{\cdot}$. Write $i^-$ for~\m{i^{p^{-1}}}.
 
 \emph{First alternative of~(iv).} Take \m{\mathsf{Q}(i)} to be \m{\mathsf{s}(i)=1}. For $S$ at~$i$,
 Lemma~\ref{l:first} gives a point over \m{p^{\kappa}c} with exponents and depth \m{\raisedE{-\rho}{\cdot}{\cdot}},
-and Lemma~\ref{l:move}(c) deepens it to~$\mathsf{D}$: the steps are at \m{\nu=0}, from \m{-\rho-u} to \m{2\rho+\eta-u},
+and Lemma~\ref{l:move}(c) deepens it to~$\mathsf{J}$: the steps are at \m{\nu=0}, from \m{-\rho-u} to \m{2\rho+\eta-u},
 and they lie in \m{[-n_0,n_0]} for \m{|u|\le\eta} and within~$n_0$ of \m{\pm\beta(i)} for~$u$ in the far window.
-The result is a point over~$p^{e}c$ with depth~$\mathsf{D}$ and exponents $o(i)=\impE{\raisedE{-\rho}{\cdot}{\cdot}}{\mathsf{D}}{\cdot}{\cdot}$,
+The result is a point over~$p^{e}c$ with depth~$\mathsf{J}$ and exponents $o(i)=\impE{\raisedE{-\rho}{\cdot}{\cdot}}{\mathsf{J}}{\cdot}{\cdot}$,
 and \m{r=0}; the same for~$S'$, giving~$o'(i)$ and \m{e'=e}. Explicitly \m{o(i)(\nu,u)=-u} for \m{\nu\ge1}, and
 \m{o(i)(0,u)} is \m{2\rho+\eta-u} for \m{u<-\rho} and \m{\min(2\rho+\eta-u,0)} for \m{u\ge-\rho}. It remains to check clauses (a) and~(b) of
 Definition~\ref{d:deep}. At \m{\nu=0} the left side of~(a) is \m{-\rho-\eta-v-1}, which is smaller than~$-v$,
@@ -1055,9 +1055,9 @@ alternative. For \m{\nu\ge2} it reads \m{-v-1<-v}.
 \emph{Second alternative of~(iv).} Now \m{\fd=0}. Take \m{\mathsf{Q}(i)} false for all~$i$, so that $S'$ leads
 everywhere. The points of~$S$ and of the third side are as before. For~$S'$, whose jumps are all \m{\le0},
 Input~\ref{q:kill} gives \m{\Kills{S'}{j}{0}{0}} for every letter~$j$, and Lemma~\ref{l:first} a point over~$c'$
-at~$i^-$ with exponents and depth \m{\raisedE{0}{\cdot}{\cdot}}. Deepen it to~$\mathsf{D}$ by Lemma~\ref{l:move}(c): the
+at~$i^-$ with exponents and depth \m{\raisedE{0}{\cdot}{\cdot}}. Deepen it to~$\mathsf{J}$ by Lemma~\ref{l:move}(c): the
 steps are at \m{\nu=0} and lie in \m{[0,2\rho+2\eta)}. Apply~$\varphi$ (Lemma~\ref{l:move}(b)); the depth becomes
-$1$ at \m{\nu=0} and \m{\mathsf{D}(\nu-1,u)} at \m{\nu\ge1}. Deepen once more at \m{\nu=0}, from~$1$ to
+$1$ at \m{\nu=0} and \m{\mathsf{J}(\nu-1,u)} at \m{\nu\ge1}. Deepen once more at \m{\nu=0}, from~$1$ to
 \m{2\rho+\eta-u}. The result is a point over~$c'$ at~$i$, so that \m{e'=0}, with depth~$d'$ and
 exponents~$o'(i)$ given by
 \[\begin{gathered}d'(0,u)=d'(1,u)=2\rho+\eta-u,\qquad o'(i)(0,u)=0,\\
@@ -1240,7 +1240,7 @@ in the literature was confirmed for the frame theorem and for the stability of t
 \subhead{How this note was written.} From the reader's dossier of the unit: the statements of all members and the
 structured proofs of the declarations treated here. The two Lean files were read in full. The proofs of
 Theorem~A and of Theorem~B, which the reader had marked as least certain, were read line by line in the Lean
-text: the identities for \m{\mathsf{D}_g} in the proof of Theorem~A were recomputed by hand, and the four non-trivial
+text: the identities for \m{\mathsf{J}_g} in the proof of Theorem~A were recomputed by hand, and the four non-trivial
 safety conditions of the walk, with the lemma and the third point used in each, were matched with the four
 tactic blocks of the formal proof. The inequalities in the proof of Theorem~C, in both alternatives, were worked out by
 hand for this note; the formal proof leaves them to automation, so the account of where the windows, the
@@ -1300,7 +1300,7 @@ is~$\gamma$.
 \nt{\m{\kerX{S}{i}{o}}, \m{\deepE{S}{i}{o}}, \m{\Reaches{S}{e}{\mathsf{A}}}, \m{\ptsOver{S}{c}{i}{e}{o_1}{o'}}}{kernel with exponents, deep elements, cost of a map, points}
 \nt{\m{\raiseX{o}{\nu}{u}{\nu'}{v}}, \m{\shStd{l}{o_1}{\nu}{u}}, \m{\constE{l}{\mathcal{A}}{i}(L)}}{an exponent raised at one place; shifted standard exponents; constants modulo~$\cE^{\mathcal{A}}$}
 \nt{$\mathsf{cut}$, $\mathsf{Q}$, $\mathsf{q}$, $\mathsf{l}(i)$}{properties of letters, a proposition, the distance to the nearest cut}
-\nt{$o$, $o'$, $o''$, $o_1,\dots,o_5$, $o_+$, $o^{\mathrm{lo}}$, $o^{\mathrm{hi}}$, $d'$, $d_j$, $d'_j$, $\mathsf{D}$, $\mathfrak{z}(i)$, $\mathfrak{z}'(i)$}{exponent functions and families of them; $o_1$, $o_2$, $o_3$ are also functions of~$u$ alone; the coordinate keeps~$z$}
+\nt{$o$, $o'$, $o''$, $o_1,\dots,o_5$, $o_+$, $o^{\mathrm{lo}}$, $o^{\mathrm{hi}}$, $d'$, $d_j$, $d'_j$, $\mathsf{J}$, $\mathfrak{z}(i)$, $\mathfrak{z}'(i)$}{exponent functions and families of them; $o_1$, $o_2$, $o_3$ are also functions of~$u$ alone; the coordinate keeps~$z$}
 \nt{$d$}{in Definition~\ref{d:points}, Section~\ref{s:walk} and Section~\ref{s:gap} also an exponent function, resp.\ an element of a module over~$\fS$ (not the prime of the parameters, Convention~0.1)}
 \nt{$\nu$}{in the whole note also an index of a Frobenius translate, a natural number (not a character of the ideles, Convention~0.6)}
 \nt{$\nu'$, $\nu_0$, $l$, $u$, $u'$, $u_3$, $v$}{indices, levels, jumps; $\mathfrak{v}$ is an element}
@@ -1316,14 +1316,15 @@ is~$\gamma$.
 \nt{$f$}{in Lemma~\ref{l:coeff} also a polynomial with integer coefficients (not the number of infinite places, Convention~0.3)}
 \nt{$x'$, $x_1$, $x_2$, $x_j$, $x'_j$, $x_k$, $w_0$, $y$, $y'$, $y_0$, $y_c$, $y_k$, $y_{kb}$, $n_j$, $n_1$, $v_j$, $u_j$, $v_a$, $a_0$, $c$, $c'$, $c_0$, $c_k$, $s_a$, $r_a$, $f_n$, $f_0$, $f_1$, $t$, $t'$, $\lambda$, $\pi$}{elements of modules, lattices and rings; $\mathsf{f}$ is an equivariant map}
 \nt{$X^{\top}_j$, $X^{\bot}_j$, $X^{\mathsf{Q}}_j$, $X'^{\top}_j$, $X'^{\bot}_j$ and their sums}{the points of the walk}
-\nt{$\xi$, $\xi'$, $\xi_w$, $\mathsf{a}_g$, $\mathsf{a}'_g$, $\mathsf{B}$, $\mathsf{D}_g$, $k(g)$, $\mathsf{c}$}{the objects of the proof of Theorem~A; $\mathsf{B}$ is also a map in Proposition~\ref{p:reach}}
+\nt{$\xi$, $\xi'$, $\xi_w$, $\mathsf{a}_g$, $\mathsf{a}'_g$, $\mathsf{J}_g$, $k(g)$, $\mathsf{c}$}{the objects of the proof of Theorem~A}
+\nt{$\mathsf{B}$}{additive maps}
 \nt{$\mu$}{in Section~\ref{s:setting} and below also a period of a lattice datum (not the exponent of the data, Convention~0.6)}
 \nt{$\mu'$, $\mu_C$, $\mu_m$, $\Lambda$, $a_c$, $V$}{periods, a linear map, elements of~$F$ and of~$\BdR$}
 \nt{$\mathsf{A}$, $\mathsf{A}_0$, $I$, $I_0$}{additive maps and sets of steps}
 \nt{$\mathsf{m}$, $\mathsf{t}$}{scalar multiplication and the tensor map}
 \nt{$t_{km}$, $\bar t_{km}$, $a_{kb}$, $\bar a_{kb}$, $w_{kb}$, $s_b$, $\mathsf{U}$, $\mathsf{z}_b$, $\mathsf{v}$}{the matrices of the proof of Proposition~\ref{p:auer} and the objects of Auerbach's lemma}
 \nt{$\mathsf{w}$, $\mathsf{t}_0$}{remainder and quotient of the division by~$\cE$}
-\nt{$\mathsf{M}$, $\mathsf{N}$, $Q$}{submodules; the exponent of the pairing keeps~$M$ and an integer is still~$N$}
+\nt{$\mathsf{M}$, $\mathsf{L}$, $Q$}{submodules; the exponent of the pairing keeps~$M$ and an integer is still~$N$}
 \end{multicols}
 \endgroup
 

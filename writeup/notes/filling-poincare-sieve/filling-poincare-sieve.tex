@@ -277,12 +277,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
-\providecommand{\notelink}[3]{\href{https://nasqret.github.io/riemann-rev/writeup/browse/notes/#1.pdf\#nameddest=#2}{#3}}
-
-\textbf{Notation from later notes.} The statements of this note use the set
-\notelink{real-place-tower}{theorem.2.4}{$\Levels{\Omega}{T}{\mathfrak{m}}$} of levels, which is set in Definition~2.4 of
-the first note of unit~132 (\emph{real-place-tower}); the link points to its definition.
-
+\input{pointers.tex}
 
 \textbf{Summary.} Theorem~B of the write-up (\emph{enough forms}) rests on a second moment of Poincar\'e series on an
 indefinite unitary group. This note treats four pieces of its proof that do not depend on each other. First, the
@@ -796,13 +791,13 @@ $\mathrm{res}_D$ is the linear map from $\Stg{D}{M}$ to the algebraic modular fo
 to the block diagonal points $\mathrm{diag}(h,1)$, applies a fixed branching matrix and multiplies by a non-zero
 constant, a power of the conjugates of the level element at each infinite place; by definition
 $\Bmu{D}{\vartheta}{\Psi}=\mathrm{res}_D\circ\chcomb{D}{\vartheta}{\Psi}{M}$ on the columns. (c) (\emph{the branching
-period}; Lib, unit~27) Let $V$ be a standard space and let the matrix $\mathsf{B}$ span the branching maps
+period}; Lib, unit~27) Let $V$ be a standard space and let the matrix $\mathsf{X}$ span the branching maps
 between two weights. For every linear functional $\mathsf{t}$ and every vector $v$ there is a complex number $C$ such
 that for every smooth algebraic modular form $\psi$ of the larger weight on the space with one more basis vector,
 every automorphic function $\Phi$ on $G(V)$ of the form $\Phi(x,g)=L_g(\rho(x)v)$, with $\rho$ the representation of
 $G_\infty(V)$ that the library attaches to the smaller weight and linear functionals $L_g$, and the level
 $\mathsf{K}=\Kf{E}{I}$:
-$\int_{\Gamma(V)\backslash G(V)}\Phi(h)\,\coef{\mathsf{t}}{\psi}(\mathrm{diag}(h,1))\,\dd h=C\int_{\Gamma\backslash G_f(V)}L_h\bigl(\mathsf{B}\,\psi(\mathrm{diag}(h,1))\bigr)\,\dd h$,
+$\int_{\Gamma(V)\backslash G(V)}\Phi(h)\,\coef{\mathsf{t}}{\psi}(\mathrm{diag}(h,1))\,\dd h=C\int_{\Gamma\backslash G_f(V)}L_h\bigl(\mathsf{X}\,\psi(\mathrm{diag}(h,1))\bigr)\,\dd h$,
 the last integral for the measure with $\vol \mathsf{K}=1$. (d) (\emph{Schur orthogonality}; Lib, unit~102) On a standard
 definite space $V$, for a smooth algebraic modular form $\varphi$ whose weight has the representation $\rho$ and the
 highest weight vector $v^{+}$, and an automorphic $\Phi$ with $\Phi(x,g)=L_g(\rho(x)v^{+})$:
@@ -1726,7 +1721,7 @@ Three statements, as they stand in the artifact:
 \nt{$\wt{D}{j}{\tau}$, $\nw{D}{\tau}$, $\rowPar{D}{\tau}{i}$, $\parW{D}{\tau}{j}$, $\Ridx{D}$, $\operatorname{num}_D$, $b_\ast$, $a_\tau$, $\rho(i)$}{weights, nominal weight, row parameter and its double, row indices, their numbering}
 \nt{$\Ys{D}{M}$, $X_M(D)$, $\Stg{D}{M}$, $\FormY{D}{M}$, $\Col{D}$, $\gYlast{D}$, $\chainY{D}{\vartheta}{M}$, $\iot{D}{\vartheta}$, $\chcomb{D}{\vartheta}{\Psi}{M}$, $\Bmu{D}{\vartheta}{\Psi}$, $\coef{\mathsf{t}}{\psi}$, $R$, $C_{\mathsf{t}}$, $\Xi$}{the objects of Proposition~\ref{p:last}}
 \nt{$\vartheta$}{a twist of $D$ (Convention~0.5)}
-\nt{$\mathrm{alg}$, $\varphi_F$, $F_\varphi$, $\mathrm{res}_D$, $\mathsf{B}$, $\rho$, $v^{+}$, $L_g$}{the objects of Input~\Inp{D2}: forms and algebraic modular forms, the restriction, a branching matrix, the representation of a weight, its highest weight vector, linear functionals}
+\nt{$\mathrm{alg}$, $\varphi_F$, $F_\varphi$, $\mathrm{res}_D$, $\mathsf{X}$, $\rho$, $v^{+}$, $L_g$}{the objects of Input~\Inp{D2}: forms and algebraic modular forms, the restriction, a branching matrix, the representation of a weight, its highest weight vector, linear functionals}
 \nt{$b$, $g$, $k$, $l$, $n$, $t$, $c$, $c'$, $h$, $i$, $i'$, $j$, $m$, $p$, $v$, $y$, $z$, $\alpha$, $\beta$, $\gamma$, $\delta$, $\theta$, $\xi$, $\sigma$, $\phi$, $\eta$, $\pi$, $\psi$, $\iota$, $T$, $H$, $L$, $Q$}{local letters, as each statement says}
 \nt{$N$, $d$, $r$, $s$, $\mu$, $\nu$}{in the Conventions of this note also local objects, not those of Conventions~0.1, 0.3 and~0.6: $N$, $r$, $s$ numbers or elements, as each statement says, $d$ a function of Section~\ref{s:level} and a constant (Haar measure), $\mu$ the stack measure \m{\stackMeasure{\cL}} and a number in the zeta sums \m{\zetaA{\mu}}, $\nu$ a Haar measure (Definition~\ref{d:stdlevel}), also an element of $\Nb{a}{T}$ in Section~\ref{s:setting}}
 \end{multicols}

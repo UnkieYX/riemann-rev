@@ -432,7 +432,7 @@
    "id": "New.Rows.MonomialCoefficientVector:47:7",
    "binders": {
     "j": "\\m{\\iota\\colon\\CC\\to\\CC_\\ell} an embedding",
-    "ϑ": "$\\vartheta$ an $m$-fold twist",
+    "ϑ": "$\\vartheta$ an $m(D)$-fold twist",
     "h": "is integral",
     "s": "\\m{s\\in\\mathsf{G}(D)}",
     "l": "\\ell",

@@ -5,8 +5,8 @@
  "unit": "148",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "filling-global-to-local.pdf",
- "pdf_sha256": "7c208c9fa03627ea2482a44a2ea003f30ef3300f5ddfcc82904be189d87da76c",
- "pages": 23,
+ "pdf_sha256": "3abf404ffa948775640f5dad64343f97a2d07a8fc16f442acc5de12ecacf4d5e",
+ "pages": 24,
  "items": [
   {
    "item": "t:A",
@@ -20,7 +20,7 @@
   {
    "item": "t:B",
    "title": "Theorem B",
-   "page": 2,
+   "page": 3,
    "dest": "section*.2",
    "declarations": [
     "existshasSumcosetAmplitude"
@@ -51,24 +51,6 @@
    ]
   },
   {
-   "item": "d:FL",
-   "title": "Definition 2.3",
-   "page": 6,
-   "dest": "theorem.2.3",
-   "declarations": [
-    "IsFillingLevel"
-   ]
-  },
-  {
-   "item": "d:cosamp",
-   "title": "Definition 2.5",
-   "page": 6,
-   "dest": "theorem.2.5",
-   "declarations": [
-    "cosetAmplitude"
-   ]
-  },
-  {
    "item": "d:off",
    "title": "Definition 2.2",
    "page": 6,
@@ -79,9 +61,27 @@
    ]
   },
   {
+   "item": "d:FL",
+   "title": "Definition 2.3",
+   "page": 7,
+   "dest": "theorem.2.3",
+   "declarations": [
+    "IsFillingLevel"
+   ]
+  },
+  {
+   "item": "d:cosamp",
+   "title": "Definition 2.5",
+   "page": 7,
+   "dest": "theorem.2.5",
+   "declarations": [
+    "cosetAmplitude"
+   ]
+  },
+  {
    "item": "l:char",
    "title": "Lemma 4.3",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.3",
    "declarations": [
     "psisimpleRootSumequnipotentChar"
@@ -90,7 +90,7 @@
   {
    "item": "l:levels",
    "title": "Lemma 4.2",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.2",
    "declarations": [
     "memunitaryLeveliff",
@@ -102,7 +102,7 @@
   {
    "item": "l:lift",
    "title": "Lemma 4.1",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.1",
    "declarations": [
     "existstoPlaceseq"
@@ -111,7 +111,7 @@
   {
    "item": "l:mod",
    "title": "Lemma 4.4",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.4",
    "declarations": [
     "mdevalPlacesrpowhalf",
@@ -122,7 +122,7 @@
   {
    "item": "c:bessel",
    "title": "Corollary 4.6",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.4.6",
    "declarations": [
     "cardreducedImagebesselS"
@@ -131,7 +131,7 @@
   {
    "item": "l:floor",
    "title": "Lemma 5.1",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.5.1",
    "declarations": [
     "termPositionfloorGroupspec"
@@ -140,7 +140,7 @@
   {
    "item": "p:count",
    "title": "Proposition 4.5",
-   "page": 13,
+   "page": 14,
    "dest": "theorem.4.5",
    "declarations": [
     "cardreducedImagemul"
@@ -149,7 +149,7 @@
   {
    "item": "l:weylinf",
    "title": "Lemma 5.2",
-   "page": 14,
+   "page": 15,
    "dest": "theorem.5.2",
    "declarations": [
     "ratToInfweylElemmul",
@@ -159,7 +159,7 @@
   {
    "item": "d:SD",
    "title": "Definition 7.1",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.7.1",
    "declarations": [
     "filling"
@@ -168,7 +168,7 @@
   {
    "item": "l:small",
    "title": "Lemma 7.2",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.7.2",
    "declarations": [
     "cardX",
@@ -179,7 +179,7 @@
   {
    "item": "p:bessel",
    "title": "Proposition 7.3",
-   "page": 17,
+   "page": 18,
    "dest": "theorem.7.3",
    "declarations": [
     "existsbesselSystem"
@@ -188,7 +188,7 @@
   {
    "item": "l:poly",
    "title": "Lemma 7.4",
-   "page": 18,
+   "page": 19,
    "dest": "theorem.7.4",
    "declarations": [
     "stdClassSumcarrierXieqlineMultiplier"
@@ -310,7 +310,7 @@
    "in_unit": true,
    "item": "l:poly",
    "where": "Lemma 7.4",
-   "page": 18
+   "page": 19
   },
   {
    "key": "cardX",
@@ -325,7 +325,7 @@
    "in_unit": true,
    "item": "l:small",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "unitarySignFrameY",
@@ -340,7 +340,7 @@
    "in_unit": true,
    "item": "l:small",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "existsbesselSystem",
@@ -355,7 +355,7 @@
    "in_unit": true,
    "item": "p:bessel",
    "where": "Proposition 7.3",
-   "page": 17
+   "page": 18
   },
   {
    "key": "instLbHPowRealNatOfNatHMulLb",
@@ -370,7 +370,7 @@
    "in_unit": true,
    "item": "l:small",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "filling",
@@ -385,7 +385,7 @@
    "in_unit": true,
    "item": "d:SD",
    "where": "Definition 7.1",
-   "page": 16
+   "page": 17
   },
   {
    "key": "columnLevelzeroeqcomap",
@@ -430,7 +430,7 @@
    "in_unit": true,
    "item": "d:cosamp",
    "where": "Definition 2.5",
-   "page": 6
+   "page": 7
   },
   {
    "key": "toPlaces",
@@ -460,7 +460,7 @@
    "in_unit": true,
    "item": "d:FL",
    "where": "Definition 2.3",
-   "page": 6
+   "page": 7
   },
   {
    "key": "eventuallymemintegralOff",
@@ -520,7 +520,7 @@
    "in_unit": true,
    "item": "l:weylinf",
    "where": "Lemma 5.2",
-   "page": 14
+   "page": 15
   },
   {
    "key": "existstoPlaceseq",
@@ -535,7 +535,7 @@
    "in_unit": true,
    "item": "l:lift",
    "where": "Lemma 4.1",
-   "page": 11
+   "page": 12
   },
   {
    "key": "memunitaryLeveliff",
@@ -550,7 +550,7 @@
    "in_unit": true,
    "item": "l:levels",
    "where": "Lemma 4.2",
-   "page": 11
+   "page": 12
   },
   {
    "key": "memlatStabilizeriff",
@@ -565,7 +565,7 @@
    "in_unit": true,
    "item": "l:levels",
    "where": "Lemma 4.2",
-   "page": 11
+   "page": 12
   },
   {
    "key": "existsisFillingLevel",
@@ -595,7 +595,7 @@
    "in_unit": true,
    "item": "l:floor",
    "where": "Lemma 5.1",
-   "page": 13
+   "page": 14
   },
   {
    "key": "existshasSumcosetAmplitude",
@@ -610,7 +610,7 @@
    "in_unit": true,
    "item": "t:B",
    "where": "Theorem B",
-   "page": 2
+   "page": 3
   },
   {
    "key": "tailVectorevalPlaces",
@@ -625,7 +625,7 @@
    "in_unit": true,
    "item": "l:weylinf",
    "where": "Lemma 5.2",
-   "page": 14
+   "page": 15
   },
   {
    "key": "mdevalPlacesrpowhalf",
@@ -640,7 +640,7 @@
    "in_unit": true,
    "item": "l:mod",
    "where": "Lemma 4.4",
-   "page": 11
+   "page": 12
   },
   {
    "key": "memprincipalLeveliff",
@@ -655,7 +655,7 @@
    "in_unit": true,
    "item": "l:levels",
    "where": "Lemma 4.2",
-   "page": 11
+   "page": 12
   },
   {
    "key": "reductioneqiff",
@@ -670,7 +670,7 @@
    "in_unit": true,
    "item": "l:levels",
    "where": "Lemma 4.2",
-   "page": 11
+   "page": 12
   },
   {
    "key": "psisimpleRootSumequnipotentChar",
@@ -685,7 +685,7 @@
    "in_unit": true,
    "item": "l:char",
    "where": "Lemma 4.3",
-   "page": 11
+   "page": 12
   },
   {
    "key": "mdg",
@@ -700,7 +700,7 @@
    "in_unit": true,
    "item": "l:mod",
    "where": "Lemma 4.4",
-   "page": 11
+   "page": 12
   },
   {
    "key": "gpowmulunipotentMass",
@@ -715,7 +715,7 @@
    "in_unit": true,
    "item": "l:mod",
    "where": "Lemma 4.4",
-   "page": 11
+   "page": 12
   },
   {
    "key": "cardreducedImagemul",
@@ -730,7 +730,7 @@
    "in_unit": true,
    "item": "p:count",
    "where": "Proposition 4.5",
-   "page": 13
+   "page": 14
   },
   {
    "key": "cardreducedImagebesselS",
@@ -745,7 +745,7 @@
    "in_unit": true,
    "item": "c:bessel",
    "where": "Corollary 4.6",
-   "page": 13
+   "page": 14
   },
   {
    "key": "correlationsmuleqcosetAmplitude",

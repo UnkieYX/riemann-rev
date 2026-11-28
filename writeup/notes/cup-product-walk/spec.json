@@ -293,10 +293,10 @@
    "id": "New.Lift.LongGap:122:7",
    "binders": {
     "H": "\\Reaches{S}{e}{\\mathsf{A}}",
-    "l": "\\locKP{\\kerX{S}{i}{o}}\\subseteq \\mathsf{N}",
-    "m": "x\\in \\mathsf{N}",
+    "l": "\\locKP{\\kerX{S}{i}{o}}\\subseteq \\mathsf{L}",
+    "m": "x\\in \\mathsf{L}",
     "y": "x\\in\\deepE{S}{i}{o}",
-    "P": "$\\mathsf{N}$ a"
+    "P": "$\\mathsf{L}$ a"
    }
   },
   {

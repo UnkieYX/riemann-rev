@@ -284,6 +284,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
+\input{pointers.tex}
 
 \textbf{Summary.} For a fit family of twists, the volume of a single theta lift at the trivial twist divided by
 its volume at the twist has height at most the dimension of the rows times
@@ -320,12 +321,12 @@ The Lean text read is \PinText; Appendix~A is the concordance of
 \sect{The statements}{s:intro}
 \statement{arith}{\phantomsection\label{t:A}\textbf{Theorem A} (the height of a ratio of lift volumes).\enspace
 \emph{In Setting~\ref{set:data}, let $P$ be parameters, $D$ admissible data for~$P$, \m{\theta=(\theta_{\ell,\iota})} a
-family of $m$-fold twists of~$D$ that is fit for~$D$, and $j$ a lift index. Then the family
+family of $m(D)$-fold twists of~$D$ that is fit for~$D$, and $j$ a lift index. Then the family
 \[(\ell,\iota)\longmapsto\frac{\lvol{1}{j}}{\lvol{\theta_{\ell,\iota}}{j}}\]
 has height at most \m{\dim\operatorname{Row}(D)\cdot\bigl(k(D)\cdot(\log b(D)\cdot B_0(D)-\mathsf{U}(D))\bigr)}.}
 
 \vspace{4pt}\phantomsection\label{t:B}\textbf{Theorem B} (each ratio of Hecke values repays one direction).\enspace
-\emph{In Setting~\ref{set:data}, let \m{\theta} be a family of $m$-fold twists of~$D$ that is fit for~$D$, $j$ a lift
+\emph{In Setting~\ref{set:data}, let \m{\theta} be a family of $m(D)$-fold twists of~$D$ that is fit for~$D$, $j$ a lift
 index and $\mathfrak{p}$ a pair of~$D$ that is of rank one for~$j$. Then the family
 \m{(\ell,\iota)\mapsto\rat{\mathfrak{p}}{\theta_{\ell,\iota}^{\,j}}{1}^{-1}} of inverse ratios for the sign~$1$ has height at most
 \m{6B_0(D)-\mathsf{U}(D)}.}}
@@ -335,8 +336,8 @@ index and $\mathfrak{p}$ a pair of~$D$ that is of rank one for~$j$. Then the fam
 \emph{In Setting~\ref{set:data}, let \m{\ix a} be a finite index set and $j$ a lift index. Then there are a real
 number~$C$ and a function~$c$ from the twists of~$D$ to~$\CC$ such that for every twist~$\vartheta$:
 \m{|c(\vartheta)|^2=C/\heckeValueProd{j}{\vartheta}}, and for every matrix~$u$ with columns~$\ix a$ over
-\m{\OEr/\bar\pi_g^{2}}, every choice \m{i\in\MemberIndex{j}}, every point \m{g\in\UU(W_j(D))(\AAA)} and every
-matrix~$w$ with rows~$\ix a$ and columns \m{\BigIndex{j}} over \m{\OEr/\bar\pi_g^{2}} with \m{uw=i_1}:
+\m{\OEr/\bar\pi_g(D)^{2}}, every choice \m{i\in\MemberIndex{j}}, every point \m{g\in\UU(W_j(D))(\AAA)} and every
+matrix~$w$ with rows~$\ix a$ and columns \m{\BigIndex{j}} over \m{\OEr/\bar\pi_g(D)^{2}} with \m{uw=i_1}:
 \[\fNatural{j}{i}{g}=c(\vartheta)\cdot\cks{O_D(\vartheta,j)}{\bigChar{\vartheta}{j}}{w}{\phi}{\lineMultiplier{\vartheta}{j}{i}{\cdot}{\cdot}}(g),\]
 with $\phi$ the inclusion of the row indices in \m{\BigIndex{j}}.}
 
@@ -349,14 +350,14 @@ weight~$\kappa^{-}$. Then \m{F=0}.}}
 
 Here \m{\lvol{\vartheta}{j}} is the volume of the $j$-th single lift at the twist~$\vartheta^{j}$ (the note \emph{The
 volume of the chain of theta lifts as a product of lift volumes}), heights are those of Chapter~IV,
-\m{B_0(D)=\operatorname{budget}(D)/(m\,k(D))} is the budget for congruences and \m{\mathsf{U}(D)} the cost of one direction
+\m{B_0(D)=\operatorname{budget}(D)/(m(D)\,k(D))} is the budget for congruences and \m{\mathsf{U}(D)} the cost of one direction
 (Setting~\ref{set:data}); \m{\rat{\mathfrak{p}}{\vartheta}{s}} is the ratio of a twisted to an untwisted Hecke $L$-value of the
 pair~$\mathfrak{p}$, for the tame character~$\vartheta$ and the sign~$s$ (Setting~\ref{set:data}); the function
 \m{\fNatural{j}{i}{\cdot}}, the line multiplier and the product \m{\heckeValueProd{j}{\vartheta}} of Hecke values are
 defined in §\ref{s:setting}. In Theorem~C the left side does not depend on the twist. The lettered theorems are
 those of this note; ``Theorem~C of the handout'' is the theorem of the overview. Since
-\m{h_{\mathrm{main}}(D)=m\,k(D)\,\mathsf{U}(D)}, the sum over \m{j=1,\dots,m} of the bounds of Theorem~A, which is the
-bound for the product of the $m$ families, is
+\m{h_{\mathrm{main}}(D)=m(D)\,k(D)\,\mathsf{U}(D)}, the sum over \m{j=1,\dots,m(D)} of the bounds of Theorem~A, which is the
+bound for the product of the $m(D)$ families, is
 \m{\dim\operatorname{Row}(D)\cdot(\log b(D)\cdot\operatorname{budget}(D)-h_{\mathrm{main}}(D))}: with the factorisation of the
 volume of the chain in Theorem~A of the first note of this unit, this gives the second height bound in the proof of
 Theorem~C of the handout.
@@ -382,37 +383,37 @@ factors at the places of~$T$ and at their complex conjugates) and the products \
 hermitian spaces, class sums, theta kernels
 \m{\tk{S}{T}{\alpha}{\beta}{\mathfrak{m}}{\Psi}{P}(g,h)}, weights, coordinate vectors with their polynomials
 \m{\operatorname{pol}_\kappa(\xi)} and Gram norms, auxiliary pairs~$O$ with their forms \m{\FormVx{O}}, and the carrier
-\m{\carrier{E}{m}} with the class sum \m{\cXi{m}{c}{h}}. Gauges, integrality at an embedding, the numbers
+\m{\carrier{E}{m(D)}} with the class sum \m{\cXi{m(D)}{c}{h}}. Gauges, integrality at an embedding, the numbers
 \m{\nsq{\phi}{\sigma}}, ``tested against a subspace for an idempotent'' and the coset kernel sum
 \m{\cks{O}{b}{w}{e}{y}(g)} are those of the note \emph{Glued
 lattices, product forms and the integral comparison forms}.
 
 \emph{Data.} $P=(N_0,d)$ are parameters, with \m{K=\mathbb{Q}(\sqrt{-d})}, and $D$ is admissible data for~$P$: the
-field \m{E(D)} with its infinite places~$\tau$, the scales $x(D)$, $x_1(D)$, $b(D)$, the number~$m$ of lifts, an even
-number, the ranks \m{k(D)} and~$r(D)$ with \m{r(D)+1=k(D)+m}, the step \m{t(D)=5r(D)}, the number \m{f(D)} of infinite places,
-the level \m{g(D)=g_0g_1} and the integer \m{\bar\pi_g} with \m{\bar\pi_g\overline{\bar\pi_g}=g(D)}, whose prime
+field \m{E(D)} with its infinite places~$\tau$, the scales $x(D)$, $x_1(D)$, $b(D)$, the number~$m(D)$ of lifts, an even
+number, the ranks \m{k(D)} and~$r(D)$ with \m{r(D)+1=k(D)+m(D)}, the step \m{t(D)=5r(D)}, the number \m{f(D)} of infinite places,
+the level \m{g(D)=g_0(D)g_1(D)} and the integer \m{\bar\pi_g(D)} with \m{\bar\pi_g(D)\overline{\bar\pi_g(D)}=g(D)}, whose prime
 divisors are the chosen primes, the nominal weights \m{w_D(\tau)}, the prime sums \m{\operatorname{Ask}_D(z,\tau)}, the
-weights \m{w_j(\tau)} of the lifts for \m{0\le j\le m}, the gap \m{\mathsf{g}(D)} and the reduced half gap
+weights \m{w_j(\tau)} of the lifts for \m{0\le j\le m(D)}, the gap \m{\mathsf{g}(D)} and the reduced half gap
 \m{\mathsf{g}'(D)}, the fixed characters \m{\chi_D}, of weight~$0$ and tame part~$\omega_D$, and \m{\mu^{\flat}_D}, and
 \m{\mu^{0}_j=\mu^{\flat}_D(\upsilon^{-\mathsf{g}(D)}\chi_D)^{j}}. Further
 \begin{align*}
-B_0(D)&=\frac{\operatorname{budget}(D)}{m\,k(D)},\qquad\operatorname{js}_D(n)=\log n!-n\log\frac{\Omega}{g(D)},\\
+B_0(D)&=\frac{\operatorname{budget}(D)}{m(D)\,k(D)},\qquad\operatorname{js}_D(n)=\log n!-n\log\frac{\Omega}{g(D)},\\
 \mathsf{U}(D)&=\sum_\tau\Bigl(\operatorname{js}_D(w_0(\tau))-\operatorname{Ask}_D(w_D(\tau),\tau)\Bigr),
 \end{align*}
 with $\Omega$ the period constant of \m{E(D)}; \m{\mathsf{U}(D)} is the \kw{cost of one direction} and
-\m{\operatorname{js}_D} the \kw{jet size}. A lift index is an integer~$j$ with \m{1\le j\le m}. Tame characters and
-$m$-fold twists with their sets \m{Q(\vartheta)}, heights, the good idempotent \m{e_0(D)} and the idempotents
+\m{\operatorname{js}_D} the \kw{jet size}. A lift index is an integer~$j$ with \m{1\le j\le m(D)}. Tame characters and
+$m(D)$-fold twists with their sets \m{Q(\vartheta)}, heights, the good idempotent \m{e_0(D)} and the idempotents
 \m{\idem(\mathbf{c})} of the tuples~$\mathbf{c}$ of labels, the spaces $W_j(D)$, the good forms \m{\Mgood{j}}, the rows,
 the auxiliary pairs \m{O_D(\vartheta,j)}, with index sets \m{\ix r} of size~$r$ and \m{\ix n} of size \m{r+t(D)}, the
 adjoint lifts \m{\alift_D(\vartheta,j)} and the lift volumes \m{\lvol{\vartheta}{j}} are as in the first note of this
 unit. A \kw{twist} is a tame character whose tame part is non-trivial at every prime of \m{Q(\vartheta)} (the Setting
 on the data of the note \emph{Glued lattices, product forms and the integral comparison forms}); the powers
-\m{\vartheta^{j}}, \m{1\le j\le m}, of an $m$-fold twist are twists. For a tame character~$\vartheta$ and an integer
-\m{c\ge0}, \m{\mathfrak{m}_D(\vartheta,c)} is the modulus \m{\bar\pi_g^{c}} times the primes of \m{Q(\vartheta)}.
+\m{\vartheta^{j}}, \m{1\le j\le m(D)}, of an $m(D)$-fold twist are twists. For a tame character~$\vartheta$ and an integer
+\m{c\ge0}, \m{\mathfrak{m}_D(\vartheta,c)} is the modulus \m{\bar\pi_g(D)^{c}} times the primes of \m{Q(\vartheta)}.
 
 \emph{Pairs.} A \kw{pair} of~$D$ (unit \emph{Exchange}) is a character~$\nu_{\mathfrak{p}}$ of weight~$-c_{\mathfrak{p}}$, with tame
 part~$\psi_{\mathfrak{p}}$, together with an integer~$z_{\mathfrak{p}}$. It is \kw{flat} for a finite index set~$\ix n$ if \m{c_{\mathfrak{p},\tau}=z_{\mathfrak{p}}}
-for all~$\tau$ and \m{|\ix n|=2z_{\mathfrak{p}}\ge4}; \kw{of rank one} for a lift index~$j$ if \m{m<z_{\mathfrak{p}}\le r(D)}, its tame part
+for all~$\tau$ and \m{|\ix n|=2z_{\mathfrak{p}}\ge4}; \kw{of rank one} for a lift index~$j$ if \m{m(D)<z_{\mathfrak{p}}\le r(D)}, its tame part
 is~$\omega_D^{j}$ and \m{w_j(\tau)+r(D)-t(D)\le c_{\mathfrak{p},\tau}\le w_j(\tau)}; \kw{ramified} if its tame part is non-trivial
 exactly at the chosen primes. A pair with a suitable index set and a twist~$\vartheta$ has an \kw{$L$-value datum},
 with an auxiliary pair of a definite group \m{\UU(1)} and a definite space, jet degrees \m{c_{\mathfrak{p},\tau}-z_{\mathfrak{p}}}, kernel
@@ -435,7 +436,7 @@ integral at~$\iota$ and tested against~\m{\mathcal{Z}^{\perp}} for~$e$, the dete
 \m{\ip{y_a}{\operatorname{pr}_{\mathcal{Z}}y'_b}} has \m{|\iota(\,\cdot\,)|_\ell\le\exp(\dim\mathcal{Z}\cdot r_0\,\beta)}; here
 \m{\operatorname{pr}_{\mathcal{Z}}} is the orthogonal projection to~$\mathcal{Z}$.
 
-\emph{Fitness.} A family~$\theta$ of $m$-fold twists is \kw{fit for~$D$} if: (1) for every \m{(\ell,\iota)}, the
+\emph{Fitness.} A family~$\theta$ of $m(D)$-fold twists is \kw{fit for~$D$} if: (1) for every \m{(\ell,\iota)}, the
 prime~$\ell$ is prime to the norms of the primes in \m{Q(\theta_{\ell,\iota})}; (2) for every lift index~$j$ there are
 real numbers~$\beta_\ell$, whose sum over every finite set of primes is at most \m{B_0(D)}, such that for every
 \m{(\ell,\iota)} the image of the adjoint lift for \m{\theta_{\ell,\iota}^{\,j}} on the good forms has denominators at
@@ -450,41 +451,41 @@ the third slot of the ratio: the twist enters the numerator as \m{(\theta_{\ell,
 \begin{definition}[index sets of the $j$-th lift]\label{d:index}
 In Setting~\ref{set:data}, let $j$ be a lift index.
 \begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.3em,itemsep=2pt]
-\item \m{\untwistedModulus{D}} is the function \m{c\mapsto\mathfrak{m}_D(1,c)}, the modulus~\m{\bar\pi_g^{c}}; for a tame
+\item \m{\untwistedModulus{D}} is the function \m{c\mapsto\mathfrak{m}_D(1,c)}, the modulus~\m{\bar\pi_g(D)^{c}}; for a tame
 character~$\vartheta$ and \m{x\in\OEr/\mathfrak{m}_D(\vartheta,2)}, \m{\forgetTwist{\vartheta}{x}} is its reduction in
-\m{\OEr/\bar\pi_g^{2}}; \m{\untwistedAuxPair{j}=O_D(1,j)} is the auxiliary pair at the trivial twist, with weights
+\m{\OEr/\bar\pi_g(D)^{2}}; \m{\untwistedAuxPair{j}=O_D(1,j)} is the auxiliary pair at the trivial twist, with weights
 \m{\kappa^{+}}, \m{\kappa^{-}}.
-\item \m{\CarrierIndex{D}} is the disjoint union of \m{\{1,\dots,2m\}} and \m{\{1,\dots,m\}}; \m{\FlatIndex{D}} is
-\m{\{1,\dots,6m+1\}}; \m{\SmallIndex{D}} is the disjoint union of the row index set~$\ix r$ and a set of
-\m{t(D)-9m-1-r(D)} elements; \m{\SmallClasses{D}} is the set of classes of \m{\UU(I_{\SmallIndex{D}})} at the principal
-level modulo~\m{\bar\pi_g^{2}}.
-\item \m{\PadIndex{j}} is the disjoint union of \m{\{1,\dots,j\}} and a set of \m{3m-j} elements;
+\item $\CarrierIndex{D}$ is the disjoint union of $\{1,\dots,\allowbreak 2m(D)\}$ and $\{1,\dots,\allowbreak m(D)\}$;
+$\FlatIndex{D}$ is $\{1,\dots,\allowbreak 6m(D)+1\}$; $\SmallIndex{D}$ is the disjoint union of the row index set~$\ix r$ and a set of
+$t(D)-9m(D)-1-r(D)$ elements; $\SmallClasses{D}$ is the set of classes of $\UU(I_{\SmallIndex{D}})$ at the principal
+level modulo~$\bar\pi_g(D)^{2}$.
+\item $\PadIndex{j}$ is the disjoint union of $\{1,\dots,\allowbreak j\}$ and a set of $3m(D)-j$ elements;
 \m{\BigIndex{j}} is the disjoint union of~$\ix r$, \m{\PadIndex{j}} and \m{\FlatIndex{D}}; \m{\LPlusIndex{j}} is the
-disjoint union of a set of \m{3m-j} elements, \m{\FlatIndex{D}} and \m{\CarrierIndex{D}}. The sign vector
+disjoint union of a set of \m{3m(D)-j} elements, \m{\FlatIndex{D}} and \m{\CarrierIndex{D}}. The sign vector
 \m{\padSigns{j}} on \m{\ix r\sqcup\PadIndex{j}} has the signs of~$W_j(D)$ on~$\ix r$, $-1$ on the first $j$ padding
 indices and $+1$ on the others.
 \item \m{\basisVec{D}{i}}, for an integer \m{i\ge0}, is the row index with number \m{\min(i,r(D)-1)} in the
-numbering of~$\ix r$. For \m{0\le i<m}, the index \m{\negIx{j}{i}} of \m{\ix r\sqcup\PadIndex{j}} is the $i$-th of
+numbering of~$\ix r$. For \m{0\le i<m(D)}, the index \m{\negIx{j}{i}} of \m{\ix r\sqcup\PadIndex{j}} is the $i$-th of
 the first padding indices if \m{i<j}, and \m{\basisVec{D}{k(D)+i-1}} otherwise. For integers \m{h\ge0} and
-\m{0\le i<2m}, \m{\posRowIndex{j}{h}{i}} is \m{\basisVec{D}{h+i}} if \m{h+i<k(D)+j-1}, and the $i$-th of the other
+\m{0\le i<2m(D)}, \m{\posRowIndex{j}{h}{i}} is \m{\basisVec{D}{h+i}} if \m{h+i<k(D)+j-1}, and the $i$-th of the other
 padding indices if not.
 \item \m{\regroupEquiv{j}} is the bijection that regroups the summands, and \m{\posEquiv{j}} is a chosen bijection:
 \begin{align*}
 \regroupEquiv{j}&\colon\ \ix r\sqcup\{1,\dots,j\}\sqcup\LPlusIndex{j}\ \longrightarrow\ \CarrierIndex{D}\sqcup\BigIndex{j},\\
-\posEquiv{j}&\colon\ \{1,\dots,2m\}\sqcup\BigIndex{j}\ \longrightarrow\ \{1,\dots,k(D)+j-1\}\sqcup\LPlusIndex{j}.
+\posEquiv{j}&\colon\ \{1,\dots,2m(D)\}\sqcup\BigIndex{j}\ \longrightarrow\ \{1,\dots,k(D)+j-1\}\sqcup\LPlusIndex{j}.
 \end{align*}
 \end{enumerate}
 \end{definition}
 \leanline{\lean{untwistedModulus}\sep \lean{forgetTwist}\sep \lean{untwistedAuxPair}\sep \lean{CarrierIndex}\sep
 \lean{FlatIndex}\sep \lean{SmallIndex}\sep \lean{SmallClasses}\sep \lean{PadIndex}\sep \lean{BigIndex}\sep
 \lean{LPlusIndex}\sep \lean{padSigns}\sep \lean{basisVec}\sep \lean{negIndex}\sep \lean{posRowIndex}\sep
-\lean{regroupEquiv}\sep \lean{posEquiv}\sep the fact that \m{m\ne0}, an unnamed instance of the same file, is used
+\lean{regroupEquiv}\sep \lean{posEquiv}\sep the fact that \m{m(D)\ne0}, an unnamed instance of the same file, is used
 throughout}
 
 The space of the $j$-th auxiliary pair on the definite side has the index set
 \m{\ix n=\BigIndex{j}\sqcup\SmallIndex{D}}: a big block~$V''$, which contains copies of the indices of~$W_j(D)$, of
-a padding and of a flat block~$I^{\flat}$ of rank \m{6m+1}, and a small block~$V^{\circ}$. The carrier lives on a
-space of signature \m{(2m,m)} with index set \m{\CarrierIndex{D}}.
+a padding and of a flat block~$I^{\flat}$ of rank \m{6m(D)+1}, and a small block~$V^{\circ}$. The carrier lives on a
+space of signature \m{(2m(D),m(D))} with index set \m{\CarrierIndex{D}}.
 
 \begin{definition}[characters]\label{d:chars}
 In Setting~\ref{set:data}, let $j$ be a lift index and $\vartheta$ a tame character of~$D$.
@@ -492,13 +493,13 @@ In Setting~\ref{set:data}, let $j$ be a lift index and $\vartheta$ a tame charac
 \item \m{\twistedChi{\vartheta}{j}=\chi_D^{\,j}\,\vartheta}.
 \item \m{\bigCharExp{j}=j+\lfloor(t(D)+k(D)-1)/2\rfloor}, and
 \m{\bigChar{\vartheta}{j}=\mu^{0}_j\,\vartheta\,\upsilon^{\bigCharExp{j}}}.
-\item \m{\carrierChar{j}=\mu^{\flat}_D\,\upsilon^{\,m+\bigCharExp{j}-j\,\mathsf{g}(D)}}.
+\item \m{\carrierChar{j}=\mu^{\flat}_D\,\upsilon^{\,m(D)+\bigCharExp{j}-j\,\mathsf{g}(D)}}.
 \end{enumerate}
 \end{definition}
 \leanline{\lean{twistedChi}\sep \lean{bigCharExp}\sep \lean{bigChar}\sep \lean{carrierChar}\sep
 \m{\twistedChi{\vartheta}{j}} has weight~$0$ and tame part \m{\omega_D^{j}} times that of~$\vartheta$,
-\lean{twistedChihasWeight}\sep \m{\carrierChar{j}} has weight \m{\tau\mapsto m+\bigCharExp{j}-w_j(\tau)} and trivial tame
-part, \lean{carrierCharhasWeight}\sep the ideal of \m{\untwistedModulus{D}(c)} is generated by \m{\bar\pi_g^{c}},
+\lean{twistedChihasWeight}\sep \m{\carrierChar{j}} has weight \m{\tau\mapsto m(D)+\bigCharExp{j}-w_j(\tau)} and trivial tame
+part, \lean{carrierCharhasWeight}\sep the ideal of \m{\untwistedModulus{D}(c)} is generated by \m{\bar\pi_g(D)^{c}},
 \lean{idealuntwistedModulus}}
 
 \subsection*{Definitions: the line}
@@ -506,38 +507,38 @@ part, \lean{carrierCharhasWeight}\sep the ideal of \m{\untwistedModulus{D}(c)} i
 In Setting~\ref{set:data}, let $j$ be a lift index.
 \begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.3em,itemsep=2pt]
 \item A \kw{line choice}, an element of \m{\LineChoice{D}}, is a pair \m{i=(i_c,i_l)} of a class~$i_c$ of
-\m{\UU(I_{\FlatIndex{D}})} at the principal level modulo~\m{\bar\pi_g^{2}} and, for each infinite place~$\tau$, a family
-$i_l$ of \m{\mathsf{g}'(D)} lists of $2m$ indices in \m{\FlatIndex{D}}. For a line choice~$i$, \m{\shortRows{D}{i}} is
+\m{\UU(I_{\FlatIndex{D}})} at the principal level modulo~\m{\bar\pi_g(D)^{2}} and, for each infinite place~$\tau$, a family
+$i_l$ of \m{\mathsf{g}'(D)} lists of $2m(D)$ indices in \m{\FlatIndex{D}}. For a line choice~$i$, \m{\shortRows{D}{i}} is
 the transpose of a chosen invertible matrix over \m{E(D)} whose columns lie in the lattice of the
 class~$i_c$ and whose entries are small at every complex embedding (Input~3).
 \item A \kw{choice}, an element of \m{\MemberIndex{j}}, is a pair \m{i=(i_1,i_2)} of a \m{\CarrierIndex{D}\times\BigIndex{j}}
-matrix~$i_1$ over \m{\OEr/\bar\pi_g^{2}} and a line choice~$i_2$.
+matrix~$i_1$ over \m{\OEr/\bar\pi_g(D)^{2}} and a line choice~$i_2$.
 \item For an infinite place~$\tau$, \m{\DetIx{j}{\tau}} is the index set with one element \m{(h,c)} for every
 \m{h<k(D)+j-1} and every \m{c<\kappa^{+}_\tau(h)}, and \m{\mathsf{g}'(D)} further elements.
 \item The \kw{line polynomial} is
-\[\linePoly{j}=\prod_\tau\det\bigl(y^{-}_\tau\bigr)^{|\DetIx{j}{\tau}|+|\BigIndex{j}|+m}\cdot\prod_\tau\ \prod_{h<k(D)+j-1}\det\bigl(y_{\tau,h}\bigr)^{\kappa^{+}_\tau(h)},\]
+\[\linePoly{j}=\prod_\tau\det\bigl(y^{-}_\tau\bigr)^{|\DetIx{j}{\tau}|+|\BigIndex{j}|+m(D)}\cdot\prod_\tau\ \prod_{h<k(D)+j-1}\det\bigl(y_{\tau,h}\bigr)^{\kappa^{+}_\tau(h)},\]
 where $y^{-}_\tau$ is the minor of the matrix of variables at~$\tau$ in the rows \m{\negIx{j}{\cdot}} and the negative
 columns, and $y_{\tau,h}$ the minor in the rows \m{\posRowIndex{j}{h}{\cdot}} and the positive columns.
 \item For a line choice~$i$, a matrix~$Y$ over \m{E(D)}, by default \m{Y=\shortRows{D}{i}}, an infinite
 place~$\tau$ and \m{l\in\DetIx{j}{\tau}}, \m{\detRows{j}{i}{Y}{\tau}_l} is the complex matrix with rows
-\m{\{1,\dots,2m\}} and columns \m{\{1,\dots,k(D)+j-1\}\sqcup\LPlusIndex{j}} that is, for \m{l=(h,c)}, the transposed
+\m{\{1,\dots,2m(D)\}} and columns \m{\{1,\dots,k(D)+j-1\}\sqcup\LPlusIndex{j}} that is, for \m{l=(h,c)}, the transposed
 inclusion matrix whose row~$a$ is the basis vector \m{h+a} of the first block if \m{h+a<k(D)+j-1} and the vector~$a$
-of the block of \m{3m-j} indices otherwise, and, for the other~$l$, the rows \m{i_l(\tau,l)} of \m{\tau(Y)}, placed
+of the block of \m{3m(D)-j} indices otherwise, and, for the other~$l$, the rows \m{i_l(\tau,l)} of \m{\tau(Y)}, placed
 in the block \m{\FlatIndex{D}}.
 \item The \kw{line coordinates} \m{\linePolyCoords{j}{i}{Y}} are the coordinates in the first columns, in the
 weight~$\kappa^{+}$, of the product of stacked determinants of the matrices \m{\detRows{j}{i}{Y}{\tau}_l} along
 \m{\posEquiv{j}} (the sister note on auxiliary pairs, the definition of stacked determinants): for each standard filling~$l$ of
 weight~$\kappa^{+}$ with rows \m{\BigIndex{j}}, a polynomial in variables indexed by \m{\LPlusIndex{j}}.
-\item For a tame character~$\vartheta$, a matrix~$u$ over \m{\OEr/\bar\pi_g^{2}} and a
+\item For a tame character~$\vartheta$, a matrix~$u$ over \m{\OEr/\bar\pi_g(D)^{2}} and a
 \m{\BigIndex{j}\times\LPlusIndex{j}} matrix~$z$ over \m{\OEr/\mathfrak{m}_D(\vartheta,2)},
-\m{\lPlusDatum{\vartheta}{j}{u}{z}} is the sum, over the invertible \m{3m\times3m} matrices~$g$ over
-\m{\OEr/\bar\pi_g^{2}}, of \m{\psi'(\operatorname{tr}(z'gu))} if the columns of~$z$ outside the last $3m$ are the
-standard inclusion, and $0$ otherwise; here $z'$ consists of the last $3m$ columns of~$z$, reduced by
-\m{\forgetTwist{\vartheta}{\cdot}}, and $\psi'$ is the additive character of the Weil data on \m{\OEr/\bar\pi_g^{2}}.
+\m{\lPlusDatum{\vartheta}{j}{u}{z}} is the sum, over the invertible \m{3m(D)\times3m(D)} matrices~$g$ over
+\m{\OEr/\bar\pi_g(D)^{2}}, of \m{\psi'(\operatorname{tr}(z'gu))} if the columns of~$z$ outside the last $3m(D)$ are the
+standard inclusion, and $0$ otherwise; here $z'$ consists of the last $3m(D)$ columns of~$z$, reduced by
+\m{\forgetTwist{\vartheta}{\cdot}}, and $\psi'$ is the additive character of the Weil data on \m{\OEr/\bar\pi_g(D)^{2}}.
 \item For a tame character~$\vartheta$, a choice \m{i\in\MemberIndex{j}}, \m{h\in\UU(I_{\BigIndex{j}})(\AAA_f)} and a
 standard filling~$l$, the \kw{line multiplier} is
 \begin{align*}
-\lineMultiplier{\vartheta}{j}{i}{h}{l}&=\tk{I_j^{-}}{I_{\BigIndex{j}}}{\upsilon^{j}}{\beta}{\mathfrak{m}}{\mathbf{1}_{I}}{1}(1,h)\cdot\clsum{c}{\KK{3m}}\cXi{m}{\twistedChi{\vartheta}{j}}{c}\cdot\Theta^{+}_{l}(c,h),\\
+\lineMultiplier{\vartheta}{j}{i}{h}{l}&=\tk{I_j^{-}}{I_{\BigIndex{j}}}{\upsilon^{j}}{\beta}{\mathfrak{m}}{\mathbf{1}_{I}}{1}(1,h)\cdot\clsum{c}{\KK{3m(D)}}\cXi{m(D)}{\twistedChi{\vartheta}{j}}{c}\cdot\Theta^{+}_{l}(c,h),\\
 \Theta^{+}_{l}(c,h)&=\tk{L^{+}}{I_{\BigIndex{j}}}{\beta}{\beta}{\mathfrak{m}}{\lPlusDatum{\vartheta}{j}{i_1}{\cdot}}{\linePolyCoords{j}{i_2}{Y}_l}\bigl((h_{i},c),h\bigr),
 \end{align*}
 where \m{\beta=\bigChar{\vartheta}{j}}, \m{\mathfrak{m}=\mathfrak{m}_D(\vartheta,2)}, \m{I_j^{-}} is the negative definite space of rank~$j$, \m{\mathbf{1}_I} the indicator of the inclusion
@@ -545,9 +546,9 @@ matrix, \m{L^{+}} the definite space with index set \m{\LPlusIndex{j}}, \m{Y=\sh
 point of~$L^{+}$ with component~$1$ on the first block, a representative~$h_i$ of the class of~$i_2$ on
 \m{I_{\FlatIndex{D}}} and $c$ on the carrier block.
 \item For a choice \m{i\in\MemberIndex{j}} and \m{g\in\UU(W_j(D))(\AAA)},
-\[\fNatural{j}{i}{g}=\int_{[\UU(S)]}\carrier{E(D)}{m}(x)\cdot\tk{S}{W'}{\upsilon^{m}}{\carrierChar{j}}{\bar\pi_g^{2}}{\psi'_{i_1}}{\linePoly{j}\cdot\Delta_{i_2}}\bigl(x,(g,1,h_{i})\bigr)\,dx,\]
-where $S$ is the space of signature \m{(2m,m)} with index set \m{\CarrierIndex{D}}, \m{W'} is the orthogonal sum of
-$W_j(D)$, of the padding \m{I_j^{-}\oplus I_{3m-j}} and of \m{I_{\FlatIndex{D}}}, \m{\psi'_{i_1}} is the function
+\[\begin{aligned}\fNatural{j}{i}{g}={}&\int_{[\UU(S)]}\carrier{E(D)}{m(D)}(x)\cdot\\&\tk{S}{W'}{\upsilon^{m(D)}}{\carrierChar{j}}{\bar\pi_g(D)^{2}}{\psi'_{i_1}}{\linePoly{j}\cdot\Delta_{i_2}}\bigl(x,(g,1,h_{i})\bigr)\,dx,\end{aligned}\]
+where $S$ is the space of signature \m{(2m(D),m(D))} with index set \m{\CarrierIndex{D}}, \m{W'} is the orthogonal sum of
+$W_j(D)$, of the padding \m{I_j^{-}\oplus I_{3m(D)-j}} and of \m{I_{\FlatIndex{D}}}, \m{\psi'_{i_1}} is the function
 \m{y\mapsto\psi'(\operatorname{tr}(y\,i_1))}, the line polynomial is read in the variables of the first two summands,
 and \m{\Delta_{i_2}} is the product of the determinants of the rows \m{i_l(\tau,l)} of \m{\tau(\shortRows{D}{i_2})} times
 the block of variables of the third summand.
@@ -559,9 +560,9 @@ the block of variables of the third summand.
 \begin{definition}[Hecke values and the theta function of a table]\label{d:hv}
 In Setting~\ref{set:data}:
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.3em,itemsep=2pt]
-\item For a sign~$s$, \m{\eSign{D}{s}} is $m$ if \m{s=+1} and \m{m/2} if \m{s=-1}; \m{\heckeCount{D}=7m/2+\lfloor k(D)/2\rfloor}.
+\item For a sign~$s$, \m{\eSign{D}{s}} is $m(D)$ if \m{s=+1} and \m{m(D)/2} if \m{s=-1}; $\heckeCount{D}=7m(D)/2+\lfloor k(D)/2\rfloor$.
 \item For a lift index~$j$, the three \kw{line pairs} \m{\linePair{j}{o}}, for $o$ either absent or a sign, are: for
-$o$ absent, the character \m{\mu^{0}_j\,\upsilon^{\,n_j}}, \m{n_j=j+\lfloor(t(D)-11m-1)/2\rfloor}, of weight
+$o$ absent, the character \m{\mu^{0}_j\,\upsilon^{\,n_j}}, \m{n_j=j+\lfloor(t(D)-11m(D)-1)/2\rfloor}, of weight
 \m{\tau\mapsto n_j-w_j(\tau)}, with the integer \m{\heckeCount{D}}; for a sign~$s$, the character
 \m{\upsilon^{-\eSign{D}{s}}\chi_D^{\,sj}}, of weight \m{-\eSign{D}{s}}, with the integer \m{\eSign{D}{s}}.
 \item For a lift index~$j$ and a twist~$\vartheta$, with \m{T_\vartheta} the set of the chosen primes and of the
@@ -571,7 +572,7 @@ the product over the three line pairs \m{(\nu_o,z_o)=\linePair{j}{o}}, with \m{s
 \m{s_o=+1} otherwise.
 \item For a lift index~$j$, a function~$\zeta$ from \m{\SmallClasses{D}} to coordinate vectors of
 weight~$\kappa^{-}$ with rows \m{\SmallIndex{D}} and \m{g\in\UU(W_j(D))(\AAA)},
-\[\tableTheta{j}{\zeta}{g}=\sum_{\mathfrak{c}\in\SmallClasses{D}}\overline{\tk{W_j(D)}{I_{\SmallIndex{D}}}{\mathbf{a}}{\upsilon^{m/2-j}}{\bar\pi_g^{2}}{\mathbf{1}_{I}}{\operatorname{pol}^{-}(\overline{\zeta(\mathfrak{c})})}(g,h_{\mathfrak{c}})},\]
+\[\tableTheta{j}{\zeta}{g}=\sum_{\mathfrak{c}\in\SmallClasses{D}}\overline{\tk{W_j(D)}{I_{\SmallIndex{D}}}{\mathbf{a}}{\upsilon^{m(D)/2-j}}{\bar\pi_g(D)^{2}}{\mathbf{1}_{I}}{\operatorname{pol}^{-}(\overline{\zeta(\mathfrak{c})})}(g,h_{\mathfrak{c}})},\]
 with \m{\mathbf{a}} the first character of \m{\untwistedAuxPair{j}}, \m{h_{\mathfrak{c}}} a representative of the class and
 the polynomial of the conjugate vector written in the negative letters.
 \end{enumerate}
@@ -624,7 +625,7 @@ them, and has conjugates of size at most \m{e^{x_1}} times bounds for the datum 
 \m{\mathbf{m}=(\mathbf{m}_\tau)} with \m{w_D(\tau)\le\mathbf{m}_\tau\le w_D(\tau)+x(D)^{42}} there is \m{\tm\in\CC},
 \m{\tm\ne0}, with conjugates at most \m{\exp(f(D)mb/k(D))}, such that for every prime~$\ell$ and every embedding
 \m{\varphi\colon\CC\to\CC_\ell} some Taylor coefficient of total orders \m{\mathbf{m}_\tau}, of an indicator datum of
-\m{(I_1,I_{12})} modulo~\m{\bar\pi_g}, in the Taylor series scaled by \m{\bar\pi_g} times the jet scale, times
+\m{(I_1,I_{12})} modulo~\m{\bar\pi_g(D)}, in the Taylor series scaled by \m{\bar\pi_g(D)} times the jet scale, times
 \m{\kappa_0^{12}\prod_\tau\mathbf{m}_\tau!/\tm}, has \m{|\varphi(\,\cdot\,)|_\ell\ge\ell^{-F_D(\ell)}}, with \m{F_D(\ell)} the
 forced part and \m{\kappa_0} the vacuum scale. (c) The conjugates of the normalised value of a flat pair at the trivial twist are at
 most \m{\exp(x(D)^{34})}. (d) For an $L$-value datum and a monomial of the jet degrees there is an integral
@@ -699,7 +700,7 @@ In Setting~\ref{set:data}, let $j$ be a lift index and $\tau$ an infinite place.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=2pt]
 \item \m{|\DetIx{j}{\tau}|+\bigCharExp{j}=w_j(\tau)}.
 \item \m{|\DetIx{j}{\tau}|=\sum_{h<|\BigIndex{j}|}\kappa^{+}_\tau(h)}, and
-\m{|\DetIx{j}{\tau}|\le b_1+b_2+\mathsf{g}(D)+m\,\mathsf{g}(D)}, with $b_1$, $b_2$ the auxiliary bounds of the data.
+$|\DetIx{j}{\tau}|\le b_1+b_2+\mathsf{g}(D)+m(D)\,\mathsf{g}(D)$, with $b_1$, $b_2$ the auxiliary bounds of the data.
 \item The maps \m{i\mapsto\negIx{j}{i}} and, for every~$h$, \m{i\mapsto\posRowIndex{j}{h}{i}} are injective, the sign
 \m{\padSigns{j}} is $-1$ on the values of the first and $+1$ on the values of the second.
 \item The integers
@@ -729,8 +730,8 @@ columns with polynomial coefficients.
 \m{\LPlusIndex{j}}, and let $y$ be the vector of the numbers \m{\varphi(\linePolyCoords{j}{i}{Y}_l(z))}. Then
 \m{\operatorname{pol}_{\kappa^{+}}(y)} is the image of \m{\Delta(j,i,Y)} under evaluation at~$z$ followed by~$\varphi$; and if
 \m{|\varphi(\tau(Y_{ab}))|\le g(D)^4} for all $\tau$, $a$, $b$ and \m{|\varphi(z_x)|\le g(D)^4} for all~$x$, then
-\m{\|y\|^2_{\kappa^{+}}\le\bigl(g(D)^{9}\bigr)^{31m\sum_\tau|\DetIx{j}{\tau}|}}.
-\item There are an integer \m{\mathsf{d}\ge0} with \m{\mathsf{d}\le31m\sum_\tau|\DetIx{j}{\tau}|} and an integer~$H$
+\m{\|y\|^2_{\kappa^{+}}\le\bigl(g(D)^{9}\bigr)^{31m(D)\sum_\tau|\DetIx{j}{\tau}|}}.
+\item There are an integer \m{\mathsf{d}\ge0} with \m{\mathsf{d}\le31m(D)\sum_\tau|\DetIx{j}{\tau}|} and an integer~$H$
 with \m{0<H\le(\mathsf{d}^{\mathsf{d}})^3} such that for every line choice~$i$, every~$Y$ and every standard
 filling~$l$ the polynomial \m{Q=H\cdot\linePolyCoords{j}{i}{Y}_l} is homogeneous of degree~$\mathsf{d}$ and has its
 coefficients in every subring
@@ -765,9 +766,9 @@ Moreover, for a tame character~$\vartheta$ and an integer \m{c'\ge0}, the intege
 modulus \m{\mathfrak{m}_D(\vartheta,c')}.
 \end{proposition}
 \begin{proof}[Proof\acct]
-The last assertion: \m{\bar\pi_g^{c'}} divides \m{g(D)^{c'}}, and the product of the norms of the primes of
+The last assertion: \m{\bar\pi_g(D)^{c'}} divides \m{g(D)^{c'}}, and the product of the norms of the primes of
 \m{Q(\vartheta)} lies in their product. For the rest, the line multiplier is a class sum of products of three theta
-kernels of definite pairs: the kernel inside \m{\cXi{m}{\twistedChi{\vartheta}{j}}{c}}, the constant of the negative
+kernels of definite pairs: the kernel inside \m{\cXi{m(D)}{\twistedChi{\vartheta}{j}}{c}}, the constant of the negative
 definite space~$I_j^{-}$, whose kernel is the conjugate of a kernel of~$I_j$ up to a number of absolute value~$1$,
 and the kernel of~$L^{+}$ with the line coordinates. Take $\mathsf{d}$ and~$H$ from Lemma~\ref{l:coords}\,(c) and the three
 constants of Input~2\,(a) for these pairs, with degrees $0$, $0$ and~$\mathsf{d}$; let $c$ be their product with $H$, with
@@ -890,22 +891,22 @@ gives the error.
 
 \subsection*{The carrier and the approximation by \m{F^{\natural}}}
 \begin{lemma}[the carrier is rapid, holomorphic and not zero]\label{l:carrier}
-Let $E$ be a CM field with a CM type and Weil data and \m{m\ge1} an integer.
+Let $E$ be a CM field with a CM type and Weil data and \m{m(D)\ge1} an integer.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=2pt]
-\item Let $m$ be even, and let $\mathfrak{m}$ be a modulus, $c$ a character and $\chi$ a character of
-\m{\OEr/\mathfrak{m}} with $c$ tame for \m{(\mathfrak{m},0,\chi)}. Then \m{\carrier{E}{m}} is rapidly decreasing and automorphic
-of every level, and there is an order~$o$, positive first for the signs of \m{I_{2m,m}}, for which
-\m{\carrier{E}{m}} is holomorphic of weight $0$ on the positive block and $3m$ on the negative block.
-\item \m{\carrier{E}{m}\ne0}.
+\item Let $m(D)$ be even, and let $\mathfrak{m}$ be a modulus, $c$ a character and $\chi$ a character of
+\m{\OEr/\mathfrak{m}} with $c$ tame for \m{(\mathfrak{m},0,\chi)}. Then \m{\carrier{E}{m(D)}} is rapidly decreasing and automorphic
+of every level, and there is an order~$o$, positive first for the signs of \m{I_{2m(D),m(D)}}, for which
+\m{\carrier{E}{m(D)}} is holomorphic of weight $0$ on the positive block and $3m(D)$ on the negative block.
+\item \m{\carrier{E}{m(D)}\ne0}.
 \end{enumerate}
 \end{lemma}
 \begin{proof}[Proof\acct]
 (a) By the carrier identity (Input~3) the carrier is a finite combination of theta kernels of the pair
-\m{(I_{2m,m},I_{3m})} with datum \m{\chi\circ\det}, which are rapidly decreasing (the datum is supported on invertible
+\m{(I_{2m(D),m(D)},I_{3m(D)})} with datum \m{\chi\circ\det}, which are rapidly decreasing (the datum is supported on invertible
 matrices), invariant under every level through the tame character, and holomorphic of the stated weight because
 the polynomial~$1$ is a holomorphic datum for a definite second space. (b) If the lift of the constant~$1$
 vanished, then by the adjunction between lift and descent the integral of the constant~$1$ against the descent of
-a suitable datum would vanish; for the polynomial \m{\prod_\tau\det(y^{-}_\tau)^{2m}} the archimedean matrix
+a suitable datum would vanish; for the polynomial \m{\prod_\tau\det(y^{-}_\tau)^{2m(D)}} the archimedean matrix
 coefficient is a product of holomorphic minors with non-zero value at~$1$, the datum is sharp, and the volume of
 the compact group is not zero.
 \end{proof}
@@ -926,33 +927,33 @@ the estimates: the lower bound for the first minimum of the lattice of homomorph
 constant~$\varepsilon$ and the inequality between \m{\varepsilon(5b(D))^{7\nu_D}} and \m{|K_0(1)|} are closed in the formal
 text by the inequalities between the scales and were not verified here.
 
-\emph{The main term.} The padded space \m{W_j(D)\oplus I_j^{-}\oplus I_{3m-j}} has $m$ negative signs
+\emph{The main term.} The padded space \m{W_j(D)\oplus I_j^{-}\oplus I_{3m(D)-j}} has $m(D)$ negative signs
 (Lemma~\ref{l:counts}\,(c)). By Lemma~\ref{l:carrier} the carrier is rapidly decreasing, holomorphic of weight
-\m{(0,3m)} and not zero; by the library's result on near maxima it has a point~$x$ with
-\m{|\carrier{E(D)}{m}|\le2|\carrier{E(D)}{m}(x)|} everywhere. The archimedean matrix coefficient
+\m{(0,3m(D))} and not zero; by the library's result on near maxima it has a point~$x$ with
+\m{|\carrier{E(D)}{m(D)}|\le2|\carrier{E(D)}{m(D)}(x)|} everywhere. The archimedean matrix coefficient
 \[C(u,y)=\ip{v}{\omega^{\infty}(u,y)v},\qquad v=v_{\linePoly{j}},\]
 of the Fock vector of the line polynomial is a product of
 holomorphic minors in each variable, with weights determined by the exponents of the line polynomial and
 Lemma~\ref{l:counts}\,(a). Put
-\[K_0(y)=\int\carrier{E(D)}{m}(x\,u)\,\operatorname{mh}_{w^{\circ}}(u)\,C(u,y)\,du,\]
-the integral over the archimedean group of signature \m{(2m,m)}, with \m{w^{\circ}} the weight
-\m{(-\mathsf{g}'(D),6m+1)} on the two blocks. It is bounded, by Lemma~\ref{l:mh} with \m{N=0}. At \m{y=1} the integrand is a
+\[K_0(y)=\int\carrier{E(D)}{m(D)}(x\,u)\,\operatorname{mh}_{w^{\circ}}(u)\,C(u,y)\,du,\]
+the integral over the archimedean group of signature \m{(2m(D),m(D))}, with \m{w^{\circ}} the weight
+\m{(-\mathsf{g}'(D),6m(D)+1)} on the two blocks. It is bounded, by Lemma~\ref{l:mh} with \m{N=0}. At \m{y=1} the integrand is a
 holomorphic function times the conjugate of a holomorphic minor of its weight, and the integral is its value at
-\m{u=1} times \m{\int|\operatorname{mh}|^2>0}: \m{K_0(1)} is a positive multiple of \m{\carrier{E(D)}{m}(x)C(1,1)\ne0}.
+\m{u=1} times \m{\int|\operatorname{mh}|^2>0}: \m{K_0(1)} is a positive multiple of \m{\carrier{E(D)}{m(D)}(x)C(1,1)\ne0}.
 
 \emph{The approximation.} Let $g$ be as in the statement. By Lemma~\ref{l:sparse}\,(a), the bound for the first
 minimum at~$x$ from the near maximum and the hypothesis on~$g$, the lattice of
 \m{\operatorname{Hom}} between the carrier space at~$xu$ and the padded space at \m{g(y,1)} has first minimum bounded below.
 Lemma~\ref{l:sparse}\,(c), for the pair of the carrier space and the padded space, the polynomial \m{\linePoly{j}} and
-\m{q=2\nu_D}, gives a function~$\Psi$ modulo~\m{\bar\pi_g^{2}} whose kernel differs from \m{C(u,y)} by at most
+\m{q=2\nu_D}, gives a function~$\Psi$ modulo~\m{\bar\pi_g(D)^{2}} whose kernel differs from \m{C(u,y)} by at most
 \m{\|u\|^{6\nu_D}\|y\|^{6\nu_D}} times a small constant. The reproducing formula (library), for the pair of the carrier
-space and \m{I_{\FlatIndex{D}}}, expresses the pairing of the rapidly decreasing form \m{\carrier{E(D)}{m}\operatorname{mh}_{w^{\circ}}}
+space and \m{I_{\FlatIndex{D}}}, expresses the pairing of the rapidly decreasing form \m{\carrier{E(D)}{m(D)}\operatorname{mh}_{w^{\circ}}}
 with theta kernels as a finite combination, with coefficients \m{c(i_2)}, of the kernels with the determinant
 polynomials of the short rows of the line choices~$i_2$. The product of~$\Psi$ with the indicator of an inclusion
 matrix is a finite combination of trace characters \m{\psi'_{i_1}}, with coefficients \m{f(i_1)} (finite Fourier
-analysis on \m{\OEr/\bar\pi_g^{2}}). With \m{c_a=c(i_2)f(i_1)} for \m{a=(i_1,i_2)}, the seesaw for the three summands
+analysis on \m{\OEr/\bar\pi_g(D)^{2}}). With \m{c_a=c(i_2)f(i_1)} for \m{a=(i_1,i_2)}, the seesaw for the three summands
 of~$W'$ identifies \m{\sum_ac_a\fNatural{j}{a}{g(y,1)}} with the integral of the carrier against the kernel of~$\Psi$;
-replacing this kernel by \m{C(u,y)} costs, by Lemma~\ref{l:mh} with \m{N=6\nu_D} and \m{|\carrier{E(D)}{m}|\le2|\carrier{E(D)}{m}(x)|}, at most
+replacing this kernel by \m{C(u,y)} costs, by Lemma~\ref{l:mh} with \m{N=6\nu_D} and \m{|\carrier{E(D)}{m(D)}|\le2|\carrier{E(D)}{m(D)}(x)|}, at most
 \m{\|y\|^{6\nu_D}\varepsilon}, with $\varepsilon$ a multiple of the small constant. The inequality between
 \m{\varepsilon(5b(D))^{7\nu_D}} and \m{|K_0(1)|} is one of the inequalities between the scales.
 \end{proof}
@@ -960,10 +961,10 @@ replacing this kernel by \m{C(u,y)} costs, by Lemma~\ref{l:mh} with \m{N=6\nu_D}
 
 \subsection*{Theorems C and D}
 \begin{proof}[Proof of Theorem C\acct]
-Fix~$j$. The padded space \m{W_j(D)\oplus I_j^{-}\oplus I_{3m-j}\oplus I_{\FlatIndex{D}}\oplus S}, regrouped by
+Fix~$j$. The padded space \m{W_j(D)\oplus I_j^{-}\oplus I_{3m(D)-j}\oplus I_{\FlatIndex{D}}\oplus S}, regrouped by
 \m{\regroupEquiv{j}}, has the block signs of a bijection built from \m{\negIx{j}{\cdot}} and the row indices
 (Lemma~\ref{l:counts}\,(c)), and for every twist~$\vartheta$ the characters satisfy
-\m{\bigChar{\vartheta}{j}\,\upsilon^{m}=\twistedChi{\vartheta}{j}\,\carrierChar{j}}, by the definitions. Two results of
+\m{\bigChar{\vartheta}{j}\,\upsilon^{m(D)}=\twistedChi{\vartheta}{j}\,\carrierChar{j}}, by the definitions. Two results of
 Input~3 give constants that do not depend on the twist. The explicit matching, for the pair of \m{W'\oplus S} and
 \m{L^{+}}-type blocks, with the bijection \m{\posEquiv{j}} and the index sets \m{\DetIx{j}{\tau}}, whose sizes are the
 required weights by Lemma~\ref{l:counts}\,(a), gives $C_1$ and, for the tame character
@@ -972,32 +973,32 @@ of $L$-values, and an identity between a class sum of kernels with the product o
 matrices \m{\detRows{j}{i_2}{Y}{\tau}} and an integral over \m{[\UU(S)]} of kernels with the matched polynomial; the matched
 polynomial is \m{\linePoly{j}} times the determinants of the short rows, as one sees by comparing the minors. The
 carrier identity gives $C_2$ and, for the tame character \m{\twistedChi{\vartheta}{j}} of weight~$0$, a number
-\m{c_2(\vartheta)} with \m{c_2(\vartheta)\clsum{c}{\KK{3m}}\cXi{m}{\twistedChi{\vartheta}{j}}{c}\cdot\theta(x,c)=\carrier{E(D)}{m}(x)}.
+\m{c_2(\vartheta)} with \m{c_2(\vartheta)\clsum{c}{\KK{3m(D)}}\cXi{m(D)}{\twistedChi{\vartheta}{j}}{c}\cdot\theta(x,c)=\carrier{E(D)}{m(D)}(x)}.
 Now apply the matching summed against a form on a square block (Input~3) with the function
-\m{\Xi=\cXi{m}{\twistedChi{\vartheta}{j}}{\cdot}}, the function \m{F=\carrier{E(D)}{m}}, the modulus
-\m{\mathfrak{n}=\bar\pi_g^{2}}, the datum \m{\psi'_{i_1}} and the polynomial of \m{\fNatural{j}{i}{\cdot}}: its right side is
+\m{\Xi=\cXi{m(D)}{\twistedChi{\vartheta}{j}}{\cdot}}, the function \m{F=\carrier{E(D)}{m(D)}}, the modulus
+\m{\mathfrak{n}=\bar\pi_g(D)^{2}}, the datum \m{\psi'_{i_1}} and the polynomial of \m{\fNatural{j}{i}{\cdot}}: its right side is
 \m{\fNatural{j}{i}{g}}, and its left side is a double class sum of kernels with the datum
-\m{\check\Psi_0(x'\mid x'')=\chi(\det x'')\sum_k\psi'_{i_1}((x''^{-1}x'\bmod\bar\pi_g^{2})k)}. By the passage from the
+\m{\check\Psi_0(x'\mid x'')=\chi(\det x'')\sum_k\psi'_{i_1}((x''^{-1}x'\bmod\bar\pi_g(D)^{2})k)}. By the passage from the
 stabiliser to the full level (Input~3), for the matrix~$w$ and the function \m{y\mapsto\sum_k\psi'_{i_1}(yk)}, which is
 invariant under the stabiliser of~$w$ because \m{uw=i_1}, the class sum at the full level is the class sum at the
 level of the stabiliser with the column datum. The seesaw for the three blocks of~$L^{+}$ and the expression of the
 product of determinants through its coordinates in the positive letters (unit \emph{Filling}) turn the inner sums
 into \m{\sum_l\lineMultiplier{\vartheta}{j}{i}{h}{l}} times the $l$-th basis polynomial, that is into the kernel with
 the polynomial of the line multiplier in the positive letters: the coset kernel sum. So the identity of the
-theorem holds with \m{c(\vartheta)=c_1(\vartheta)\,c_2(\vartheta)/|\GL_{3m}(\OEr/\bar\pi_g^{2})|}, by the formula of the
+theorem holds with \m{c(\vartheta)=c_1(\vartheta)\,c_2(\vartheta)/|\GL_{3m(D)}(\OEr/\bar\pi_g(D)^{2})|}, by the formula of the
 matching summed against a form on a square block, and \m{|c(\vartheta)|^2} is a constant divided by a product of products of $L$-values at the characters
-\m{(\twistedChi{\vartheta}{j}\carrierChar{j})^{-1}\upsilon^{\cdots}}, \m{\twistedChi{\vartheta}{j}^{-1}\upsilon^{m}} and
-\m{\twistedChi{\vartheta}{j}\upsilon^{m/2}}; unfolding the characters, these are the three factors of
+\m{(\twistedChi{\vartheta}{j}\carrierChar{j})^{-1}\upsilon^{\cdots}}, \m{\twistedChi{\vartheta}{j}^{-1}\upsilon^{m(D)}} and
+\m{\twistedChi{\vartheta}{j}\upsilon^{m(D)/2}}; unfolding the characters, these are the three factors of
 \m{\heckeValueProd{j}{\vartheta}}.
 \end{proof}
 
 \begin{lemma}[levels and holomorphy]\label{l:rapid}
 In Setting~\ref{set:data}, let $j$ be a lift index and \m{F\in\Mgood{j}}.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=2pt]
-\item For every integer~$a$ of \m{E(D)} divisible by~\m{\bar\pi_g}, $F$ is rapidly decreasing and invariant under the
+\item For every integer~$a$ of \m{E(D)} divisible by~\m{\bar\pi_g(D)}, $F$ is rapidly decreasing and invariant under the
 principal level modulo~$a$.
 \item For every choice \m{i\in\MemberIndex{j}}, the product \m{F\cdot\fNatural{j}{i}{\cdot}} is rapidly decreasing and
-invariant under the principal level modulo~\m{\bar\pi_g^{2}}, and \m{\fNatural{j}{i}{\cdot}} is holomorphic, for a fixed
+invariant under the principal level modulo~\m{\bar\pi_g(D)^{2}}, and \m{\fNatural{j}{i}{\cdot}} is holomorphic, for a fixed
 order that is positive first for the signs of~$W_j(D)$, of weight the difference of the weight of~$\bar F$ and the
 weight of the kernels of \m{\tableTheta{j}{\cdot}{\cdot}}.
 \end{enumerate}
@@ -1089,7 +1090,7 @@ the classes of the inverses of the orders of their stabilisers. That level is fr
 stabilisers are trivial and \m{\clU} is the number of classes.
 \item Let $\mathfrak{p}$ be a pair of rank one for a lift index~$j$, let $q$, $q_2$, $q_3$ be pairs flat for
 \m{\{1,\dots,2z_{\mathfrak{p}}-20\}}, \m{\{1,\dots,4\}} and \m{\{1,\dots,4\}}, $\vartheta$ a twist of~$D$ with $\ell$ prime to
-\m{N(Q(\vartheta))}, $x_0$ a \m{12\times1} matrix modulo~\m{\bar\pi_g}, $\alpha$ an exponent whose total orders are the jet
+\m{N(Q(\vartheta))}, $x_0$ a \m{12\times1} matrix modulo~\m{\bar\pi_g(D)}, $\alpha$ an exponent whose total orders are the jet
 degrees of the $L$-value datum~$X$ of~$\mathfrak{p}$ at~$\vartheta$, and $b$ a character whose product with the second characters
 of the data of $q_2$ at~$\vartheta$, of $q_3$ at~$1$ and of~$q$ at~$1$ is the second character of~$X$. Then there is a
 form \m{\Xi\in\FormVx{O_X}} that is a \kw{test form at~$\ell$}, integral at every embedding into~$\CC_\ell$ and tested
@@ -1097,7 +1098,7 @@ against the kernel of the descent for the label idempotent \m{\idem(X-1)}, with,
 \begin{align*}
 \ip{\Xi}{\text{kernel form of }X\text{ at }g}\cdot\clU^{3}\kappa_0^{2z_{\mathfrak{p}}-12}
 ={}&\frac{\prod_\tau d_\tau!}{\alpha!}\cdot\ialg{q}{1}\,\ialg{q_3}{1}\,\ialg{q_2}{\vartheta}\\
-&\cdot\tk{I_1}{I_{12}}{1}{b}{\bar\pi_g}{\mathbf{1}_{x_0}}{x^{\alpha}}(g,1),
+&\cdot\tk{I_1}{I_{12}}{1}{b}{\bar\pi_g(D)}{\mathbf{1}_{x_0}}{x^{\alpha}}(g,1),
 \end{align*}
 with \m{\clU} as in~(b) and $d_\tau$ the jet degrees.
 \end{enumerate}
@@ -1148,7 +1149,7 @@ at~$\ell$ for the $L$-value datum of~$\mathfrak{p}$ at~$\vartheta$ with
 \end{equation}
 In this claim the index fixes the twist and the embedding varies. Of the index the proof uses only that $\ell$ is
 prime to \m{N(Q(\vartheta))}, which is clause~(1) of fitness; Input~2\,(b) and Lemma~\ref{l:pigeon} hold for every
-embedding. Indeed, Input~2\,(b), for the modulus~\m{\bar\pi_g} and the embedding~$\varphi$, gives $\alpha$ and~$x_0$
+embedding. Indeed, Input~2\,(b), for the modulus~\m{\bar\pi_g(D)} and the embedding~$\varphi$, gives $\alpha$ and~$x_0$
 such that the Taylor coefficient \m{s(1)}, where \m{s(g)} is the kernel of \m{(I_1,I_{12})} with the indicator
 of~$x_0$ and the monomial~\m{x^{\alpha}} at~$g$, satisfies
 \[\ell^{-F_D(\ell)}\le\Bigl|\varphi\Bigl(\kappa_0^{12}\prod_\tau\mathbf{m}_\tau!\cdot s(1)/\tm\Bigr)\Bigr|_\ell .\]
@@ -1199,10 +1200,10 @@ normalised values; a height bound passes to a family whose $\ell$-adic absolute 
 \leanline{\lean{heightLeinvratio}}
 
 \begin{corollary}[the product of Hecke values]\label{c:hv}
-In Setting~\ref{set:data}, let \m{\theta} be a family of $m$-fold twists of~$D$ that is fit for~$D$ and $j$ a lift
+In Setting~\ref{set:data}, let \m{\theta} be a family of $m(D)$-fold twists of~$D$ that is fit for~$D$ and $j$ a lift
 index. Then the family
 \[(\ell,\iota)\longmapsto\Bigl(\frac{\heckeValueProd{j}{\theta_{\ell,\iota}^{\,j}}}{\heckeValueProd{j}{1}}\Bigr)^{-1}\]
-has height at most \m{10\,m\,x(D)^{999}+k(D)\,(6B_0(D)-\mathsf{U}(D))}.
+has height at most \m{10\,m(D)\,x(D)^{999}+k(D)\,(6B_0(D)-\mathsf{U}(D))}.
 \end{corollary}
 \begin{proof}
 Let $\vartheta$ be a twist. By its definition \m{\heckeValueProd{j}{\vartheta}} is the product, over the three line
@@ -1213,12 +1214,12 @@ product of the ratios
 \[\rat{(\nu_o,z)}{\vartheta}{s_o},\qquad1\le z\le z_o,\]
 over the three line pairs. The sign of each ratio is the sign~$s_o$ of its line pair: the line pair of the
 sign~$-1$ contributes the ratios \m{\rat{(\nu_o,z)}{\vartheta}{-1}}, and not those for the sign~$1$. For the first
-line pair, where \m{s_o=1}, and \m{7m/2<z\le\heckeCount{D}}, the pairs \m{(\nu_o,z)} are of rank one for~$j$, and
-there are \m{\lfloor k(D)/2\rfloor} of them. All the other pairs are ramified, and there are \m{7m/2+m+m/2=5m} of
+line pair, where \m{s_o=1}, and \m{7m(D)/2<z\le\heckeCount{D}}, the pairs \m{(\nu_o,z)} are of rank one for~$j$, and
+there are \m{\lfloor k(D)/2\rfloor} of them. All the other pairs are ramified, and there are \m{7m(D)/2+m(D)+m(D)/2=5m(D)} of
 them. Now take \m{\vartheta=\theta_{\ell,\iota}^{\,j}}. Theorem~B for the first, clause~(3) of fitness with the
 sign~$s_o$ for the others, the rules for products and squares of heights, and the rule for powers of
 \m{N(Q(\vartheta))} (unit \emph{Heights}) give the bound
-\m{2\,\bigl(\lfloor k(D)/2\rfloor\,(6B_0(D)-\mathsf{U}(D))+5m\,x(D)^{999}\bigr)}, and \m{2\lfloor k(D)/2\rfloor=k(D)} because
+\m{2\,\bigl(\lfloor k(D)/2\rfloor\,(6B_0(D)-\mathsf{U}(D))+5m(D)\,x(D)^{999}\bigr)}, and \m{2\lfloor k(D)/2\rfloor=k(D)} because
 \m{k(D)} is even.
 \end{proof}
 \leanline{\lean{heightLeinvheckeValueProd}}
@@ -1270,10 +1271,10 @@ Then for every \m{\sigma\in\AutC}:
 \end{proposition}
 \begin{proof}[Proof \textup{(}\textup{(a)}: an account of the formal proof; \textup{(b)}: complete\textup{)}]
 (a) Move the class representatives of \m{\SmallClasses{D}} by rational points~\m{\delta_{\mathfrak{c}}} to points integral
-above~$\ell$ (library). For an index \m{a=(i,\mathfrak{c})} and a coordinate~$\mathbf{e}$ let \m{f_{a,\mathbf{e}}} be the table that is zero
-outside~$a$ and whose entry at~$a$ is the translate by~\m{\delta_{\mathfrak{c}}} of the vector dual to the coordinate~$\mathbf{e}$
-for the Fock pairing of the integral bases; then \m{\ip{f_{a,\mathbf{e}}}{\zeta}} is \m{\mathsf{h}_D(j)} times the conjugate of the
-coordinate~$\mathbf{e}$ of the translate of \m{\overline{\zeta_a}}. The linear forms \m{z\mapsto\ip{f_{a,\mathbf{e}}}{\operatorname{gl}^{*}z}} on~$L$
+above~$\ell$ (library). For an index \m{a=(i,\mathfrak{c})} and a coordinate~$\mathbf{O}$ let \m{f_{a,\mathbf{O}}} be the table that is zero
+outside~$a$ and whose entry at~$a$ is the translate by~\m{\delta_{\mathfrak{c}}} of the vector dual to the coordinate~$\mathbf{O}$
+for the Fock pairing of the integral bases; then \m{\ip{f_{a,\mathbf{O}}}{\zeta}} is \m{\mathsf{h}_D(j)} times the conjugate of the
+coordinate~$\mathbf{O}$ of the translate of \m{\overline{\zeta_a}}. The linear forms \m{z\mapsto\ip{f_{a,\mathbf{O}}}{\operatorname{gl}^{*}z}} on~$L$
 have no common zero, because \m{\operatorname{gl}^{*}} is injective on~$L$. By the extension of Auerbach's lemma (library), for the absolute
 value \m{|\iota(\,\cdot\,)|_\ell}, some \m{\dim L} of them, with indices \m{c_1,c_2,\dots}, are the coordinates of a
 basis \m{(z_b)} of~$L$ on which all the forms have \m{|\iota(\,\cdot\,)|_\ell\le1}. In this basis the matrix of the
@@ -1337,7 +1338,7 @@ is one of the inequalities between the scales.
 
 \sect{Where the results are used}{s:used}
 Theorem~A is the second of the two inputs of Theorem~C of the handout named in the head of the argument; the unit
-\emph{Endgame} multiplies the $m$ families for \m{j=1,\dots,m}, adds their bounds, and combines the result with the
+\emph{Endgame} multiplies the $m(D)$ families for \m{j=1,\dots,m(D)}, adds their bounds, and combines the result with the
 factorisation of the volume of the chain (Theorem~A of the first note). Theorems C and~D and Proposition~\ref{p:lineint} are the inputs of the comparison forms in the sister
 note. Lemma~\ref{l:carrier} and the definitions of §\ref{s:setting} are used in this unit only.
 
@@ -1361,9 +1362,9 @@ notation made by the build, and the note writes them with the arguments that the
 confirmed by asking Lean.
 \item \emph{Constants that may vanish.} In Theorem~C the constant~$C$ is not shown to be non-zero; that the
 numbers \m{c(\vartheta)} are not zero is proved in the sister note from Theorem~D.
-\item \emph{Truncated and integer exponents.} \m{t(D)-9m-1-r(D)}, \m{2z_{\mathfrak{p}}-20} and \m{3m-j} are differences of natural
-numbers, truncated at zero in the formal text; \m{m/2} is an integer because $m$ is even; the exponent of
-\m{\upsilon} in \m{\tableTheta{j}{\zeta}{g}} is the integer \m{m/2-j}, and that in \m{\carrierChar{j}} is an integer that may be
+\item \emph{Truncated and integer exponents.} \m{t(D)-9m(D)-1-r(D)}, \m{2z_{\mathfrak{p}}-20} and \m{3m(D)-j} are differences of natural
+numbers, truncated at zero in the formal text; \m{m(D)/2} is an integer because $m(D)$ is even; the exponent of
+\m{\upsilon} in \m{\tableTheta{j}{\zeta}{g}} is the integer \m{m(D)/2-j}, and that in \m{\carrierChar{j}} is an integer that may be
 negative.
 \item \emph{Theorem~A.} The formal bound is the product of \m{\dim\operatorname{Row}(D)} and of
 $k(D)\cdot(\log b(D)\cdot B_0(D)-\mathsf{U}(D))$, with \m{\log b(D)} a field of the data. The family is indexed by the pairs of a prime and a field isomorphism from~$\CC$
@@ -1456,9 +1457,9 @@ ratio \m{\rat{\mathfrak{p}}{\vartheta}{s}}, whose sign~$s$ is~$1$ where the form
 \nt{$P=(N_0,d)$, $D$, $E(D)$, $\OEr$}{parameters; admissible data (Convention~0.1); its field; integers}
 \nt{$d$}{a prime, the second component of $P$ (Convention~0.1)}
 \nt{$K$}{the imaginary quadratic field $\mathbb{Q}(\sqrt{-d})$ (Convention~0.2); $K$ also a function in Proposition~\ref{p:iso}; $K$ also a subgroup in Lemma~\ref{l:pigeon}}
-\nt{$x(D)$, $x_1(D)$, $b(D)$, $m$, $k(D)$, $r(D)$, $t(D)$, $f(D)$, $g(D)$}{scales; number of lifts; ranks; step; number of
+\nt{$x(D)$, $x_1(D)$, $b(D)$, $m(D)$, $k(D)$, $r(D)$, $t(D)$, $f(D)$, $g(D)$}{scales; number of lifts; ranks; step; number of
 infinite places; second level}
-\nt{$\bar\pi_g$, $M_D$, $b_1$, $b_2$, $\mathsf{g}(D)$, $\mathsf{g}'(D)$}{the integer of norm \m{g(D)}; the chosen group order;
+\nt{$\bar\pi_g(D)$, $M_D$, $b_1$, $b_2$, $\mathsf{g}(D)$, $\mathsf{g}'(D)$}{the integer of norm \m{g(D)}; the chosen group order;
 auxiliary bounds; the gap and the reduced half gap}
 \nt{$w_D(\tau)$, $w_j(\tau)$, $\operatorname{Ask}_D(z,\tau)$, $F_D(\ell)$}{nominal weight; weight of the $j$-th lift; prime sum;
 forced part}
@@ -1472,12 +1473,13 @@ embeddings; primes}
 \nt{$Q(\vartheta)$, $N(Q(\vartheta))$, $\mathfrak{m}_D(\vartheta,c)$, $\theta$}{the primes of a twist and their norm; a modulus; a fit family}
 \nt{$\beta_\ell$, $\beta$, $\mathcal{Z}$, $r_0$, $\operatorname{pr}_{\mathcal{Z}}$, $\operatorname{pr}$}{denominator exponents; a
 subspace; a rank; orthogonal projections}
-\nt{$e_0(D)$, $\idem(\mathbf{c})$, $\mathbf{c}$, $\idem(X-1)$, $e$}{the good idempotent; the idempotent of a tuple of
+\nt{$e_0(D)$, $\idem(\mathbf{c})$, $\idem(X-1)$, $e$}{the good idempotent; the idempotent of a tuple of
 labels; the label idempotent; an idempotent}
+\nt{$\mathbf{c}$}{a tuple of labels}
 \nt{$W_j(D)$, $\Mgood{j}$, $O_D(\vartheta,j)$, $\alift_D(\vartheta,j)$, $u_\vartheta$, $\lvol{\vartheta}{j}$}{objects of the first
 note}
 \nt{$\ix r,\ix n,\ix a,\ix L,\ix N$, $\ix n'$}{finite index sets}
-\nt{$\UU(S)(\AAA)$, $\AAA$, $\AAA_f$, $G_\infty(s)$, $\KK{3m}$, $\clsum{h}{\Gamma}$, $\Gamma$}{groups; adeles; levels; class sums}
+\nt{$\UU(S)(\AAA)$, $\AAA$, $\AAA_f$, $G_\infty(s)$, $\KK{3m(D)}$, $\clsum{h}{\Gamma}$, $\Gamma$}{groups; adeles; levels; class sums}
 \nt{$\tk{S}{T}{\alpha}{\beta}{\mathfrak{m}}{\Psi}{P}(g,h)$, $\LP{T}{\nu}{d}$, $L^{T}(z,\nu)$, $T_\vartheta$}{theta kernel;
 product of $L$-values; partial $L$-function of the base change, without the Euler factors at~$T$ and at the
 conjugate places; the chosen primes and those of \m{Q(\vartheta)}}
@@ -1485,15 +1487,15 @@ conjugate places; the chosen primes and those of \m{Q(\vartheta)}}
 of coordinate vectors}
 \nt{$\FormVx{O}$, $\gau{\iota}{\kappa}{\epsilon}{g}{\xi}$, $\nsq{\phi}{\sigma}$, $\cks{O}{b}{w}{e}{y}(g)$}{forms; gauge; norm
 at~$\sigma$; coset kernel sum}
-\nt{$\carrier{E}{m}$, $\cXi{m}{c}{h}$}{the carrier; its class sum}
+\nt{$\carrier{E}{m(D)}$, $\cXi{m(D)}{c}{h}$}{the carrier; its class sum}
 \nt{$\mathfrak{p}$, $q$, $q_1$, $q_2$, $q_3$ (pairs), $\nu_{\mathfrak{p}}$, $c_{\mathfrak{p}}$, $z_{\mathfrak{p}}$, $\psi_{\mathfrak{p}}$}{pairs and their components; $q$ also an integer in Lemmas~\ref{l:counts} and~\ref{l:sparse} and Proposition~\ref{p:approx}}
 \nt{$\rat{\mathfrak{p}}{\vartheta}{s}$, $\triv{\mathfrak{p}}{\vartheta}$, $\ialg{\mathfrak{p}}{\vartheta}$, $\delta_q$, $X$, $O_X$}{ratio of the
 pair~$\mathfrak{p}$ for the tame character~$\vartheta$ and the sign~$s$; trivial lift; normalised value; denominator bound; an
 $L$-value datum and its pair}
 \nt{$s$}{in this note also a sign, in $\rat{\mathfrak{p}}{\vartheta}{s}$, and a sign vector on $\ix n$ in Setting~\ref{set:iso}}
 \nt{$\untwistedModulus{D}$, $\forgetTwist{\vartheta}{x}$, $\untwistedAuxPair{j}$}{Definition~\ref{d:index}\,(1)}
-\nt{$\CarrierIndex{D}$, $\FlatIndex{D}$, $\SmallIndex{D}$, $\SmallClasses{D}$, $\mathfrak{c}$,
-$h_{\mathfrak{c}}$}{index sets; classes and representatives}
+\nt{$\CarrierIndex{D}$, $\FlatIndex{D}$, $\SmallIndex{D}$, $\SmallClasses{D}$}{index sets}
+\nt{$\mathfrak{c}$, $h_{\mathfrak{c}}$}{a class; its representative}
 \nt{$\PadIndex{j}$, $\BigIndex{j}$, $\LPlusIndex{j}$, $\padSigns{j}$}{index sets of the $j$-th lift; signs}
 \nt{$\basisVec{D}{i}$, $\negIx{j}{i}$, $\posRowIndex{j}{h}{i}$, $\regroupEquiv{j}$, $\posEquiv{j}$}{indices and
 bijections}
@@ -1518,7 +1520,8 @@ Setting~\ref{set:iso}}
 \nt{$K_0$, $C$, $\varepsilon$, $C(u,y)$, $w^{\circ}$, $c_a$, $\Psi$, $c_N$, $\mathbf{j}$}{objects of Propositions \ref{p:iso} and~\ref{p:approx} and Lemma~\ref{l:sparse}}
 \nt{$x$}{in this note also a point, a vector or an element of \m{\OEr/\mathfrak{m}_D(\vartheta,2)}, never the scale $x(D)$ (Convention~0.3)}
 \nt{$\mu$}{in Lemma~\ref{l:sparse} also a positive real number (not the exponent of the data)}
-\nt{$G$, $V$, $\clU$, $s(g)$, $\mathbf{m}$, $\mathbf{m}_\tau$, $\tm$, $\alpha$, $x_0$, $\kappa_0$, $d_\tau$, $\Xi$, $\Xi'$,
+\nt{$\mathbf{m}$, $\tm$}{the family $\mathbf{m}=(\mathbf{m}_\tau)$ of orders of an indicator jet; the number $\tm$ of its depth}
+\nt{$G$, $V$, $\clU$, $s(g)$, $\alpha$, $x_0$, $\kappa_0$, $d_\tau$, $\Xi$, $\Xi'$,
 $y'$}{objects of the proof of Theorem~B}
 \nt{$\Delta(\vartheta)$, $L_\vartheta$, $n_0$, $T$, $U$, $u$}{objects of the proof of Theorem~A; spaces and maps}
 \nt{$H$}{a witness of a height, in the proofs of Theorems~A and~B and in Lemma~\ref{l:flat}; $H$ also an integer, the hook number, in Lemma~\ref{l:coords}}
@@ -1529,10 +1532,11 @@ an embedding; the automorphism \m{\mathrm{conj}\circ\sigma\circ\mathrm{conj}}}
 \nt{$N$}{in Lemmas~\ref{l:mh} and~\ref{l:sparse} also an integer (not the level $N(D)$)}
 \nt{$t$, $\mathsf{d}$}{a matrix in Lemma~\ref{l:sparse}; a degree}
 \nt{$O$}{an auxiliary pair (Convention~0.7)}
-\nt{$c(\vartheta)$, $c_1$, $c_2$, $C_1$, $C_2$, $u$, $\phi$, $\check\Psi_0$, $\mathfrak{n}$}{objects of
+\nt{$c(\vartheta)$, $c_1$, $c_2$, $C_1$, $C_2$, $u$, $\phi$, $\check\Psi_0$}{objects of
 Theorem~C}
-\nt{$F$, $g_0$, $y$, $z$, $a$, $\mathbf{e}$, $l$, $h$, $c$, $c'$, $v$, $Y$, $Q$, 
-$\Lambda$, $\mathcal{N}$, $m'$, $\delta_{\mathfrak{c}}$, $f_{a,\mathbf{e}}$, $z_b$, $\zeta^{\sigma}$, $\psi$, $\chi$, $\epsilon$}{further
+\nt{$\mathfrak{m}$, $\mathfrak{n}$}{a modulus, moduli}
+\nt{$F$, $g_0$, $y$, $z$, $a$, $\mathbf{O}$, $l$, $h$, $c$, $c'$, $v$, $Y$, $Q$, 
+$\Lambda$, $\mathcal{N}$, $m'$, $\delta_{\mathfrak{c}}$, $f_{a,\mathbf{O}}$, $z_b$, $\zeta^{\sigma}$, $\psi$, $\chi$, $\epsilon$}{further
 forms, points, indices, vectors, constants}
 \nt{$L$}{in ``$L$-value'' and ``$L$-function''; also a subspace}
 \nt{$\mathbb{Q}$, $\mathbb{Q}_\ell$}{the rationals; the $\ell$-adic numbers}

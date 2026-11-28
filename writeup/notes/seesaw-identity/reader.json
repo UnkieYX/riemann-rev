@@ -5,13 +5,13 @@
  "unit": "141",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "seesaw-identity.pdf",
- "pdf_sha256": "546ed497c9d3b27641ae3ef28afacbde7181fa6143b56ea4aa448c24e5bddd94",
+ "pdf_sha256": "17cb8f55e22b4ae5d13b91db4d90e93def7b597371a5d9bc43261774dee21a0c",
  "pages": 40,
  "items": [
   {
    "item": "t:A",
    "title": "Theorem A",
-   "page": 2,
+   "page": 3,
    "dest": "section*.1",
    "declarations": [
     "seesaw"
@@ -1656,7 +1656,7 @@
    "in_unit": true,
    "item": "t:A",
    "where": "Theorem A",
-   "page": 2
+   "page": 3
   },
   {
    "key": "hasNearLineszero",

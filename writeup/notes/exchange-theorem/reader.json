@@ -5,13 +5,13 @@
  "unit": "147",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "exchange-theorem.pdf",
- "pdf_sha256": "b4ea5e71c3c4c3d4ffba1d0cf60f1027e10038bc78b35a842bf3355ccb696f3e",
+ "pdf_sha256": "72ac172397f8049c3710f2771e9a8f0cf158317fbdd42eb35e3bbd68ad02cc0f",
  "pages": 33,
  "items": [
   {
    "item": "t:1",
    "title": "Theorem 1",
-   "page": 2,
+   "page": 3,
    "dest": "section*.1",
    "declarations": [
     "exchangetheorem"
@@ -20,7 +20,7 @@
   {
    "item": "t:2",
    "title": "Theorem 2",
-   "page": 3,
+   "page": 4,
    "dest": "section*.2",
    "declarations": [
     "onesquare"
@@ -29,7 +29,7 @@
   {
    "item": "t:3",
    "title": "Theorem 3",
-   "page": 3,
+   "page": 4,
    "dest": "section*.3",
    "declarations": [
     "existsisTriangle"
@@ -38,7 +38,7 @@
   {
    "item": "t:4",
    "title": "Theorem 4",
-   "page": 4,
+   "page": 5,
    "dest": "section*.4",
    "declarations": [
     "iotaAtLevelinjective"
@@ -47,7 +47,7 @@
   {
    "item": "t:5",
    "title": "Theorem 5",
-   "page": 4,
+   "page": 5,
    "dest": "section*.5",
    "declarations": [
     "intAlgParteqmulL"
@@ -56,7 +56,7 @@
   {
    "item": "t:6",
    "title": "Theorem 6",
-   "page": 4,
+   "page": 5,
    "dest": "section*.6",
    "declarations": [
     "isIntegralMeasureintAlgPart"
@@ -65,7 +65,7 @@
   {
    "item": "d:square",
    "title": "Definition 3.1",
-   "page": 8,
+   "page": 9,
    "dest": "theorem.3.1",
    "declarations": [
     "SquareLaw",
@@ -79,7 +79,7 @@
   {
    "item": "l:elem",
    "title": "Lemma 3.2",
-   "page": 8,
+   "page": 9,
    "dest": "theorem.3.2",
    "declarations": [
     "sumeqsumfromRows",
@@ -94,7 +94,7 @@
   {
    "item": "l:greq",
    "title": "Lemma 3.4",
-   "page": 9,
+   "page": 10,
    "dest": "theorem.3.4",
    "declarations": [
     "graphKernelequivariant",
@@ -104,7 +104,7 @@
   {
    "item": "l:next",
    "title": "Lemma 3.3",
-   "page": 9,
+   "page": 10,
    "dest": "theorem.3.3",
    "declarations": [
     "sumeqnextDatum"
@@ -113,7 +113,7 @@
   {
    "item": "l:pk",
    "title": "Lemma 3.5",
-   "page": 9,
+   "page": 10,
    "dest": "theorem.3.5",
    "declarations": [
     "existspartnerkernel"
@@ -122,7 +122,7 @@
   {
    "item": "l:fourier",
    "title": "Lemma 3.6",
-   "page": 10,
+   "page": 11,
    "dest": "theorem.3.6",
    "declarations": [
     "sumfouriereqnextDatum"
@@ -131,7 +131,7 @@
   {
    "item": "l:move",
    "title": "Lemma 4.2",
-   "page": 10,
+   "page": 11,
    "dest": "theorem.4.2",
    "declarations": [
     "thetaLargemove"
@@ -140,7 +140,7 @@
   {
    "item": "l:neg",
    "title": "Lemma 4.1",
-   "page": 10,
+   "page": 11,
    "dest": "theorem.4.1",
    "declarations": [
     "isFormnegiffandintegralneg"
@@ -149,7 +149,7 @@
   {
    "item": "l:planes",
    "title": "Lemma 4.3",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.3",
    "declarations": [
     "existsisBaseAdapted",
@@ -161,7 +161,7 @@
   {
    "item": "p:descent",
    "title": "Proposition 4.4",
-   "page": 11,
+   "page": 12,
    "dest": "theorem.4.4",
    "declarations": [
     "existsstdExchangeremovingplanes"
@@ -170,19 +170,10 @@
   {
    "item": "p:partners",
    "title": "Proposition 4.5",
-   "page": 12,
+   "page": 13,
    "dest": "theorem.4.5",
    "declarations": [
     "exchangeofpartners"
-   ]
-  },
-  {
-   "item": "p:equal",
-   "title": "Proposition 4.6",
-   "page": 13,
-   "dest": "theorem.4.6",
-   "declarations": [
-    "existsequalRankThetaRatiovalue"
    ]
   },
   {
@@ -194,6 +185,15 @@
     "integralintegralsumeq",
     "applyeqmulofformRepone",
     "existsintegrablekernelbound"
+   ]
+  },
+  {
+   "item": "p:equal",
+   "title": "Proposition 4.6",
+   "page": 14,
+   "dest": "theorem.4.6",
+   "declarations": [
+    "existsequalRankThetaRatiovalue"
    ]
   },
   {
@@ -209,7 +209,7 @@
   {
    "item": "l:chain",
    "title": "Lemma 6.2",
-   "page": 15,
+   "page": 16,
    "dest": "theorem.6.2",
    "declarations": [
     "weightedChaindescent",
@@ -220,7 +220,7 @@
   {
    "item": "d:cost",
    "title": "Definition 7.1",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.7.1",
    "declarations": [
     "CostsSquares"
@@ -229,7 +229,7 @@
   {
    "item": "l:cost",
    "title": "Lemma 7.2",
-   "page": 16,
+   "page": 17,
    "dest": "theorem.7.2",
    "declarations": [
     "mul",
@@ -243,7 +243,7 @@
   {
    "item": "d:ldata",
    "title": "Definition 8.1",
-   "page": 17,
+   "page": 18,
    "dest": "theorem.8.1",
    "declarations": [
     "chosenIndexEmb",
@@ -261,7 +261,7 @@
   {
    "item": "d:pairs",
    "title": "Definition 8.2",
-   "page": 17,
+   "page": 18,
    "dest": "theorem.8.2",
    "declarations": [
     "HasLiftRank",
@@ -278,7 +278,7 @@
   {
    "item": "d:intmeas",
    "title": "Definition 8.3",
-   "page": 18,
+   "page": 19,
    "dest": "theorem.8.3",
    "declarations": [
     "cardYle",
@@ -301,18 +301,6 @@
    ]
   },
   {
-   "item": "l:kform",
-   "title": "Lemma 8.6",
-   "page": 19,
-   "dest": "theorem.8.6",
-   "declarations": [
-    "kernelForminvariant",
-    "trivialLifteqstdClassSumtranslate",
-    "thetapairWeilfockDatum",
-    "kernelFormofjetDegeqzero"
-   ]
-  },
-  {
    "item": "l:params",
    "title": "Lemma 8.4",
    "page": 19,
@@ -323,9 +311,21 @@
    ]
   },
   {
+   "item": "l:kform",
+   "title": "Lemma 8.6",
+   "page": 20,
+   "dest": "theorem.8.6",
+   "declarations": [
+    "kernelForminvariant",
+    "trivialLifteqstdClassSumtranslate",
+    "thetapairWeilfockDatum",
+    "kernelFormofjetDegeqzero"
+   ]
+  },
+  {
    "item": "l:petersson",
    "title": "Lemma 8.5",
-   "page": 19,
+   "page": 20,
    "dest": "theorem.8.5",
    "declarations": [
     "innereqpetersson"
@@ -334,7 +334,7 @@
   {
    "item": "l:apply",
    "title": "Lemma 8.8",
-   "page": 20,
+   "page": 21,
    "dest": "theorem.8.8",
    "declarations": [
     "trivialLiftapply",
@@ -344,7 +344,7 @@
   {
    "item": "l:meas",
    "title": "Lemma 8.9",
-   "page": 20,
+   "page": 21,
    "dest": "theorem.8.9",
    "declarations": [
     "normsq",
@@ -355,7 +355,7 @@
   {
    "item": "l:poly",
    "title": "Lemma 8.7",
-   "page": 20,
+   "page": 21,
    "dest": "theorem.8.7",
    "declarations": [
     "toPolyeqrenameharmonicPoly",
@@ -366,7 +366,7 @@
   {
    "item": "l:ratio",
    "title": "Lemma 8.10",
-   "page": 21,
+   "page": 22,
    "dest": "theorem.8.10",
    "declarations": [
     "rationezeroandreal",
@@ -386,7 +386,7 @@
   {
    "item": "d:triforms",
    "title": "Definition 9.1",
-   "page": 23,
+   "page": 24,
    "dest": "theorem.9.1",
    "declarations": [
     "formNegEquiv",
@@ -407,9 +407,18 @@
    ]
   },
   {
+   "item": "l:chainnorm",
+   "title": "Lemma 9.3",
+   "page": 25,
+   "dest": "theorem.9.3",
+   "declarations": [
+    "inneriotaAtLevel"
+   ]
+  },
+  {
    "item": "d:crude",
    "title": "Definition 10.1",
-   "page": 25,
+   "page": 26,
    "dest": "theorem.10.1",
    "declarations": [
     "homX",
@@ -429,18 +438,9 @@
    ]
   },
   {
-   "item": "l:chainnorm",
-   "title": "Lemma 9.3",
-   "page": 25,
-   "dest": "theorem.9.3",
-   "declarations": [
-    "inneriotaAtLevel"
-   ]
-  },
-  {
    "item": "l:std",
    "title": "Lemma 10.2",
-   "page": 26,
+   "page": 27,
    "dest": "theorem.10.2",
    "declarations": [
     "isLiftWeightkappa",
@@ -579,7 +579,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "isHCParamY",
@@ -609,7 +609,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "cardfilterbasisNumber",
@@ -624,7 +624,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "varsigmastrictAnti",
@@ -639,7 +639,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "paramWltiff",
@@ -654,7 +654,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "cardnegsignsW",
@@ -669,7 +669,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "fitsParamsauxPair",
@@ -699,7 +699,7 @@
    "in_unit": true,
    "item": "l:petersson",
    "where": "Lemma 8.5",
-   "page": 19
+   "page": 20
   },
   {
    "key": "chosenIndexEmb",
@@ -714,7 +714,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "LValueData",
@@ -729,7 +729,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "auxPair",
@@ -744,7 +744,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "kernelValue",
@@ -759,7 +759,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "isLiftWeight",
@@ -774,7 +774,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "ahasWeight",
@@ -789,7 +789,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "bhasWeight",
@@ -804,7 +804,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "liftKernel",
@@ -819,7 +819,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "conjWeylRepeqone",
@@ -834,7 +834,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "kernelForm",
@@ -849,7 +849,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "chosenLevel",
@@ -864,7 +864,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "trivialLift",
@@ -879,7 +879,7 @@
    "in_unit": true,
    "item": "d:ldata",
    "where": "Definition 8.1",
-   "page": 17
+   "page": 18
   },
   {
    "key": "kernelForminvariant",
@@ -894,7 +894,7 @@
    "in_unit": true,
    "item": "l:kform",
    "where": "Lemma 8.6",
-   "page": 19
+   "page": 20
   },
   {
    "key": "trivialLifteqstdClassSumtranslate",
@@ -909,7 +909,7 @@
    "in_unit": true,
    "item": "l:kform",
    "where": "Lemma 8.6",
-   "page": 19
+   "page": 20
   },
   {
    "key": "toPolyeqrenameharmonicPoly",
@@ -924,7 +924,7 @@
    "in_unit": true,
    "item": "l:poly",
    "where": "Lemma 8.7",
-   "page": 20
+   "page": 21
   },
   {
    "key": "harmonicPolyeqschurCoeffPoly",
@@ -939,7 +939,7 @@
    "in_unit": true,
    "item": "l:poly",
    "where": "Lemma 8.7",
-   "page": 20
+   "page": 21
   },
   {
    "key": "thetapairWeilfockDatum",
@@ -954,7 +954,7 @@
    "in_unit": true,
    "item": "l:kform",
    "where": "Lemma 8.6",
-   "page": 19
+   "page": 20
   },
   {
    "key": "kernelFormofjetDegeqzero",
@@ -969,7 +969,7 @@
    "in_unit": true,
    "item": "l:kform",
    "where": "Lemma 8.6",
-   "page": 19
+   "page": 20
   },
   {
    "key": "thetaeqinnerkernelForm",
@@ -984,7 +984,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "innertrivialLift",
@@ -999,7 +999,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "hookNumbereqprodfactorial",
@@ -1014,7 +1014,7 @@
    "in_unit": true,
    "item": "l:poly",
    "where": "Lemma 8.7",
-   "page": 20
+   "page": 21
   },
   {
    "key": "HasLiftRank",
@@ -1029,7 +1029,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "IsFlat",
@@ -1044,7 +1044,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "denomBound",
@@ -1059,7 +1059,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "lValueData",
@@ -1074,7 +1074,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "trivialLifta",
@@ -1089,7 +1089,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "intAlgPart",
@@ -1104,7 +1104,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "stdLevelIndexlastResLeveleq",
@@ -1119,7 +1119,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "inneriotaAtLevel",
@@ -1149,7 +1149,7 @@
    "in_unit": true,
    "item": "t:4",
    "where": "Theorem 4",
-   "page": 4
+   "page": 5
   },
   {
    "key": "CostsSquares",
@@ -1164,7 +1164,7 @@
    "in_unit": true,
    "item": "d:cost",
    "where": "Definition 7.1",
-   "page": 16
+   "page": 17
   },
   {
    "key": "mul",
@@ -1179,7 +1179,7 @@
    "in_unit": true,
    "item": "l:cost",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "card",
@@ -1194,7 +1194,7 @@
    "in_unit": true,
    "item": "l:cost",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "ofnormsqeqmulcardzpow",
@@ -1209,7 +1209,7 @@
    "in_unit": true,
    "item": "l:cost",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "one",
@@ -1224,7 +1224,7 @@
    "in_unit": true,
    "item": "l:cost",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "isPrimitiveMulCharofisTameFor",
@@ -1239,7 +1239,7 @@
    "in_unit": true,
    "item": "l:cost",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "existsisTameForcostsSquaresone",
@@ -1254,7 +1254,7 @@
    "in_unit": true,
    "item": "l:cost",
    "where": "Lemma 7.2",
-   "page": 16
+   "page": 17
   },
   {
    "key": "isLiftWeightkappa",
@@ -1269,7 +1269,7 @@
    "in_unit": true,
    "item": "l:std",
    "where": "Lemma 10.2",
-   "page": 26
+   "page": 27
   },
   {
    "key": "homX",
@@ -1284,7 +1284,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "liftKernela",
@@ -1299,7 +1299,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "Translations",
@@ -1314,7 +1314,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "translateDatum",
@@ -1329,7 +1329,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "chainComb",
@@ -1344,7 +1344,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "B",
@@ -1359,7 +1359,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "spanpiGBar",
@@ -1374,7 +1374,7 @@
    "in_unit": true,
    "item": "l:std",
    "where": "Lemma 10.2",
-   "page": 26
+   "page": 27
   },
   {
    "key": "inducedPlace",
@@ -1389,7 +1389,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "IsMarked",
@@ -1404,7 +1404,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "IsFullMark",
@@ -1419,7 +1419,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "integralColumns",
@@ -1434,7 +1434,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "evenPlaces",
@@ -1449,7 +1449,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "markExponent",
@@ -1464,7 +1464,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "lowColumns",
@@ -1479,7 +1479,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "lowBoxes",
@@ -1494,7 +1494,7 @@
    "in_unit": true,
    "item": "d:crude",
    "where": "Definition 10.1",
-   "page": 25
+   "page": 26
   },
   {
    "key": "cardresRingle",
@@ -1509,7 +1509,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "smulvacuumDatummemstandardData",
@@ -1524,7 +1524,7 @@
    "in_unit": true,
    "item": "l:std",
    "where": "Lemma 10.2",
-   "page": 26
+   "page": 27
   },
   {
    "key": "isAdmissibleCombvacuumDatum",
@@ -1539,7 +1539,7 @@
    "in_unit": true,
    "item": "l:std",
    "where": "Lemma 10.2",
-   "page": 26
+   "page": 27
   },
   {
    "key": "existsisBaseAdapted",
@@ -1554,7 +1554,7 @@
    "in_unit": true,
    "item": "l:planes",
    "where": "Lemma 4.3",
-   "page": 11
+   "page": 12
   },
   {
    "key": "slicezerocongr",
@@ -1569,7 +1569,7 @@
    "in_unit": true,
    "item": "l:planes",
    "where": "Lemma 4.3",
-   "page": 11
+   "page": 12
   },
   {
    "key": "slicezerocomp",
@@ -1584,7 +1584,7 @@
    "in_unit": true,
    "item": "l:planes",
    "where": "Lemma 4.3",
-   "page": 11
+   "page": 12
   },
   {
    "key": "existsstdExchangeremovingplanes",
@@ -1599,7 +1599,7 @@
    "in_unit": true,
    "item": "p:descent",
    "where": "Proposition 4.4",
-   "page": 11
+   "page": 12
   },
   {
    "key": "exchangeofpartners",
@@ -1614,7 +1614,7 @@
    "in_unit": true,
    "item": "p:partners",
    "where": "Proposition 4.5",
-   "page": 12
+   "page": 13
   },
   {
    "key": "namevacElemofisEmpty",
@@ -1629,7 +1629,7 @@
    "in_unit": true,
    "item": "l:planes",
    "where": "Lemma 4.3",
-   "page": 11
+   "page": 12
   },
   {
    "key": "existsequalRankThetaRatiovalue",
@@ -1644,7 +1644,7 @@
    "in_unit": true,
    "item": "p:equal",
    "where": "Proposition 4.6",
-   "page": 13
+   "page": 14
   },
   {
    "key": "exchangetheorem",
@@ -1659,7 +1659,7 @@
    "in_unit": true,
    "item": "t:1",
    "where": "Theorem 1",
-   "page": 2
+   "page": 3
   },
   {
    "key": "integralintegralsumeq",
@@ -1719,7 +1719,7 @@
    "in_unit": true,
    "item": "t:2",
    "where": "Theorem 2",
-   "page": 3
+   "page": 4
   },
   {
    "key": "isFormnegiffandintegralneg",
@@ -1734,7 +1734,7 @@
    "in_unit": true,
    "item": "l:neg",
    "where": "Lemma 4.1",
-   "page": 10
+   "page": 11
   },
   {
    "key": "thetaLargemove",
@@ -1749,7 +1749,7 @@
    "in_unit": true,
    "item": "l:move",
    "where": "Lemma 4.2",
-   "page": 10
+   "page": 11
   },
   {
    "key": "SquareLaw",
@@ -1764,7 +1764,7 @@
    "in_unit": true,
    "item": "d:square",
    "where": "Definition 3.1",
-   "page": 8
+   "page": 9
   },
   {
    "key": "inclusionDatum",
@@ -1779,7 +1779,7 @@
    "in_unit": true,
    "item": "d:square",
    "where": "Definition 3.1",
-   "page": 8
+   "page": 9
   },
   {
    "key": "nextDatum",
@@ -1794,7 +1794,7 @@
    "in_unit": true,
    "item": "d:square",
    "where": "Definition 3.1",
-   "page": 8
+   "page": 9
   },
   {
    "key": "swapFirstTwo",
@@ -1809,7 +1809,7 @@
    "in_unit": true,
    "item": "d:square",
    "where": "Definition 3.1",
-   "page": 8
+   "page": 9
   },
   {
    "key": "sumeqsumfromRows",
@@ -1824,7 +1824,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "sumeqsumfromCols",
@@ -1839,7 +1839,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "injectiveglinvmulmul",
@@ -1854,7 +1854,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "inclMatrixinl",
@@ -1869,7 +1869,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "sumeqnextDatum",
@@ -1884,7 +1884,7 @@
    "in_unit": true,
    "item": "l:next",
    "where": "Lemma 3.3",
-   "page": 9
+   "page": 10
   },
   {
    "key": "blockInlGL",
@@ -1899,7 +1899,7 @@
    "in_unit": true,
    "item": "d:square",
    "where": "Definition 3.1",
-   "page": 8
+   "page": 9
   },
   {
    "key": "graphKernel",
@@ -1914,7 +1914,7 @@
    "in_unit": true,
    "item": "d:square",
    "where": "Definition 3.1",
-   "page": 8
+   "page": 9
   },
   {
    "key": "graphKernelinvLastRowsfirstCols",
@@ -1929,7 +1929,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "existseqofgraphKernelnezero",
@@ -1944,7 +1944,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "graphKernelequivariant",
@@ -1959,7 +1959,7 @@
    "in_unit": true,
    "item": "l:greq",
    "where": "Lemma 3.4",
-   "page": 9
+   "page": 10
   },
   {
    "key": "graphKernelmulright",
@@ -1974,7 +1974,7 @@
    "in_unit": true,
    "item": "l:elem",
    "where": "Lemma 3.2",
-   "page": 8
+   "page": 9
   },
   {
    "key": "sumgraphKernelmul",
@@ -1989,7 +1989,7 @@
    "in_unit": true,
    "item": "l:greq",
    "where": "Lemma 3.4",
-   "page": 9
+   "page": 10
   },
   {
    "key": "existspartnerkernel",
@@ -2004,7 +2004,7 @@
    "in_unit": true,
    "item": "l:pk",
    "where": "Lemma 3.5",
-   "page": 9
+   "page": 10
   },
   {
    "key": "sumfouriereqnextDatum",
@@ -2019,7 +2019,7 @@
    "in_unit": true,
    "item": "l:fourier",
    "where": "Lemma 3.6",
-   "page": 10
+   "page": 11
   },
   {
    "key": "formNegEquiv",
@@ -2034,7 +2034,7 @@
    "in_unit": true,
    "item": "d:triforms",
    "where": "Definition 9.1",
-   "page": 23
+   "page": 24
   },
   {
    "key": "existsadjointfirstarrow",
@@ -2064,7 +2064,7 @@
    "in_unit": true,
    "item": "d:triforms",
    "where": "Definition 9.1",
-   "page": 23
+   "page": 24
   },
   {
    "key": "triLift",
@@ -2079,7 +2079,7 @@
    "in_unit": true,
    "item": "d:triforms",
    "where": "Definition 9.1",
-   "page": 23
+   "page": 24
   },
   {
    "key": "triNegEquiv",
@@ -2094,7 +2094,7 @@
    "in_unit": true,
    "item": "d:triforms",
    "where": "Definition 9.1",
-   "page": 23
+   "page": 24
   },
   {
    "key": "triBase",
@@ -2109,7 +2109,7 @@
    "in_unit": true,
    "item": "d:triforms",
    "where": "Definition 9.1",
-   "page": 23
+   "page": 24
   },
   {
    "key": "triNegEquivformRep",
@@ -2124,7 +2124,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "hasSuminnertriLift",
@@ -2154,7 +2154,7 @@
    "in_unit": true,
    "item": "t:3",
    "where": "Theorem 3",
-   "page": 3
+   "page": 4
   },
   {
    "key": "IsIntegralMeasure",
@@ -2169,7 +2169,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "normsq",
@@ -2184,7 +2184,7 @@
    "in_unit": true,
    "item": "l:meas",
    "where": "Lemma 8.9",
-   "page": 20
+   "page": 21
   },
   {
    "key": "normapplyonele",
@@ -2199,7 +2199,7 @@
    "in_unit": true,
    "item": "l:meas",
    "where": "Lemma 8.9",
-   "page": 20
+   "page": 21
   },
   {
    "key": "pointDatum",
@@ -2214,7 +2214,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "pointKernel",
@@ -2229,7 +2229,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "trivialLiftapply",
@@ -2244,7 +2244,7 @@
    "in_unit": true,
    "item": "l:apply",
    "where": "Lemma 8.8",
-   "page": 20
+   "page": 21
   },
   {
    "key": "weylGaugepointKernelleone",
@@ -2259,7 +2259,7 @@
    "in_unit": true,
    "item": "l:apply",
    "where": "Lemma 8.8",
-   "page": 20
+   "page": 21
   },
   {
    "key": "isIntegralMeasureintAlgPart",
@@ -2274,7 +2274,7 @@
    "in_unit": true,
    "item": "t:6",
    "where": "Theorem 6",
-   "page": 4
+   "page": 5
   },
   {
    "key": "intAlgParteqmulL",
@@ -2289,7 +2289,7 @@
    "in_unit": true,
    "item": "t:5",
    "where": "Theorem 5",
-   "page": 4
+   "page": 5
   },
   {
    "key": "rationezeroandreal",
@@ -2304,7 +2304,7 @@
    "in_unit": true,
    "item": "l:ratio",
    "where": "Lemma 8.10",
-   "page": 21
+   "page": 22
   },
   {
    "key": "ratioeqintAlgPartdiv",
@@ -2319,7 +2319,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "intAlgPartnezero",
@@ -2334,7 +2334,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "trivialLiftnezero",
@@ -2349,7 +2349,7 @@
    "in_unit": true,
    "item": "d:intmeas",
    "where": "Definition 8.3",
-   "page": 18
+   "page": 19
   },
   {
    "key": "heightLeofeqzpowmul",
@@ -2364,7 +2364,7 @@
    "in_unit": true,
    "item": "l:meas",
    "where": "Lemma 8.9",
-   "page": 20
+   "page": 21
   },
   {
    "key": "lowerPoint",
@@ -2379,7 +2379,7 @@
    "in_unit": true,
    "item": "d:pairs",
    "where": "Definition 8.2",
-   "page": 17
+   "page": 18
   },
   {
    "key": "lValueProdeq",
@@ -2394,7 +2394,7 @@
    "in_unit": true,
    "item": "l:ratio",
    "where": "Lemma 8.10",
-   "page": 21
+   "page": 22
   },
   {
    "key": "IsTriangle",
@@ -2439,7 +2439,7 @@
    "in_unit": true,
    "item": "l:chain",
    "where": "Lemma 6.2",
-   "page": 15
+   "page": 16
   },
   {
    "key": "eqzeroofweightedChain",
@@ -2454,7 +2454,7 @@
    "in_unit": true,
    "item": "l:chain",
    "where": "Lemma 6.2",
-   "page": 15
+   "page": 16
   },
   {
    "key": "innerweightedChaineq",
@@ -2469,7 +2469,7 @@
    "in_unit": true,
    "item": "l:chain",
    "where": "Lemma 6.2",
-   "page": 15
+   "page": 16
   }
  ]
 }

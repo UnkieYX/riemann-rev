@@ -288,7 +288,7 @@
 \newcommand{\bm}{\mathbf{m}}
 \newcommand{\bn}{\mathbf{n}}
 \newcommand{\br}{\mathbf{r}}
-\newcommand{\bp}{\mathbf{p}}
+\newcommand{\bp}{\mathbf{s}}
 \newcommand{\bN}{\mathbf{N}}
 \newcommand{\bT}{\mathbf{T}}
 \newcommand{\sW}{\mathsf{W}}
@@ -296,7 +296,7 @@
 \newcommand{\sX}{\mathsf{X}}
 \newcommand{\sU}{\mathsf{U}}
 \newcommand{\sA}{\mathsf{A}}
-\newcommand{\sS}{\mathsf{S}}
+\newcommand{\sS}{\mathsf{N}}
 \newcommand{\sT}{\mathsf{T}}
 \newcommand{\sI}{\mathsf{I}}
 \newcommand{\sY}{\mathsf{Y}}
@@ -365,6 +365,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
+\input{pointers.tex}
 
 \textbf{Summary.} The exchange theorem (Theorem~1) says: for hermitian spaces $\sV$, $\sV'$ whose ranks add up to
 the rank of $\sW$, the theta integrals over $[\U(\sV)]$ and $[\U(\sV')]$ of data that are partners modulo a
@@ -372,7 +373,7 @@ modulus are proportional, and the square of the absolute value of the constant i
 of partial Hecke $L$-values. It is obtained from the identity at the top of a tower (first note of the unit) by
 removing hyperbolic planes. Applied to a square of spaces it shows that a theta lift followed by a descent is
 proportional to a descent followed by a lift (Theorem~2). The squares fit into a triangle of lifts and descents
-attached to the data (Theorem~3), from which the composite of the $m$ lifts is injective (Theorem~4). The norm of
+attached to the data (Theorem~3), from which the composite of the $m(D)$ lifts is injective (Theorem~4). The norm of
 the lift of the trivial character from $\U(1)$ is a Hecke $L$-value, interpolated by one integral measure
 (Theorems 5 and~6).
 
@@ -458,20 +459,20 @@ The number $\varkappa$ is the same for all $j$ and may be zero.}}
 \statement{arith}{\phantomsection\label{t:3}\textbf{Theorem 3} (the triangle of the data).\enspace \emph{Let $P$ be
 parameters, $D$ admissible data for $P$, and $o$ a flag (false or true) that names one of the two grids. Then
 there are descents $\mathsf{d}$, linear maps
-$\mathsf{d}_{\vartheta,j,n}\colon\TriForm{D}{o}{j}{n+1}\to\TriForm{D}{o}{j+1}{n}$ for all $m$-fold twists
+$\mathsf{d}_{\vartheta,j,n}\colon\TriForm{D}{o}{j}{n+1}\to\TriForm{D}{o}{j+1}{n}$ for all $m(D)$-fold twists
 $\vartheta$ of $D$ and natural numbers $j$, $n$, such that}
-\[\IsTriangle{m}{\mathrm{ord}_{D,o}}{\CostsSquares{D}{\cdot}{\cdot}}{\triLift{D}{o}{\cdot}{\cdot}{\cdot}{\cdot}}{\mathsf{d}}{j\mapsto\triNegEquiv{D}{o}{j}|_{\triBase{D}{o}}}{o=\mathrm{false}}\]
-\emph{holds: indexed by the $m$-fold twists $\vartheta$ of $D$, the spaces $\TriForm{D}{o}{j}{n}$ with the lifts
+\[\IsTriangle{m(D)}{\mathrm{ord}_{D,o}}{\CostsSquares{D}{\cdot}{\cdot}}{\triLift{D}{o}{\cdot}{\cdot}{\cdot}{\cdot}}{\mathsf{d}}{j\mapsto\triNegEquiv{D}{o}{j}|_{\triBase{D}{o}}}{o=\mathrm{false}}\]
+\emph{holds: indexed by the $m(D)$-fold twists $\vartheta$ of $D$, the spaces $\TriForm{D}{o}{j}{n}$ with the lifts
 $\triLift{D}{o}{\vartheta}{j}{n}{\cdot}$, the descents $\mathsf{d}$, the weights given by the triangle orders
 $\mathrm{ord}_{D,o}(\vartheta,n)$ of Definition~\ref{d:triforms}\,\textup{(f)}, the grading ``costs $n$ squares''
-on the complex functions of $m$-fold twists, and the embeddings of $\triBase{D}{o}$ form a triangle of size $m$ in
+on the complex functions of $m(D)$-fold twists, and the embeddings of $\triBase{D}{o}$ form a triangle of size $m(D)$ in
 the sense of Definition~\ref{d:tri}, whose additional condition is that the flag is false.}}
 \leanline{\lean{existsisTriangle}}
 
 \statement{arith}{\phantomsection\label{t:4}\textbf{Theorem 4} (the chain of lifts is injective).\enspace \emph{Let
-$P$ be parameters, $D$ admissible data for $P$ and $\vartheta$ an $m$-fold twist of $D$. Then the composite
-$\Theta^{\mathrm{lev}}_{D,\vartheta}$ of the $m$ theta lifts from $\U(\sY_0(D))$ to the definite group
-$\U(\sY_m(D))$ is injective on the forms of principal level on $\U(\sY_0(D))$.}}
+$P$ be parameters, $D$ admissible data for $P$ and $\vartheta$ an $m(D)$-fold twist of $D$. Then the composite
+$\Theta^{\mathrm{lev}}_{D,\vartheta}$ of the $m(D)$ theta lifts from $\U(\sY_0(D))$ to the definite group
+$\U(\sY_{m(D)}(D))$ is injective on the forms of principal level on $\U(\sY_0(D))$.}}
 \leanline{\lean{iotaAtLevelinjective}}
 
 \statement{arith}{\phantomsection\label{t:5}\textbf{Theorem 5} (the norm of the lift from $\U(1)$ is an
@@ -494,14 +495,14 @@ $\vartheta'\mapsto\intAlgPart{\pp,\bn}{\vartheta'}$ is an integral measure for $
 \sect{The setting}{s:setting}
 \begin{conventions}\phantomsection\label{c:conventions}
 The natural numbers are $0,1,2,\dots$. The letters of the handout keep their meaning: $P$ are parameters, $D$
-admissible data (Convention~0.1; its components are written with the argument~$D$, Convention~0.3), $m$ the number of lifts, $\vartheta$ a tame character or a twist of $D$, $\tau$ an infinite
+admissible data (Convention~0.1; its components are written with the argument~$D$, Convention~0.3), $m(D)$ the number of lifts, $\vartheta$ a tame character or a twist of $D$, $\tau$ an infinite
 place, $\sigma$ an automorphism of $\CC$, $\ell$ a prime, $\iota$ an isomorphism of $\CC$ with an algebraic closure
 of the $\ell$-adic numbers and $\iota$ a ring homomorphism from $\CC$ to the completion of that closure. Objects local
 to the theory of theta series are set in other alphabets, as in the first note: finite index sets are bold
 ($\ba$, $\bb$, $\bn$, $\bN$, $\bT$, $\bp$, $\br$, \dots) and $|\bn|$ is the number of elements; sans-serif letters
 are a commutative ring $\sR$, hermitian spaces, matrices, points of groups and linear maps; fraktur letters are
 real data, places, moduli ($\fm$), splittings, auxiliary pairs and $L$-value data; upright letters are constants.
-In this note $f$ is a datum, $\mathsf{j}$ is an invertible matrix in Lemma~\ref{l:fourier} and an isometry in the triangles,
+In this note $f$ is a datum, $\mathsf{j}$ is an invertible matrix in Lemma~\ref{l:fourier}, $\mathbf{I}$ is an isometry in the triangles,
 and $s$ is the complex variable of an $L$-function (Convention~0.6); the notation list gives the scope of each.
 The implicit arguments of the declarations of the unit are of the following kinds, and each statement introduces
 the ones it uses: a finite commutative ring; finite index sets, one of them empty or non-empty where a statement
@@ -544,18 +545,18 @@ is an \kw{edge}, and with a finite datum it gives an \kw{arrow}.
 \subhead{The data.} For parameters $P$ and admissible data $D$: $E(D)$ is the CM field, $\Sigma_D$ the set of the
 chosen places (above $g(D)$), $f(D)$ the number of infinite places. A \kw{tame character} $\vartheta$ of $D$ has a
 finite set $Q(\vartheta)$ of places, its modulus; $\Np Q(\vartheta)$ is the product of their norms; $\vartheta$
-is a \kw{twist} if its tame part is non-trivial at every place of $Q(\vartheta)$ and an \kw{$m$-fold twist} if
-this holds for its first $m$ powers. $\fm_D(\vartheta,e)$ is the modulus that is the product of the chosen places
+is a \kw{twist} if its tame part is non-trivial at every place of $Q(\vartheta)$ and an \kw{$m(D)$-fold twist} if
+this holds for its first $m(D)$ powers. $\fm_D(\vartheta,e)$ is the modulus that is the product of the chosen places
 to the power $e$ times $Q(\vartheta)$. A \kw{pair} $\pp$ of $D$ consists of a character $\omega_{\pp}$ of
 $\U(1)(\A)$ of weights $-\kappa_{\pp}(\tau)$, where the $\kappa_{\pp}(\tau)$ are natural numbers, whose tame part is
 trivial off the chosen places, and of a natural number $e_{\pp}$, the \kw{point}, with $1\le e_{\pp}\le t(D)$ and
 $e_{\pp}\le\kappa_{\pp}(\tau)\le4b(D)$ for every infinite place $\tau$ ($b(D)$ the third scale of the data). Families are
 indexed by the pairs $(\ell,\iota)$ of a prime $\ell$ and an isomorphism $\iota$ of $\CC$ with an algebraic
-closure of the $\ell$-adic numbers, all primes at once: a family $\theta=(\theta_{\ell,\iota})$ of $m$-fold twists
+closure of the $\ell$-adic numbers, all primes at once: a family $\theta=(\theta_{\ell,\iota})$ of $m(D)$-fold twists
 may be \kw{fit} (Chapter~VIII), and a family of complex numbers $(y_{\ell,\iota})$ may have \kw{height at most} a
 real number (Chapter~IV; the bound couples the primes, so the height of a family indexed by the $\iota$ of one
-prime is not defined). The spaces $\sY_{j}(D)$, $0\le j\le m$, are
-those of the chain of lifts, $\sY_m(D)$ being definite; the two \kw{grids} of spaces, named by a flag $o$, with
+prime is not defined). The spaces $\sY_{j}(D)$, $0\le j\le m(D)$, are
+those of the chain of lifts, $\sY_{m(D)}(D)$ being definite; the two \kw{grids} of spaces, named by a flag $o$, with
 their index sets, parameters, characters, harmonics and moduli, are defined in the third note.
 
 \statement{inksoft}{\textbf{Inputs.} The proofs below take the following for granted. Numbers are the units of the
@@ -982,26 +983,26 @@ $\varkappa$ that compares the two; it is not shown to be non-zero. Hence the con
 \begin{definition}[triangles and weighted chains]\label{d:tri}
 Let $\cI$ be an index set, $\cF_{j,n}$ ($j,n\ge0$) complex inner product spaces and $\cV$ a complex inner product
 space. The elements of $\cI$ are written $\vartheta$, because in the only application (Theorem~3) $\cI$ is the
-set of the $m$-fold twists of the data; in this definition and in Lemma~\ref{l:chain} $\cI$ is an arbitrary set.
-Let $m$ be a natural number; $\mathrm{w}$ a family of natural numbers $\mathrm{w}_\vartheta(n)$
+set of the $m(D)$-fold twists of the data; in this definition and in Lemma~\ref{l:chain} $\cI$ is an arbitrary set.
+Let $m(D)$ be a natural number; $\mathrm{w}$ a family of natural numbers $\mathrm{w}_\vartheta(n)$
 ($\vartheta\in\cI$), the \kw{weights}; $\cM$ a relation between natural numbers $n$ and families
 $\rc=(\rc_\vartheta)_{\vartheta\in\cI}$ of complex numbers, read ``$\rc$ has grade at most $n$''; $\mathsf{a}$ and
 $\mathsf{d}$ families of linear maps $\mathsf{a}_{\vartheta,j,n}\colon\cF_{j,n}\to\cF_{j,n+1}$ and
-$\mathsf{d}_{\vartheta,j,n}\colon\cF_{j,n+1}\to\cF_{j+1,n}$; $\mathsf{j}_{j}\colon\cV\to\cF_{j,0}$ linear isometries;
+$\mathsf{d}_{\vartheta,j,n}\colon\cF_{j,n+1}\to\cF_{j+1,n}$; $\mathbf{I}_{j}\colon\cV\to\cF_{j,0}$ linear isometries;
 and $\mathrm{G}$ a proposition.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item $\IsTriangle{m}{\mathrm{w}}{\cM}{\mathsf{a}}{\mathsf{d}}{\mathsf{j}}{\mathrm{G}}$ holds if: \textup{(1)} the
+\item $\IsTriangle{m(D)}{\mathrm{w}}{\cM}{\mathsf{a}}{\mathsf{d}}{\mathbf{I}}{\mathrm{G}}$ holds if: \textup{(1)} the
 constant family $1$ has grade at most $0$; \textup{(2)} if $\rc$ has grade at most $n$, $\rc'$ grade at most $n'$
-and $n+n'\le n''$, then $\rc\rc'$ has grade at most $n''$; \textup{(3)} for $j+(n+1)<m$ there is a family
+and $n+n'\le n''$, then $\rc\rc'$ has grade at most $n''$; \textup{(3)} for $j+(n+1)<m(D)$ there is a family
 $\mathrm{b}$ with
 $\mathrm{w}_\vartheta(n)\ip{y''}{\mathsf{a}_{\vartheta,j+1,n}\mathsf{d}_{\vartheta,j,n}y}=\overline{\mathrm{b}_{\vartheta}}^{\,-1}\mathrm{w}_\vartheta(n+2)\ip{y''}{\mathsf{d}_{\vartheta,j,n+1}\mathsf{a}_{\vartheta,j,n+1}y}$
 for all $\vartheta$, $y$, $y''$, and such that, if $\mathrm{G}$ holds, $\mathrm{b}$ has grade at most $1$ and there is
 a family $\mathrm{k}$ of grade at most $0$ such that for all $\vartheta$ and $y''$ some $y'$ satisfies
 $\ip{\mathsf{a}_{\vartheta,j,n+1}y}{y''}=\ip{y}{y'}$ for all $y$ and
 $\ip{\mathsf{d}_{\vartheta,j,n}y'}{y}=\mathrm{k}_{\vartheta}\ip{\mathsf{d}_{\vartheta,j,n+1}y''}{\mathsf{a}_{\vartheta,j+1,n}y}$
-for all $y$; \textup{(4)} for $j<m$, all $\vartheta$ and $y\in\cV$:
-$\ip{y''}{\mathsf{a}_{\vartheta,j,0}\mathsf{j}_{j}y}=\ip{\mathsf{d}_{\vartheta,j,0}y''}{\mathsf{j}_{j+1}y}$ for all $y''$, and
-$\mathsf{d}_{\vartheta,j,0}\mathsf{a}_{\vartheta,j,0}\mathsf{j}_{j}y=\mathsf{j}_{j+1}y'$ for some $y'\in\cV$ that
+for all $y$; \textup{(4)} for $j<m(D)$, all $\vartheta$ and $y\in\cV$:
+$\ip{y''}{\mathsf{a}_{\vartheta,j,0}\mathbf{I}_{j}y}=\ip{\mathsf{d}_{\vartheta,j,0}y''}{\mathbf{I}_{j+1}y}$ for all $y''$, and
+$\mathsf{d}_{\vartheta,j,0}\mathsf{a}_{\vartheta,j,0}\mathbf{I}_{j}y=\mathbf{I}_{j+1}y'$ for some $y'\in\cV$ that
 vanishes only if $y$ does.
 \item $\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}$ is the family, indexed by $n$, of the composites
 $\cF_{j,0}\to\cF_{j,n}$ of the first $n$ maps $\mathsf{a}_{\vartheta,j,n'}$, the one of index $n'$ multiplied by
@@ -1012,27 +1013,27 @@ $\mathrm{w}_\vartheta(n')$; its $n$-th member is written $\weightedChain{\mathrm
 
 \begin{lemma}[weighted chains in a triangle]\label{l:chain}
 Let $\cI$, $\cF_{j,n}$, $\cV$ be as in Definition~\ref{d:tri}, and suppose that
-$\IsTriangle{m}{\mathrm{w}}{\cM}{\mathsf{a}}{\mathsf{d}}{\mathsf{j}}{\mathrm{G}}$ holds and that all weights are
+$\IsTriangle{m(D)}{\mathrm{w}}{\cM}{\mathsf{a}}{\mathsf{d}}{\mathbf{I}}{\mathrm{G}}$ holds and that all weights are
 non-zero.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item Let $j$, $n$ be natural numbers with $j+n<m$. There are families $\mathrm{b}$, $\mathrm{k}$ such that for all
+\item Let $j$, $n$ be natural numbers with $j+n<m(D)$. There are families $\mathrm{b}$, $\mathrm{k}$ such that for all
 $\vartheta$ and $y$
 \[\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j+1}_n\bigl(\mathsf{d}_{\vartheta,j,0}\mathsf{a}_{\vartheta,j,0}y\bigr)
 =\frac{\mathrm{w}_\vartheta(n+1)}{\mathrm{w}_\vartheta(1)\mathrm{w}_\vartheta(0)\overline{\mathrm{b}_{\vartheta}}}\;
 \mathsf{d}_{\vartheta,j,n}\bigl(\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_{n+1}y\bigr),\]
 and such that, if $\mathrm{G}$ holds, $\mathrm{k}\mathrm{b}$ has grade at most $n$ and
-\[\ip{y''}{\mathsf{a}_{\vartheta,j,n}\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n\mathsf{j}_{j}y}
-=\mathrm{k}_{\vartheta}\ip{\mathsf{d}_{\vartheta,j,n}y''}{\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j+1}_n\mathsf{j}_{j+1}y}\]
+\[\ip{y''}{\mathsf{a}_{\vartheta,j,n}\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n\mathbf{I}_{j}y}
+=\mathrm{k}_{\vartheta}\ip{\mathsf{d}_{\vartheta,j,n}y''}{\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j+1}_n\mathbf{I}_{j+1}y}\]
 for all $\vartheta$, $y$, $y''$.
-\item For natural numbers $n$, $j$ with $j+n\le m$, every $\vartheta$ and every $y\in\cV$: if
-$\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n(\mathsf{j}_{j}y)=0$ then $y=0$.
+\item For natural numbers $n$, $j$ with $j+n\le m(D)$, every $\vartheta$ and every $y\in\cV$: if
+$\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n(\mathbf{I}_{j}y)=0$ then $y=0$.
 \item Suppose $\mathrm{G}$ holds. Let $\cV'$ be a complex vector space, $\mathsf{s}\colon\cV'\to\cV$ a linear map
 and $\mathbf{S}_{\vartheta,j}$ endomorphisms of $\cV'$ with
-$\mathrm{w}_\vartheta(0)\ip{\mathsf{a}_{\vartheta,j,0}\mathsf{j}_{j}y'}{\mathsf{a}_{\vartheta,j,0}\mathsf{j}_{j}\mathsf{s}y}=\ip{y'}{\mathsf{s}\,\mathbf{S}_{\vartheta,j}y}$
-for $j<m$ and all $\vartheta$, $y'$, $y$. Then for all natural numbers $n$, $j$ with $j+n=m$ there is a family
+$\mathrm{w}_\vartheta(0)\ip{\mathsf{a}_{\vartheta,j,0}\mathbf{I}_{j}y'}{\mathsf{a}_{\vartheta,j,0}\mathbf{I}_{j}\mathsf{s}y}=\ip{y'}{\mathsf{s}\,\mathbf{S}_{\vartheta,j}y}$
+for $j<m(D)$ and all $\vartheta$, $y'$, $y$. Then for all natural numbers $n$, $j$ with $j+n=m(D)$ there is a family
 $\mathrm{k}$ of grade at most $n\cdot n$ such that every $\vartheta$ has an endomorphism $\mathfrak{T}$ of $\cV'$ with
-$\det\mathfrak{T}=\prod_{j\le j'<m}\det\mathbf{S}_{\vartheta,j'}$ and, for all $y'$, $y$,
-\[\ip{\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n\mathsf{j}_{j}y'}{\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n\mathsf{j}_{j}\mathsf{s}y}
+$\det\mathfrak{T}=\prod_{j\le j'<m(D)}\det\mathbf{S}_{\vartheta,j'}$ and, for all $y'$, $y$,
+\[\ip{\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n\mathbf{I}_{j}y'}{\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}_n\mathbf{I}_{j}\mathsf{s}y}
 =\mathrm{k}_{\vartheta}\,\frac{\mathrm{w}_\vartheta(0)\,\mathrm{w}_\vartheta(1)^{n}}{\mathrm{w}_\vartheta(n)}\,\ip{y'}{\mathsf{s}\,\mathfrak{T}y}.\]
 \end{enumerate}
 \end{lemma}
@@ -1042,7 +1043,7 @@ step moves one more square past the chain by condition (3): the commutation with
 $\overline{\mathrm{b}}^{-1}\mathrm{w}(n+2)/\mathrm{w}(n)$ gives the first identity, the weights telescoping, and the
 adjoint law of (3) under $\mathrm{G}$ gives the second, the grades adding by (2). (b) Induction on $n$: by (a),
 $\mathsf{d}_{\vartheta,j,n-1}$ of the chain of length $n$ of row $j$ is a non-zero multiple of the chain of length
-$n-1$ of row $j+1$ applied to $\mathsf{j}_{j+1}y'$, with $y'=0$ only if $y=0$ by (4). (c) Induction on $n$: move the
+$n-1$ of row $j+1$ applied to $\mathbf{I}_{j+1}y'$, with $y'=0$ only if $y=0$ by (4). (c) Induction on $n$: move the
 first arrow of row $j$ down by (a), use the formula for row $j+1$, and compose the endomorphisms; the grade
 $n\cdot n$ is the sum of the grades collected.
 \end{proof}
@@ -1051,8 +1052,8 @@ $n\cdot n$ is the sum of the grades collected.
 \sect{Costs in squares}{s:cost}
 \begin{definition}[costs]\label{d:cost}
 Let $P$ be parameters and $D$ admissible data, with first scale $x(D)$ and $t(D)$ as in the handout. For a natural
-number $n$ and a complex function $\rc$ on the $m$-fold twists of $D$, the statement $\CostsSquares{D}{n}{\rc}$
-(``$\rc$ costs $n$ squares'') holds if for every fit family $\theta=(\theta_{\ell,\iota})$ of $m$-fold twists of
+number $n$ and a complex function $\rc$ on the $m(D)$-fold twists of $D$, the statement $\CostsSquares{D}{n}{\rc}$
+(``$\rc$ costs $n$ squares'') holds if for every fit family $\theta=(\theta_{\ell,\iota})$ of $m(D)$-fold twists of
 $D$, one twist for each prime $\ell$ and each isomorphism $\iota$ of $\CC$ with an algebraic closure of the
 $\ell$-adic numbers, the family $(\ell,\iota)\mapsto|\rc(\theta_{\ell,\iota})/\rc(1)|^{-2}$ has height at most
 $n\cdot(2\,t(D)\,x(D)^{999})$; here, as in the formal text, the inverse of $0$ is $0$.
@@ -1067,14 +1068,14 @@ $\CostsSquares{D}{n''}{\rc\rc'}$ holds.
 \item For a natural number $e$ and a tame character $\vartheta$: the residue ring of $\fm_D(\vartheta,e)$ has
 $(\prod_{\fp\in\Sigma_D}\Np\fp)^{e}\cdot\Np Q(\vartheta)$ elements.
 \item Let $e$ be a natural number, $\rC$ a real number and $j_0$ an integer. If
-$|\rc(\vartheta)|^2=\rC\cdot\#(\cO_E/\fm_D(\vartheta,e))^{j_0}$ for every $m$-fold twist $\vartheta$, then
+$|\rc(\vartheta)|^2=\rC\cdot\#(\cO_E/\fm_D(\vartheta,e))^{j_0}$ for every $m(D)$-fold twist $\vartheta$, then
 $\CostsSquares{D}{0}{\rc}$ holds.
 \item $\CostsSquares{D}{0}{1}$ holds.
 \item Let $\vartheta$ be a tame character, $\omega$ a character of $\U(1)(\A)$, $\kappa$ weights and $\chi$ a
 multiplicative character of $\cO_E/\fm_D(\vartheta,1)$. If $\omega$ is tame for $\fm_D(\vartheta,1)$ with weights
 $\kappa$ and character $\chi$, then $\chi$ is primitive.
 \item Let $\pp$ be a pair of $D$ that is ramified exactly at the chosen places, $e\ne0$ a natural number and $n$
-a lift index, $1\le n\le m$. Then for every $m$-fold twist $\vartheta$ the character
+a lift index, $1\le n\le m(D)$. Then for every $m(D)$-fold twist $\vartheta$ the character
 $(\omega_{\pp}\vartheta^{n})^{-1}$ is tame for $\fm_D(\vartheta,e)$, with the weights $\kappa_{\pp}$ (the character
 $\omega_{\pp}$ itself has the weights $-\kappa_{\pp}$) and the character of the tame parts; and every $\rc$ with
 $|\rc(\vartheta)|^2=\rC\cdot\LPP{\Sigma(\fm_D(\vartheta,e))}{(\omega_{\pp}\vartheta^{n})^{-1}}{e_{\pp}}$ for all
@@ -1142,7 +1143,7 @@ follow take the proof of $\HasLiftRank{\pp}{\bn}$ as their first argument; we wr
 its place. $\lValueData{\pp,\bn}{\vartheta}$ is the $L$-value datum for $E(D)$ and $\bn$ with the level places of
 $\vartheta$ (chosen places $\Sigma_D$, twist places $Q(\vartheta)$), the jet degrees $\kappa_{\pp}(\tau)-e_{\pp}$ and
 the character $\omega_{\pp}\vartheta$.
-\item $\trivialLifta{\pp,\bn}{\vartheta}=\mathrm{vs}^{|\bn|}\,(\bar\pi_g\,\mathrm{per})^{\sum_\tau(\kappa_{\pp}(\tau)-e_{\pp})}\cdot\trivialLift{\lValueData{\pp,\bn}{\vartheta}}$,
+\item $\trivialLifta{\pp,\bn}{\vartheta}=\mathrm{vs}^{|\bn|}\,(\bar\pi_g(D)\,\mathrm{per})^{\sum_\tau(\kappa_{\pp}(\tau)-e_{\pp})}\cdot\trivialLift{\lValueData{\pp,\bn}{\vartheta}}$,
 the scaled lift of the trivial character; $\mathrm{vs}$ is the vacuum scale and $\mathrm{per}$ the jet scale of the
 data.
 \item $\intAlgPart{\pp,\bn}{\vartheta}=\mathrm{M}_D\cdot\denomBound{\pp}^2\cdot\|\trivialLifta{\pp,\bn}{\vartheta}\|^2\big/\Np Q(\vartheta)^{|\bn|-1}$,
@@ -1150,7 +1151,7 @@ the \kw{algebraic part}; here $\mathrm{M}_D=\#\prod_{\fp\in\Sigma_D}\GL_{r\cdot 
 product, over the chosen places, of the general linear groups of rank $r(D)\cdot t(D)$ of the residue fields.
 \item $\pointDatum{\pp,\bn}{\vartheta}$ is $\mathrm{vs}^{|\bn|}$ times the datum that is the level indicator of
 $\auxPair{\lValueData{\pp,\bn}{\vartheta}}$ modulo its places, on the vacuum, and
-\[\pointKernel{\pp,\bn}{\vartheta}=\kernelValue{\lValueData{\pp,\bn}{\vartheta}}{\bar\pi_g\,\mathrm{per}}{\pointDatum{\pp,\bn}{\vartheta}}{\cdot}{\cdot},\]
+\[\pointKernel{\pp,\bn}{\vartheta}=\kernelValue{\lValueData{\pp,\bn}{\vartheta}}{\bar\pi_g(D)\,\mathrm{per}}{\pointDatum{\pp,\bn}{\vartheta}}{\cdot}{\cdot},\]
 a function of finite points of $\U(\sI_1)$ and $\U(\sI_{\bn})$.
 \item For an integer $j$, $\lowerPoint{\pp}{j}$ is the pair with the character of $\pp$ and the point
 $\min(\max(1,j),e_{\pp})$.
@@ -1170,10 +1171,10 @@ $\vartheta'$ with $Q(\vartheta')=Q(\vartheta)$.
 \leanline{\lean{IsIntegralMeasure}}
 
 \subhead{Small facts used in the proofs.} They are not stated as lemmas; each is a single step in the formal
-text. For data $D$: the rank of $\sY_{j}(D)$ is at most that of $\sY_m(D)$ for $j\le m$; the index set of the spaces
+text. For data $D$: the rank of $\sY_{j}(D)$ is at most that of $\sY_{m(D)}(D)$ for $j\le m(D)$; the index set of the spaces
 $\sV$ of the grid has $r(D)+t(D)$ elements; the number of row indices whose number lies in an interval $[j,j')$
 with $j'\le r(D)$ is $j'-j$; the parameter of the rows is strictly decreasing at each infinite place, and the
-doubled parameter of $\sW_{j}(D)$ is ordered against the numbering of the basis; exactly $m-j$ basis vectors of
+doubled parameter of $\sW_{j}(D)$ is ordered against the numbering of the basis; exactly $m(D)-j$ basis vectors of
 $\sW_{j}(D)$ are negative. For $L$-value data $\fl$: the weight of $\auxPair{\fl}$ is a lift weight from the line;
 the Weyl representation of a one-row weight is trivial on the line; the class-sum lift of a form $y$ at
 $(1,\sg')$ is $\ip{\kernelForm{\fl}{\sg'}}{y}$, and $\ip{\trivialLift{\fl}}{y}$ is the class sum of
@@ -1182,9 +1183,9 @@ Lemma~\ref{l:ratio} is $\intAlgPart{\pp,\bn}{\vartheta}/\intAlgPart{\pp,\bn}{1}$
 and $\trivialLifta{\pp,\bn}{\vartheta}\ne0$ (all three from Theorem~5 and Input~6). The passages to the opposite
 space of Definition~\ref{d:triforms} commute with right translation. A modulus $\fm$ of $E(D)$ whose ideal contains
 a natural number $e_2>0$ has a residue ring with at most $e_2^{2f(D)}$ elements. There are a number and an integer
-exponent such that for every $m$-fold twist the index of the last level of the chain is that number times a power
-of $\#(\cO_E/\fm_D(\vartheta,0))$ times the $m$-th power of the Gram factor of the first auxiliary pair times
-$\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m)/(\mathrm{ord}_{D,\mathrm{false}}(\vartheta,0)\,\mathrm{ord}_{D,\mathrm{false}}(\vartheta,1)^m)$,
+exponent such that for every $m(D)$-fold twist the index of the last level of the chain is that number times a power
+of $\#(\cO_E/\fm_D(\vartheta,0))$ times the $m(D)$-th power of the Gram factor of the first auxiliary pair times
+$\mathrm{ord}_{D,\mathrm{false}}(\vartheta,m(D))/(\mathrm{ord}_{D,\mathrm{false}}(\vartheta,0)\,\mathrm{ord}_{D,\mathrm{false}}(\vartheta,1)^{m(D)})$,
 with the triangle orders of Definition~\ref{d:triforms}\,\textup{(f)}.
 \leanline{\lean{cardYle}\sep \lean{cardV}\sep \lean{cardfilterbasisNumber}\sep \lean{varsigmastrictAnti}\sep
 \lean{paramWltiff}\sep \lean{cardnegsignsW}\sep \lean{isLiftWeight}\sep \lean{conjWeylRepeqone}\sep
@@ -1195,15 +1196,15 @@ with the triangle orders of Definition~\ref{d:triforms}\,\textup{(f)}.
 \begin{lemma}[parameters of the chain]\label{l:params}
 Let $P$ be parameters and $D$ admissible data.
 \begin{enumerate}[label=\textup{(\alph*)},leftmargin=2.3em,itemsep=1pt]
-\item At each infinite place the doubled parameter of $\sY_m(D)$ has distinct entries and is twice the
-Harish-Chandra parameter of the weight of the forms on $\sY_m(D)$ with its last entry.
-\item For a tame character $\vartheta$ and a lift index $j$, $1\le j\le m$: the doubled parameter of $\sW_{j}(D)$
+\item At each infinite place the doubled parameter of $\sY_{m(D)}(D)$ has distinct entries and is twice the
+Harish-Chandra parameter of the weight of the forms on $\sY_{m(D)}(D)$ with its last entry.
+\item For a tame character $\vartheta$ and a lift index $j$, $1\le j\le m(D)$: the doubled parameter of $\sW_{j}(D)$
 fits the $j$-th auxiliary pair of $(D,\vartheta)$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
 Both are verifications entry by entry. The Harish-Chandra parameter of a weight is computed by steps along its
-columns (Input~7); the indices of $\sY_m(D)$, the block of the rows and $m$ blocks of size $t(D)$, are matched
+columns (Input~7); the indices of $\sY_{m(D)}(D)$, the block of the rows and $m(D)$ blocks of size $t(D)$, are matched
 with these steps. For (b) the same formula gives the parameter of the definite space of the auxiliary pair, and
 the four conditions of fitting are checked with the small facts above.
 \end{proof}
@@ -1298,7 +1299,7 @@ Let $P$ be parameters and $D$ admissible data.
 $\IsIntegralMeasure{\vartheta}{\vartheta'\mapsto|G(\vartheta')|^2}$ holds.
 \item For a prime $\ell$, an isomorphism $\iota$ of $\CC$ with an algebraic closure of the $\ell$-adic numbers and a
 function $G$ with $\IsIntegralMeasure{1}{G}$: $|\iota(G(1))|\le1$.
-\item Let $\theta=(\theta_{\ell,\iota})$ be a fit family of $m$-fold twists, $y$ and $y'$ families of complex
+\item Let $\theta=(\theta_{\ell,\iota})$ be a fit family of $m(D)$-fold twists, $y$ and $y'$ families of complex
 numbers indexed by the pairs $(\ell,\iota)$, and $h_0\le h_1$ real numbers. If $y$ has height at most $h_0$ and
 every non-zero $y'_{\ell,\iota}$ equals $\Np Q(\theta_{\ell,\iota})^{j_0}\,y_{\ell,\iota}$ for an integer $j_0$,
 which may depend on $(\ell,\iota)$, then $y'$ has height at most $h_1$.
@@ -1424,7 +1425,7 @@ forms of the type of $l$ on the opposite space of $\sS$, given by the identifica
 $\TriForm{D}{o}{j}{n}$ is the space of forms on the space of the grid $o$ at the node that the triangle places at
 $(j,n)$, of the type with the doubled parameter of the grid at that node.
 
-\textup{(c)} For an $m$-fold twist $\vartheta$ of $D$ and $y\in\TriForm{D}{o}{j}{n}$,
+\textup{(c)} For an $m(D)$-fold twist $\vartheta$ of $D$ and $y\in\TriForm{D}{o}{j}{n}$,
 $\triLift{D}{o}{\vartheta}{j}{n}{y}\in\TriForm{D}{o}{j}{n+1}$ is the theta lift of $y$ with the characters of the
 grid of index $n+j$, the joint harmonic of the two nodes, and the indicator
 $\inclusionDatum{\cO_E/\fm^{\triangle}_{o}(\vartheta)}{\cdot}$ of the standard inclusion modulo the modulus
@@ -1436,7 +1437,7 @@ $\TriForm{D}{o}{j}{0}$ composed of $j$ passages to the opposite space, as in \te
 \textup{(e)} $\triBase{D}{o}$ is the subspace of $\TriForm{D}{o}{0}{0}$ of the forms fixed by the level: the level
 of the chosen places if the flag is false, the principal level of the generator of the grid if it is true.
 
-\textup{(f)} For an $m$-fold twist $\vartheta$ and a natural number $n$, the \kw{triangle order}
+\textup{(f)} For an $m(D)$-fold twist $\vartheta$ and a natural number $n$, the \kw{triangle order}
 $\mathrm{ord}_{D,o}(\vartheta,n)$ is the order of the group of invertible matrices, in the rank of the node $(0,n)$
 of the grid $o$, over the residue ring of $\fm^{\triangle}_{o}(\vartheta)$. (The formal definition belongs to
 another unit and is recalled here.)
@@ -1455,8 +1456,8 @@ the inner product of
 $F$ with the lift of $y$ (for $\omega^{\mathrm a}_{j}$ and $\dS$) equals the inner product of the descent of $F$ to
 the opposite space (for $\omega^{\mathrm b}_{j}$ and $\dS'$) with $\formNegEquiv{\sS}{l}(y)$.
 
-\textup{(b)} Let $P$ be parameters, $D$ admissible data, $o$ a flag and $j$ a natural number with $j<m$. There is
-a complex number $\rC$ such that for every $m$-fold twist $\vartheta$ and every $y\in\triBase{D}{o}$, writing
+\textup{(b)} Let $P$ be parameters, $D$ admissible data, $o$ a flag and $j$ a natural number with $j<m(D)$. There is
+a complex number $\rC$ such that for every $m(D)$-fold twist $\vartheta$ and every $y\in\triBase{D}{o}$, writing
 $\mathsf{a}(y')=\triLift{D}{o}{\vartheta}{j}{0}{\triNegEquiv{D}{o}{j}(y')}$ for all $y'$ in the ambient space
 $\TriForm{D}{o}{0}{0}$: \textup{(1)} every $y''$ in the ambient space with
 $\ip{y''}{y'}=\ip{\mathsf{a}(y)}{\mathsf{a}(y')}$ for all $y'$ in the ambient space lies in $\triBase{D}{o}$, and
@@ -1483,7 +1484,7 @@ edge families come from the correspondence of the parameters of the grid, Input~
 the next data of Definition~\ref{d:square}\,(c). \emph{Condition (4)} is Lemma~\ref{l:first}: part (a) is the
 adjointness on the images of the base, and part (b)\,(1) shows that the descent of the lift of a base form is the
 image of a base form that vanishes only with the given one. \emph{Condition (3).} For a square of the triangle,
-Theorem~2 applies to the four spaces of its corners, with the family of all $m$-fold twists, the characters of
+Theorem~2 applies to the four spaces of its corners, with the family of all $m(D)$-fold twists, the characters of
 the grid and the moduli of the triangle; its hypotheses on signs, ranks and weights are those of the grid, and the
 tameness is Input~2. It gives a square law over the residue ring of the modulus with constant $\varkappa/\rc$,
 and Lemma~\ref{l:next}, applied with the inclusion datum of the lift and the next datum of the descent, turns it
@@ -1496,16 +1497,16 @@ of descents (Input~4), with a family of grade $0$ by Lemma~\ref{l:cost}\,(c).
 \end{proof}
 
 \begin{lemma}[the norm of the chain]\label{l:chainnorm}
-Let $P$ be parameters, $D$ admissible data, $\vartheta$ an $m$-fold twist and $y'$, $y$ forms of principal level on
-$\U(\sY_0(D))$. Let $\mathsf{u}$ be the $m$-th member of
+Let $P$ be parameters, $D$ admissible data, $\vartheta$ an $m(D)$-fold twist and $y'$, $y$ forms of principal level on
+$\U(\sY_0(D))$. Let $\mathsf{u}$ be the $m(D)$-th member of
 $\weightedChain{\mathrm{ord}_{D,\mathrm{false}}}{\triLift{D}{\mathrm{false}}{\cdot}{\cdot}{\cdot}{\cdot}}{\vartheta}{0}$,
-the chain of the $m$ weighted lifts of the triangle from $\sY_0(D)$ to $\sY_m(D)$. Then
+the chain of the $m(D)$ weighted lifts of the triangle from $\sY_0(D)$ to $\sY_{m(D)}(D)$. Then
 $\ip{\Theta^{\mathrm{lev}}_{D,\vartheta}y'}{\Theta^{\mathrm{lev}}_{D,\vartheta}y}$ is the index of the last level
-times the number of elements of the Weyl index set of the weight on $\sY_m(D)$ times
+times the number of elements of the Weyl index set of the weight on $\sY_{m(D)}(D)$ times
 $\ip{\mathsf{u}(y')}{\mathsf{u}(y)}$.
 \end{lemma}
 \begin{proof}
-Lemma~\ref{l:petersson} for the standard space $\sY_m(D)$, with Lemma~\ref{l:params}\,(a); the functions attached
+Lemma~\ref{l:petersson} for the standard space $\sY_{m(D)}(D)$, with Lemma~\ref{l:params}\,(a); the functions attached
 to the algebraic forms $\Theta^{\mathrm{lev}}_{D,\vartheta}y$ are the chain of lifts.
 \end{proof}
 \leanline{\lean{inneriotaAtLevel}}
@@ -1527,7 +1528,7 @@ of the columns.
 spaces on $\mathsf{X}_{j}(D)$ and $\mathsf{X}_{j+1}(D)$.
 \item For a tame character $\vartheta$ and $j$, $\liftKernela{\vartheta}{j}$ is the theta kernel of the lift
 number $j+1$, from forms on $\mathsf{X}_{j}(D)$ to forms on $\mathsf{X}_{j+1}(D)$ at the levels of the columns, for
-the character of that lift twisted by $\vartheta^{j+1}$, with scale $\bar\pi_g\,\mathrm{per}$.
+the character of that lift twisted by $\vartheta^{j+1}$, with scale $\bar\pi_g(D)\,\mathrm{per}$.
 \item A \kw{translation tuple} is a tuple $(\sx_{j})$ of finite adelic matrices with rows $\mathsf{X}_{j+1}(D)$ and
 columns $\mathsf{X}_{j}(D)$. For such a tuple $\sx$ and $j$, $\translateDatum{\sx}{j}$ is the normalised vacuum of
 $\homX{j}$ translated by the finite Heisenberg operator of $\sx_{j}$.
@@ -1535,17 +1536,17 @@ $\homX{j}$ translated by the finite Heisenberg operator of $\sx_{j}$.
 family $\dL$ of data and $j$: $\chainComb{\vartheta}{\dS}{\dL}{j}$ is the sum, over the translation tuples
 $\sx$, of $\dS(\sx)$ times the chain of the first $j$ lifts with the kernels $\liftKernela{\vartheta}{\cdot}$ and
 the data $\dL(\sx,\cdot)$.
-\item $\Bmu{\vartheta}{\dS}$ is a map from the columns to algebraic forms on $\sY_m(D)$: restrict the map
-$\chainComb{\vartheta}{\dS}{\translateDatum{\cdot}{\cdot}}{m}$ to the columns and compose it with the restriction
-to $\sY_m(D)$.
+\item $\Bmu{\vartheta}{\dS}$ is a map from the columns to algebraic forms on $\sY_{m(D)}(D)$: restrict the map
+$\chainComb{\vartheta}{\dS}{\translateDatum{\cdot}{\cdot}}{m(D)}$ to the columns and compose it with the restriction
+to $\sY_{m(D)}(D)$.
 \item Let $\ell$ be a prime with a homomorphism $\iota$ from $\CC$ to the completed algebraic closure of the
 $\ell$-adic numbers. For an infinite place $\sigma_0$ of $E(D)$, $\inducedPlace{\sigma_0}$ is the prime of $E(D)$
 above $\ell$ induced by $\iota$ composed with the embedding of $\sigma_0$. For a finite set $\Sigma_0$ of finite
 places: $\IsMarked{\Sigma_0}$ holds if $\Sigma_0$ contains the conjugate of none of its members, $\ell$ is served
 if $\Sigma_0$ is non-empty, every member of $\Sigma_0$ is $\inducedPlace{\tau}$ for a top $\tau$, and
 $\ell<x_1(D)$ is not split in $K$. Here $\ell$ is \kw{served} in the sense of unit 150 (Input~7): $\chi_K(\ell)=-1$,
-$\ell\not\equiv\pm1$ modulo $m$, and the order of the class modulo $N_0$ of the infinite place named by $-\ell$ is
-odd and at most the least natural number $n$ with $m\le\ell^{n}$. Further, $\IsFullMark{\Sigma_0}$ holds if $\IsMarked{\Sigma_0}$ holds and for each top
+$\ell\not\equiv\pm1$ modulo $m(D)$, and the order of the class modulo $N_0$ of the infinite place named by $-\ell$ is
+odd and at most the least natural number $n$ with $m(D)\le\ell^{n}$. Further, $\IsFullMark{\Sigma_0}$ holds if $\IsMarked{\Sigma_0}$ holds and for each top
 $\tau$, $\Sigma_0$ contains $\inducedPlace{\tau}$ or its conjugate; $\evenPlaces{\Sigma_0}$ is the set of the
 infinite places $\sigma_0$ with $\inducedPlace{\sigma_0}\in\Sigma_0$; and for a finite place $\fp$,
 $\markExponent{\fp}=a(D)\cdot\#\{\tau\text{ a top}:\inducedPlace{\tau}=\fp\}$.
@@ -1567,7 +1568,7 @@ no column of height strictly between the two, and the last entry at $\tau$ is
 $\lfloor|\mathsf{X}_{j+1}(D)|/2\rfloor$ minus the nominal weight of index $j+1$ plus the number of columns of
 height $|\mathsf{X}_{j}(D)|$.
 
-\textup{(b)} Let $P$ be parameters and $D$ admissible data. The ideal of $\cO_E$ generated by $\bar\pi_g$ is the
+\textup{(b)} Let $P$ be parameters and $D$ admissible data. The ideal of $\cO_E$ generated by $\bar\pi_g(D)$ is the
 product of the two chosen primes that contain it.
 
 \textup{(c)} Let $P$ be parameters, $j_1$ a level of the tower of fields with field $E_{j_1}$, $\bn$, $\bn'$
@@ -1642,11 +1643,11 @@ second reader found the relation to the cited literature unresolved, and the Inp
 called a special case of a published theorem here. Proposition~\ref{p:galois} is used by the unit of the rows and
 not in this note.
 \item \emph{Families over all primes.} In the formal text a fit family is one map from the pairs $(\ell,\iota)$ to
-the $m$-fold twists, and a height is a condition on a family indexed by all these pairs: its bound adds the
+the $m(D)$-fold twists, and a height is a condition on a family indexed by all these pairs: its bound adds the
 contributions of the primes. An earlier edition of this note quantified Definition~\ref{d:cost} over one prime at
 a time, which is not what the formal text says and is not well formed.
 \item \emph{Twists, not tame characters, in the triangle.} The triangle orders, the characters of the grid and the
-moduli of the triangle are defined in the formal text for $m$-fold twists only, and Theorem~3 is a statement
+moduli of the triangle are defined in the formal text for $m(D)$-fold twists only, and Theorem~3 is a statement
 about families indexed by them. Theorems 5 and~6 and the definitions of §\ref{s:lvalue} are stated for all tame
 characters, as in the formal text.
 \end{enumerate}
@@ -1663,7 +1664,7 @@ Propositions \ref{p:descent}, \ref{p:partners} and~\ref{p:equal}, the proofs of 
 constants), of Proposition~\ref{p:equal} (its spaces) and of Theorem~6 (its integrality), and the definitions of
 costs, of heights and fit families, of pairs, of the algebraic part, of integral measures, of the triangle orders
 and of marks. The revision corrected: Definition~\ref{d:cost} and Lemma~\ref{l:meas}\,(c) (families over all
-pairs $(\ell,\iota)$), Theorem~3 with Definition~\ref{d:triforms} and Lemma~\ref{l:first} ($m$-fold twists),
+pairs $(\ell,\iota)$), Theorem~3 with Definition~\ref{d:triforms} and Lemma~\ref{l:first} ($m(D)$-fold twists),
 Proposition~\ref{p:descent} (a family $i(\tau)$, and the constant), the definition of a pair, and the definition
 of the triangle orders, which was missing. The other statements are written from the dossier's readings and were
 not compared with the Lean text by me; the proofs are outlines that name every input, shorter than the formal
@@ -1695,10 +1696,10 @@ modulus; {\leanfont z} is the flag $o$; {\leanfont triangleOrder} are the weight
 \setlength{\columnsep}{9mm}\setlength{\parskip}{0pt}
 \begin{multicols}{2}
 \nt{$E$, $\cO_E$, $\A$, $\upsilon$; $E(D)$, $K$}{a CM field, its integers, its adeles, the splitting character of Weil data; the field of the data and its quadratic subfield}
-\nt{$P$, $D$, $m$, $r(D)$, $t(D)$, $a(D)$, $g(D)$, $f(D)$, $x(D)$, $x_1(D)$}{parameters and admissible data (Convention~0.1), the number of lifts, the rank of the rows, the step of the ranks, the order of derivatives, the second level, the number of infinite places, the first two scales}
+\nt{$P$, $D$, $m(D)$, $r(D)$, $t(D)$, $a(D)$, $g(D)$, $f(D)$, $x(D)$, $x_1(D)$}{parameters and admissible data (Convention~0.1), the number of lifts, the rank of the rows, the step of the ranks, the order of derivatives, the second level, the number of infinite places, the first two scales}
 \nt{$d$}{a prime, the second component of $P$ (Convention~0.1)}
 \nt{$\vartheta$, $\vartheta'$, $Q(\vartheta)$, $\Np Q(\vartheta)$; $\theta$, $\theta_{\ell,\iota}$}{tame characters and twists of $D$, their set of places and its norm; a family of twists indexed by the pairs $(\ell,\iota)$}
-\nt{$\tau$; $\sigma$; $\ell$, $\iota$, $\iota$, $\CC_\ell$; $\pi_g$}{an infinite place; an automorphism of $\CC$; a prime, an isomorphism of $\CC$ with an algebraic closure of the $\ell$-adic numbers, a ring homomorphism from $\CC$ to the completion $\CC_\ell$ of that closure; the integer of norm $g(D)$}
+\nt{$\tau$; $\sigma$; $\ell$, $\iota$, $\iota$, $\CC_\ell$; $\pi_g(D)$}{an infinite place; an automorphism of $\CC$; a prime, an isomorphism of $\CC$ with an algebraic closure of the $\ell$-adic numbers, a ring homomorphism from $\CC$ to the completion $\CC_\ell$ of that closure; the integer of norm $g(D)$}
 \nt{$\chi_K$, $N_0$, $b(D)$; $f_1$; $y_{\ell,\iota}$}{the quadratic character of $K$, the first parameter, the third scale (handout); the number of infinite places of $E_{j_1}$; a family of complex numbers}
 \nt{$\ba,\bb,\bn,\bn',\bn_1,\bn_2,\bN,\bN',\bT,\bp,\br,\br',\bm$; $|\bn|$}{finite index sets; the number of elements}
 \nt{$\sR$; $\chi$, $\mathrm{e}_{\sR}$}{a finite commutative ring; a multiplicative character, an additive character}
@@ -1707,7 +1708,7 @@ modulus; {\leanfont z} is the flag $o$; {\leanfont triangleOrder} are the weight
 \nt{$\cL$, $\cL'$; $G$; $\rc$, $\rc'$, $\rC$, $\rC_0$, $\rC_1$, $\varkappa$, $A$, $B_1$}{functions on matrices; a function; constants}
 \nt{$\SquareLaw{\chi}{\se}{\rc}{\cL}{\cL'}$}{the square law (Definition~\ref{d:square})}
 \nt{$\inclusionDatum{\sR}{\sx}$, $\nextDatum{G}{\sy}$, $\blockInlGL{\se}$, $\graphKernel{\chi}{\se}{\sx}{\sy}$}{the inclusion datum, the next datum, the block embedding, the graph kernel (Definition~\ref{d:square})}
-\nt{$\sg,\sh,\sk,\sx,\sy,\sz,\sff,\sq$, $\mathsf{c},\mathsf{u},\mathsf{v},\mathsf{l},\mathsf{s},\mathsf{w}$, $\sx_0$, $\mathbf{A}$}{matrices, points of groups, vectors and linear maps: $\sx_0$ the inclusion matrix, $\mathsf{l}$ a linear functional, $\mathsf{w}$ a vector of a weight, $\mathsf{u}$ a class or a composite map}
+\nt{$\sg,\sh,\sk,\sx,\sy,\sz,\sff,\sq$, $\mathsf{c},\mathsf{j},\mathsf{u},\mathsf{v},\mathsf{l},\mathsf{s},\mathsf{w}$, $\sx_0$, $\mathbf{A}$}{matrices, vectors, points of groups and linear maps ($\sx_0$ the inclusion matrix, $\mathsf{j}$ an invertible matrix, $\mathsf{l}$ a linear functional, $\mathsf{w}$ a vector of a weight)}
 \nt{$\sW,\sW',\sW^{+},\sV,\sV'$, $\sX,\sX^{+},\sX_1,\sX_1^{+}$, $\sU,\sU_1,\sU_2,\sA,\sA',\sS,\sT,\mathsf{J}$; $\sI_{\bn}$}{hermitian spaces ($^{+}$: with one more hyperbolic plane); the standard definite space}
 \nt{$\negc(\sW)$, $\mathrm{x}_{\sW}$, $\U(\sW)$, $[\U(\sW)]$, $d\sh$}{the number of negative signs, the adelic frame, the unitary group, its adelic quotient, a Haar measure}
 \nt{$\omega$, $\omega'$, $\omega^{\circ}$, $\omega_{j}$, $\omega^{\mathrm a}_{j}$, $\omega^{\mathrm b}_{j}$; $\kappa$}{characters of $\U(1)(\A)$; weights}
@@ -1723,16 +1724,16 @@ modulus; {\leanfont z} is the flag $o$; {\leanfont triangleOrder} are the weight
 \nt{$\fS$, $\fS'$, $\fS''$; $\mathrm{sl}_{\fS}(0;\fy)$; $\mathbf{f}$; $\rc_{\mathrm{tow}}$, $\rC_{\mathrm{tow}}$, $\rc_{\mathrm{G}}$; $\operatorname{vac}_{\fS}(\sU)$, $\mathrm{u}$}{splittings; the real slice at $0$; the descent map on real data; the complex and the real constant of the tower property, the constant of the Gauss sum; the vacuum factor of the mixed model, a complex number of absolute value $1$}
 \nt{$\cI$; $\mathrm{t}$, $\mathrm{t}_1$, $\mathrm{t}_2$, $\mathrm{t}'$, $\mathrm{d}$; $\mathsf{u}_{j}(\sx)$, $\mathsf{v}_{j}(\sy)$}{an index set; types of forms and a direction; the two composites of one square}
 \nt{$F$, $F'$, $y$, $y'$, $y''$; $\ip{y}{y'}$, $\pet{y}{y'}$; $l$}{forms and elements of inner product spaces; inner products; a parameter of a type}
-\nt{$\cF_{j,n}$, $\cV$, $\cV'$; $\mathrm{w}$, $\cM$, $\mathsf{a}$, $\mathsf{d}$, $\mathsf{j}$, $\mathrm{G}$; $\mathrm{b}$, $\mathrm{k}$; $\mathbf{S}$, $\mathfrak{T}$}{the spaces, weights, grading, arrows, isometries and condition of a triangle; an index; families of constants; endomorphisms; $\mathsf{j}$ also an invertible matrix in Lemma~\ref{l:fourier}}
-\nt{$\IsTriangle{m}{\mathrm{w}}{\cM}{\mathsf{a}}{\mathsf{d}}{\mathsf{j}}{\mathrm{G}}$, $\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}$}{triangles and weighted chains (Definition~\ref{d:tri})}
+\nt{$\cF_{j,n}$, $\cV$, $\cV'$; $\mathrm{w}$, $\cM$, $\mathsf{a}$, $\mathsf{d}$, $\mathbf{I}$, $\mathrm{G}$; $\mathrm{b}$, $\mathrm{k}$; $\mathbf{S}$, $\mathfrak{T}$}{the spaces, weights, grading, arrows, isometries and condition of a triangle; an index; families of constants; endomorphisms}
+\nt{$\IsTriangle{m(D)}{\mathrm{w}}{\cM}{\mathsf{a}}{\mathsf{d}}{\mathbf{I}}{\mathrm{G}}$, $\weightedChain{\mathrm{w}}{\mathsf{a}}{\vartheta}{j}$}{triangles and weighted chains (Definition~\ref{d:tri})}
 \nt{$\CostsSquares{D}{n}{\rc}$; $h_0$, $h_1$; $j$, $j'$, $j_0$, $j_1$, $n$, $n'$, $n''$}{costs (Definition~\ref{d:cost}); height bounds; natural numbers and integers}
 \nt{$i(\tau)$, $\operatorname{jet}_D(i)$}{natural numbers: the parameters of Proposition~\ref{p:descent} at the infinite places; the argument of the jet size}
-\nt{$\fl$, $\fl'$, $\mathrm{dg}_{\fl}$, $\omega_{\fl}$; $\LValueData{E}{\bn}$, $\auxPair{\fl}$, $\kernelValue{\fl}{\rc}{f}{\sg}{\sh}$, $\liftKernel{\fl}$, $\kernelForm{\fl}{\sg}$, $\chosenLevel{\fl}$, $\trivialLift{\fl}$}{$L$-value data and the objects of Definition~\ref{d:ldata}}
-\nt{$\pp$, $\omega_{\pp}$, $e_{\pp}$, $\kappa_{\pp}$; $\HasLiftRank{\pp}{\bn}$, $\IsFlat{\pp}{\bn}$, $\denomBound{\pp}$, $\lValueData{\pp,\bn}{\vartheta}$, $\trivialLifta{\pp,\bn}{\vartheta}$, $\intAlgPart{\pp,\bn}{\vartheta}$, $\pointDatum{\pp,\bn}{\vartheta}$, $\pointKernel{\pp,\bn}{\vartheta}$, $\lowerPoint{\pp}{j}$}{a pair of the data and the objects of Definition~\ref{d:pairs}}
+\nt{$\fl$, $\fl'$, $\mathrm{dg}_{\fl}$; $\omega_{\fl}$; $\LValueData{E}{\bn}$, $\auxPair{\fl}$, $\kernelValue{\fl}{\rc}{f}{\sg}{\sh}$, $\liftKernel{\fl}$, $\kernelForm{\fl}{\sg}$, $\chosenLevel{\fl}$, $\trivialLift{\fl}$}{$L$-value data; their character; the objects of Definition~\ref{d:ldata}}
+\nt{$\pp$, $\omega_{\pp}$, $e_{\pp}$, $\kappa_{\pp}$; $\HasLiftRank{\pp}{\bn}$, $\IsFlat{\pp}{\bn}$, $\denomBound{\pp}$, $\lValueData{\pp,\bn}{\vartheta}$, $\trivialLifta{\pp,\bn}{\vartheta}$, $\intAlgPart{\pp,\bn}{\vartheta}$, $\pointDatum{\pp,\bn}{\vartheta}$, $\pointKernel{\pp,\bn}{\vartheta}$, $\lowerPoint{\pp}{j}$}{a pair of the data, its character and point, its weights; the objects of Definition~\ref{d:pairs}}
 \nt{$\mathrm{vs}$, $\mathrm{per}$, $\mathrm{M}_D$, $\mathrm{ord}_{D,o}(\vartheta,n)$, $\operatorname{jet}_D$, $\operatorname{rat}(\pp,\vartheta,\pm)$}{the vacuum scale, the jet scale, the order of $\prod_{\fp\in\Sigma_D}\GL_{r\cdot t(D)}(\cO_E/\fp)$, the triangle order (the order of the invertible matrices of the rank of the node $(0,n)$ of the grid $o$ over the residue ring of $\fm^{\triangle}_o(\vartheta)$, Definition~\ref{d:triforms}), the jet size, the ratio of $L$-values}
 \nt{$\IsIntegralMeasure{\vartheta}{G}$; $\mathsf{u}_{j}$, $\rc_{j}$}{integral measures (Definition~\ref{d:intmeas}); their points and coefficients}
 \nt{$o$; $\formNegEquiv{\sS}{l}$, $\TriForm{D}{o}{j}{n}$, $\triLift{D}{o}{\vartheta}{j}{n}{y}$, $\triNegEquiv{D}{o}{j}$, $\triBase{D}{o}$}{the flag of a grid; the objects of Definition~\ref{d:triforms}}
-\nt{$\sY_{j}(D)$, $\sW_{j}(D)$, $\Theta^{\mathrm{lev}}_{D,\vartheta}$; $\mathsf{X}_{j}(D)$}{the spaces of the chain, the composite of the $m$ lifts at principal level; the index sets of the columns}
+\nt{$\sY_{j}(D)$, $\sW_{j}(D)$, $\Theta^{\mathrm{lev}}_{D,\vartheta}$; $\mathsf{X}_{j}(D)$}{the spaces of the chain, the composite of the $m(D)$ lifts at principal level; the index sets of the columns}
 \nt{$\homX{j}$, $\liftKernela{\vartheta}{j}$, $\translateDatum{\sx}{j}$, $\chainComb{\vartheta}{\dS}{\dL}{j}$, $\Bmu{\vartheta}{\dS}$}{chains of column lifts (Definition~\ref{d:crude})}
 \nt{$\inducedPlace{\sigma_0}$, $\IsMarked{\Sigma_0}$, $\IsFullMark{\Sigma_0}$, $\evenPlaces{\Sigma_0}$, $\markExponent{\fp}$, $\lowColumns{j}{\tau}$, $\lowBoxes{j}{\tau}$; $\sigma_0$, $\fp$}{marks and counts of columns (Definition~\ref{d:crude}); an infinite place, a finite place}
 \nt{$\Delta_{\mathrm f}(\sg)$, $\sh^{\natural}$}{the multiplier of a finite point of a unitary group in the Weil representation; the finite point $\sx\mapsto\sh\,\sx$ on the $\bn\times1$ matrices (Proposition~\ref{p:galois})}

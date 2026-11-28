@@ -329,12 +329,13 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
+\input{pointers.tex}
 
 \textbf{Summary.} The rows of Theorem~A of the write-up are Poincar\'e series on an indefinite unitary group of
-rank~$r$, and the forms whose size and divisibility must be controlled are their images under a chain of $m$ theta
+rank~$r(D)$, and the forms whose size and divisibility must be controlled are their images under a chain of $m(D)$ theta
 lifts through hermitian spaces of growing rank, the last of them definite. This note proves the identity that makes
 that control possible: up to one non-zero constant, the chain of lifts of the Poincar\'e series of a ramified column
-is a finite combination of chains of $m$ theta lifts of the column itself between \emph{definite} spaces, restricted
+is a finite combination of chains of $m(D)$ theta lifts of the column itself between \emph{definite} spaces, restricted
 at the end, and the coefficients of the combination have denominators only at the conductor of the twist. The proof
 unfolds the Poincar\'e series and then one lift at a time against Bessel periods; each unfolded period is a finite
 sum over cosets whose weights are reciprocals of numbers dividing a power of the norm of the conductor.
@@ -355,16 +356,16 @@ is the concordance of \ConcDecls{} declarations.}
 
 \begin{setting}[the data]\label{s:data}
 Let $P=(N_0,d)$ be parameters and $D$ admissible data for~$P$ (Chapter~III of the write-up). The components of the
-record $D$ are written with bare letters: the scales $x$, $x_1$, $b$, the exponent~$\mu$, the number of lifts~$m$,
-the rank~$r$, the thick set, the primes \m{g_0\ne g_1} and the integer $\pi_g$ of \m{K=\mathbb{Q}(\sqrt{-d})} with
-\m{\pi_g\cj{\pi_g}=g_0g_1}. Everything else attached to $D$ is written as a function of~$D$:
+record $D$ are written as functions of~$D$, like everything else attached to $D$: the scales $x(D)$, $x_1(D)$, $b(D)$, the exponent~$\mu(D)$, the number of lifts~$m(D)$,
+the rank~$r(D)$, the thick set, the primes \m{g_0(D)\ne g_1(D)} and the integer $\pi_g(D)$ of \m{K=\mathbb{Q}(\sqrt{-d})} with
+\m{\pi_g(D)\cj{\pi_g(D)}=g_0(D)g_1(D)}. The other objects attached to $D$ are:
 \begin{enumerate}[label=(\alph*)]
 \item from Chapter~III: the CM field $\ED{D}$ with its CM type, the set of its infinite places, and its Weil data
   (an element $\mathbf{j}$ with \m{\cj{\mathbf{j}}=-\mathbf{j}}, a finite idele~$\alpha$ and the splitting
-  character~$\upsilon$); the number $\fD{D}$ of infinite places; the product \m{\gD{D}=g_0g_1}; \m{\tD{D}=5r};
-  the ranks $\nD{D}{j}$, with \m{\nD{D}{0}=r+1-m};
+  character~$\upsilon$); the number $\fD{D}$ of infinite places; the product \m{\gD{D}=g_0(D)g_1(D)}; \m{\tD{D}=5r(D)};
+  the ranks $\nD{D}{j}$, with \m{\nD{D}{0}=r(D)+1-m(D)};
 \item from the note \emph{The characters, the level prime and the index sets of the data} of this unit: the number
-  $\rhoD{D}$, for which \m{m=2\rhoD{D}+2}; the integer $\piGb{D}$ of $\ED{D}$, the conjugate of~$\pi_g$, whose prime
+  $\rhoD{D}$, for which \m{m(D)=2\rhoD{D}+2}; the integer $\piGb{D}$ of $\ED{D}$, the conjugate of~$\pi_g(D)$, whose prime
   divisors are the \emph{chosen places}; the level prime $\ND{D}$, which splits completely in $\ED{D}$ and is prime
   to $\gD{D}$, and an integer $\piN{D}$ of $\ED{D}$ with \m{\piN{D}\,\cj{\piN{D}}=\ND{D}}; \emph{tame characters}
   $\vartheta$ of~$D$, each with its finite set $\Qs{\vartheta}$ of places and its tame part $\vartheta^{\mathrm{t}}$, the
@@ -375,7 +376,7 @@ the rank~$r$, the thick set, the primes \m{g_0\ne g_1} and the integer $\pi_g$ o
   $\GD{D}=\prod\GL_{\YI{D}{0}}(\mathbb{F}_w)$, the product over the chosen places~$w$, and the element $\ezero{D}$
   of its group algebra;
 \item from the unit \emph{Trace} (Chapter~VII): for every $j$ a hermitian space with frame $\Ys{D}{j}$ on the index
-  set $\YI{D}{j}$ (Definition~\ref{d:space}), of rank \m{r+j\,\tD{D}}, which for \m{j\ge m} is the standard definite
+  set $\YI{D}{j}$ (Definition~\ref{d:space}), of rank \m{r(D)+j\,\tD{D}}, which for \m{j\ge m(D)} is the standard definite
   space; the space of forms of principal level on $\Ys{D}{0}$ with its representation of $\GD{D}$
   (Definition~\ref{d:forms});
 \item from the units \emph{Columns} and \emph{Exchange} (Chapters~V and~VII): the set $\PiD{D}$ of the places of
@@ -386,12 +387,12 @@ the rank~$r$, the thick set, the primes \m{g_0\ne g_1} and the integer $\pi_g$ o
 \end{enumerate}
 \end{setting}
 
-The left side of the identity is \emph{indefinite}: $\iot{\vartheta}$ is the composite of $m$ theta lifts
-$\Ys{D}{0}\to\Ys{D}{1}\to\dots\to\Ys{D}{m}$, the $j$-th formed with the character of the $j$-th power
+The left side of the identity is \emph{indefinite}: $\iot{\vartheta}$ is the composite of $m(D)$ theta lifts
+$\Ys{D}{0}\to\Ys{D}{1}\to\dots\to\Ys{D}{m(D)}$, the $j$-th formed with the character of the $j$-th power
 of~$\vartheta$, applied to forms of principal level on the indefinite space $\Ys{D}{0}$
 (Definition~\ref{d:chain}). The right side is \emph{definite}: $\Bmu{D}{\vartheta}{\Psi}$ is a finite combination,
-with coefficients~$\Psi$, of composites of $m$ theta lifts $\Xs{D}{0}\to\dots\to\Xs{D}{m}$ of algebraic modular
-forms, followed by the restriction from $\Xs{D}{m}$ to $\Ys{D}{m}$ (Definition~\ref{d:good}).
+with coefficients~$\Psi$, of composites of $m(D)$ theta lifts $\Xs{D}{0}\to\dots\to\Xs{D}{m(D)}$ of algebraic modular
+forms, followed by the restriction from $\Xs{D}{m(D)}$ to $\Ys{D}{m(D)}$ (Definition~\ref{d:good}).
 
 \statement{arith}{\phantomsection\label{t:A}\textbf{Theorem A (the seesaw identity).}\enspace In
 Setting~\ref{s:data} there is one non-zero complex number~$\cD{D}$, depending only on~$D$, such that for every twist $\vartheta$ of~$D$ there is a
@@ -653,24 +654,24 @@ chosen places, a form $F$ being sent by \m{\gamma\in\GD{D}} to~$\gamma F$.
 In Setting~\ref{s:data}:
 \begin{enumerate}[label=(\alph*)]
 \item for a natural number $j$ with \m{j\le2\rhoD{D}+1}, $\gY{j}$ is the grading of $\Ys{D}{j}$ as
-  $\XI{D}{j}$ plus a string of length \m{2\rhoD{D}+1-j=m-1-j} with norm $\ND{D}$, with the bijection onto
+  $\XI{D}{j}$ plus a string of length \m{2\rhoD{D}+1-j=m(D)-1-j} with norm $\ND{D}$, with the bijection onto
   $\YI{D}{j}$ fixed in the unit \emph{Trace} and with the constant
-  $\cst{\gY{j}}=-\bigl(\mathbf{j}\,\gD{D}\,\vpi{P}{\mu}\bigr)^{-1}$, where $\vpi{P}{\mu}$ is the generator of the
+  $\cst{\gY{j}}=-\bigl(\mathbf{j}\,\gD{D}\,\vpi{P}{\mu(D)}\bigr)^{-1}$, where $\vpi{P}{\mu(D)}$ is the generator of the
   different of $\ED{D}$ fixed in Chapter~III;
-\item $\gYlast$ is the grading of the standard space $\Ys{D}{m}$ as a set of \m{\nD{D}{m}-1} elements, the set
-  $\XI{D}{m}$ without its last element, plus a string of length~$0$, with norm $\ND{D}$ and constant~$1$. In the
-  formal text it is given for every number $M$ together with a proof that \m{m=M}.
+\item $\gYlast$ is the grading of the standard space $\Ys{D}{m(D)}$ as a set of \m{\nD{D}{m(D)}-1} elements, the set
+  $\XI{D}{m(D)}$ without its last element, plus a string of length~$0$, with norm $\ND{D}$ and constant~$1$. In the
+  formal text it is given for every number $M$ together with a proof that \m{m(D)=M}.
 \end{enumerate}
 The last element of $\XI{D}{j}$ is called the \emph{point} of~$\XI{D}{j}$, and $\XIo{D}{j}$ is the set $\XI{D}{j}$
 without its point.
 \end{definition}
 \leanline{\lean{gradingY}\sep\lean{lastGrading}}
 
-For \m{j\le m-1} the space $\Ys{D}{j}$ is thus the orthogonal sum of the definite space $\Xs{D}{j}$ and a string of
-length \m{m-1-j}, one vector shorter after each lift. A non-empty string makes the space indefinite (by its
-hyperbolic planes and, for odd length, its middle vector of norm \m{-\ND{D}}). For \m{j=m-1} the string is empty
-and $\Ys{D}{m-1}$ is definite; $\Ys{D}{m}$ is the standard definite space of rank \m{\nD{D}{m}-1}, whose index
-set the grading $\gYlast$ identifies with~$\XIo{D}{m}$.
+For \m{j\le m(D)-1} the space $\Ys{D}{j}$ is thus the orthogonal sum of the definite space $\Xs{D}{j}$ and a string of
+length \m{m(D)-1-j}, one vector shorter after each lift. A non-empty string makes the space indefinite (by its
+hyperbolic planes and, for odd length, its middle vector of norm \m{-\ND{D}}). For \m{j=m(D)-1} the string is empty
+and $\Ys{D}{m(D)-1}$ is definite; $\Ys{D}{m(D)}$ is the standard definite space of rank \m{\nD{D}{m(D)}-1}, whose index
+set the grading $\gYlast$ identifies with~$\XIo{D}{m(D)}$.
 
 \begin{definition}[one lift of the indefinite chain]\label{d:lift}
 In Setting~\ref{s:data} let $\vartheta$ be a tame character of $D$ and $j$ a natural number.
@@ -703,10 +704,10 @@ In Setting~\ref{s:data} let $\vartheta$ be a tame character of $D$ and $j$ a nat
 In Setting~\ref{s:data} let $\vartheta$ be a tame character of~$D$. For a natural number $j$ and a form $F$ of
 principal level on~$\Ys{D}{0}$,
 \[\chainY{\vartheta}{j}{(F)}\;=\;\liftY{\vartheta}{j-1}{\bigl(\cdots\liftY{\vartheta}{0}{(F)}\cdots\bigr)}\in\FormY{j}\]
-is the composite of the first $j$ lifts. The space $\Ys{D}{m}$ is definite and standard, and its forms of the type
-of $\FormY{m}$ are identified with algebraic modular forms on $\Ys{D}{m}$; \m{\iot{\vartheta}} is the linear map
+is the composite of the first $j$ lifts. The space $\Ys{D}{m(D)}$ is definite and standard, and its forms of the type
+of $\FormY{m(D)}$ are identified with algebraic modular forms on $\Ys{D}{m(D)}$; \m{\iot{\vartheta}} is the linear map
 that sends a form $F$ of principal level on $\Ys{D}{0}$ to the algebraic modular form that corresponds to
-$\chainY{\vartheta}{m}{(F)}$.
+$\chainY{\vartheta}{m(D)}{(F)}$.
 \end{definition}
 \leanline{\lean{liftChainY}\sep\lean{decl}}
 
@@ -714,16 +715,16 @@ $\chainY{\vartheta}{m}{(F)}$.
 In Setting~\ref{s:data} let $\vartheta$ be a tame character of~$D$.
 \begin{enumerate}[label=(\alph*)]
 \item \m{\lastRes{\vartheta}} is the group of the families \m{\kappa=(\kappa_w)}, indexed by the chosen places and
-  the places of $\Qs{\vartheta}$, of matrices $\kappa_w\in\GL_{\YI{D}{m}}(\mathbb{F}_w)$ that are block upper
-  triangular for the blocks of $\YI{D}{m}$ and equal to~$1$ at the chosen places.
+  the places of $\Qs{\vartheta}$, of matrices $\kappa_w\in\GL_{\YI{D}{m(D)}}(\mathbb{F}_w)$ that are block upper
+  triangular for the blocks of $\YI{D}{m(D)}$ and equal to~$1$ at the chosen places.
 \item For \m{\kappa\in\lastRes{\vartheta}}, \m{\lastChar{\vartheta}{\kappa}} is the product, over these places $w$
-  and over \m{\nu\in\{1,\dots,m\}}, of the values of \m{\ltame{\vartheta}{\nu-1}} at $w$ on the determinant of the
+  and over \m{\nu\in\{1,\dots,m(D)\}}, of the values of \m{\ltame{\vartheta}{\nu-1}} at $w$ on the determinant of the
   $\nu$-th diagonal block of~$\kappa_w$.
 \item For a form $F$ of principal level on~$\Ys{D}{0}$, \m{\iotL{\vartheta}{(F)}} is \m{\iot{\vartheta}(F)},
-  regarded as an element of the space of the algebraic modular forms on $\Ys{D}{m}$ on which every element of
-  $\Kz{\Ys{D}{m}}$ with reductions \m{\kappa\in\lastRes{\vartheta}} acts by~\m{\lastChar{\vartheta}{\kappa}}
+  regarded as an element of the space of the algebraic modular forms on $\Ys{D}{m(D)}$ on which every element of
+  $\Kz{\Ys{D}{m(D)}}$ with reductions \m{\kappa\in\lastRes{\vartheta}} acts by~\m{\lastChar{\vartheta}{\kappa}}
   (Proposition~\ref{p:equiv} shows that it lies there).
-\item For \m{\gamma\in\GD{D}}, \m{\groupLift{\vartheta}{\gamma}} is a chosen element of $\Kz{\Ys{D}{m}}$ whose
+\item For \m{\gamma\in\GD{D}}, \m{\groupLift{\vartheta}{\gamma}} is a chosen element of $\Kz{\Ys{D}{m(D)}}$ whose
   reduction is the block diagonal matrix with blocks $\gamma_w$ and $1$ at every chosen place~$w$, and $1$ at the
   places of~$\Qs{\vartheta}$.
 \end{enumerate}
@@ -749,7 +750,7 @@ translate of the finite component, determined by the class of~$a$ and by~$\eta$,
 \m{K^{\mathrm{pr}}_{\mathsf{S}}} at the chosen places, and $0$ otherwise. The \emph{column coordinates}
 $\mathrm{cc}_{\mathsf{S}}$ send an algebraic modular form on $X_0$ of level $K_{\mathsf{S}}$ to the vector of the
 Bessel coordinates of its values at representatives of the classes, the Weyl coordinates being changed to Bessel
-coordinates by a fixed linear isomorphism~$\mathsf{A}$.
+coordinates by a fixed linear isomorphism~$\mathfrak{J}$.
 \end{setting}
 
 \begin{definition}[columns, the Poincar\'e series and the projection to rows]\label{d:poin}
@@ -800,7 +801,7 @@ In Setting~\ref{s:data}, for a natural number $j$:
   $\Stg{D}{j}\to\Stg{D}{j+1}$;
 \item $\Tr{D}$ is the set of the tuples \m{t=(t_j)_{j\in\NN}} of finite adelic matrices $t_j$ with rows
   $\XI{D}{j+1}$ and columns~$\XI{D}{j}$; for a natural number $q$, $\Tadm{D}{q}$ is the set of the $t$ for which
-  \m{\pi_g\cdot t_j} is integral at every place not dividing~$q$, for all~$j$ (the weight is~$\pi_g$, the conjugate of
+  \m{\pi_g(D)\cdot t_j} is integral at every place not dividing~$q$, for all~$j$ (the weight is~$\pi_g(D)$, the conjugate of
   $\piGb{D}$); \m{\tdat{D}{t}{j}} is the
   normalised vacuum of \m{\Hom(\Xs{D}{j},\Xs{D}{j+1})} translated by \m{\varrho_f(t_j)};
 \item for data \m{\Phi=(\Phi_j)}, $\chn{D}{\vartheta}{\Phi}{j}\colon\Stg{D}{0}\to\Stg{D}{j}$ is the composite of
@@ -809,7 +810,7 @@ In Setting~\ref{s:data}, for a natural number $j$:
   composite of the first $p$ pairs of lifts, where a pair with datum $s\tensor s'$ is the lift with $s'$ after the
   lift with~$s$, extended linearly; for a finitely supported $\Psi\colon\Tr{D}\to\CC$,
   $\chcomb{D}{\vartheta}{\Psi}{j}=\sum_t\Psi(t)\,\chn{D}{\vartheta}{\tdat{D}{t}{\cdot}}{j}$;
-\item $\resY{D}\colon\Stg{D}{m}\to\{\text{algebraic modular forms on }\Ys{D}{m}\}$ is the restriction of the unit
+\item $\resY{D}\colon\Stg{D}{m(D)}\to\{\text{algebraic modular forms on }\Ys{D}{m(D)}\}$ is the restriction of the unit
   \emph{Columns}: restriction to the block diagonal elements \m{\operatorname{diag}(h,1)}, followed by a branching
   matrix and multiplication by a power of the conjugates of~$\piN{D}$.
 \end{enumerate}
@@ -836,18 +837,18 @@ formed with the family \m{\tdat{D}{t}{\cdot}=(\tdat{D}{t}{j})_{j}} of the transl
 \begin{definition}[good data and the map $\Bmu{D}{\vartheta}{\Psi}$; recalled from the units \emph{Columns} and
 \emph{Exchange}]\label{d:good}
 In Setting~\ref{s:data} let $\vartheta$ be a tame character of $D$ and $\Psi\colon\Tr{D}\to\CC$ finitely supported.
-The map $\Bmu{D}{\vartheta}{\Psi}$ from $\Col{D}$ to the algebraic modular forms on $\Ys{D}{m}$ is
-$\varphi\mapsto\resY{D}\bigl(\chcomb{D}{\vartheta}{\Psi}{m}(\varphi)\bigr)$. For a twist $\vartheta$ of~$D$ the
+The map $\Bmu{D}{\vartheta}{\Psi}$ from $\Col{D}$ to the algebraic modular forms on $\Ys{D}{m(D)}$ is
+$\varphi\mapsto\resY{D}\bigl(\chcomb{D}{\vartheta}{\Psi}{m(D)}(\varphi)\bigr)$. For a twist $\vartheta$ of~$D$ the
 function $\Psi$ is a \emph{good datum for~$\vartheta$} if
 \begin{enumerate}[label=(\roman*)]
 \item its support lies in \m{\Tadm{D}{\lvn{\vartheta}\ND{D}}}, its values lie in \m{\Oaw{\lvn{\vartheta}}}, and if
-  \m{\Qs{\vartheta}=\emptyset}, then $\sum_t|\sigma(\Psi(t))|\le\exp(x^{60})$ for every field automorphism
+  \m{\Qs{\vartheta}=\emptyset}, then $\sum_t|\sigma(\Psi(t))|\le\exp(x(D)^{60})$ for every field automorphism
   $\sigma$ of~$\CC$;
 \item it is \emph{jointly invariant}: for every tuple \m{(a_j)} with \m{a_j\in\Kst{D}{j}} and \m{a_j=1} for
-  \m{j\ge m}, and every linear map $\beta$ on the tensor product of the data spaces of the first $m$ lifts,
-  $\sum_t\Psi(t)\,\beta\bigl(\bigotimes_{j<m}\omega(a_j,a_{j+1})\tdat{D}{t}{j}\bigr)=\sum_t\Psi(t)\,\beta\bigl(\bigotimes_{j<m}\tdat{D}{t}{j}\bigr)$;
+  \m{j\ge m(D)}, and every linear map $\beta$ on the tensor product of the data spaces of the first $m(D)$ lifts,
+  $\sum_t\Psi(t)\,\beta\bigl(\bigotimes_{j<m(D)}\omega(a_j,a_{j+1})\tdat{D}{t}{j}\bigr)=\sum_t\Psi(t)\,\beta\bigl(\bigotimes_{j<m(D)}\tdat{D}{t}{j}\bigr)$;
 \item for every \m{\varphi\in\Stg{D}{0}}:
-  \[\chcomb{D}{\vartheta}{\Psi}{m}(\varphi)=\sum_t\Psi(t)\,\chnn{D}{\vartheta}{\ptr{D}{\mathsf{P}_\Pi\tdat{D}{t}{\cdot}}{\cdot}}{\rhoD{D}+1}(\varphi),\]
+  \[\chcomb{D}{\vartheta}{\Psi}{m(D)}(\varphi)=\sum_t\Psi(t)\,\chnn{D}{\vartheta}{\ptr{D}{\mathsf{P}_\Pi\tdat{D}{t}{\cdot}}{\cdot}}{\rhoD{D}+1}(\varphi),\]
   where $\mathsf{P}_\Pi$ is the projection of the finite part to the vectors that are vacua at the places of
   $\PiD{D}$ and their conjugates, applied to every member of the family \m{\tdat{D}{t}{\cdot}}, and the paired
   data are the pair translates of Definition~\ref{d:redvac}.
@@ -884,7 +885,7 @@ In Setting~\ref{s:data}:
   finite evaluation, in the sense of the note \emph{Two consecutive theta lifts}, of the middle arrow pair of the
   gradings $\gY{2i},\gY{2i+1},\gY{2i+2}$ if \m{i<\rhoD{D}}, of the last arrow pair of
   $\gY{2\rhoD{D}},\gY{2\rhoD{D}+1},\gYlast$ formed with $\piN{D}$ if \m{i=\rhoD{D}}, and $0$ if \m{i>\rhoD{D}};
-\item $\cutB=\gD{D}^{\,\fD{D}\,\nD{D}{m}^{2}}$;
+\item $\cutB=\gD{D}^{\,\fD{D}\,\nD{D}{m(D)}^{2}}$;
 \item for a tame character~$\vartheta$, a tuple \m{y=(y_j)} of finite points \m{y_j\in G_f(\Ys{D}{j})} and a natural
   number~$j$, $\tUps{\vartheta}{y}{j}=\pW{\nu}(y_j,y_{j+1})\,\ups{\vartheta}{j}$ with
   \m{\nu=\muc{D}{\vartheta^{j+1}}{j+1}};
@@ -935,21 +936,21 @@ property.
 \statement{ana}{\textbf{Inputs 2 (other units and the other notes of this unit).}\phantomsection\inputslabel{2}{in:units}
 \enspace In Setting~\ref{s:data}:
 \begin{enumerate}[label=(\alph*)]
-\item (\emph{Trace}, unit~140) for \m{j<m} the frame of $\Ys{D}{j}$ has finite part \m{\Lambda_j\,k_j} with
+\item (\emph{Trace}, unit~140) for \m{j<m(D)} the frame of $\Ys{D}{j}$ has finite part \m{\Lambda_j\,k_j} with
   $\Lambda_j$ the graded lattice basis of $\gY{j}$ for the ideles \m{\ideA{D}=\alpha/\cj{\cgD{D}}}, the principal
-  idele $\piId{D}$ of $\piN{D}$ and the scale $\lsc{D}{j}=(\ideA{D}/\cj{\ideA{D}})^{\lceil(m-j)/2\rceil}$, and $k_j$
+  idele $\piId{D}$ of $\piN{D}$ and the scale $\lsc{D}{j}=(\ideA{D}/\cj{\ideA{D}})^{\lceil(m(D)-j)/2\rceil}$, and $k_j$
   integral with integral inverse and congruent to $1$ at the chosen places; here $\cgD{D}$ is a finite idele
   generating the ideal of $\piGb{D}$, equal to $1$ at the places not dividing it, and $\piId{D}$ is the finite
   idele with the components of~$\piN{D}$. If $w$ or $\cj w$ lies in $\Qs{\vartheta}$ for a tame
   character $\vartheta$, then $w$ divides $\lvn{\vartheta}$ and divides neither $\piGb{D}$ nor $\ND{D}$. Moreover
-  \m{m=2\rhoD{D}+2}.
+  \m{m(D)=2\rhoD{D}+2}.
 \item (\emph{Columns}, unit~145) $\PiD{D}$ is a split level for $\ND{D}$: it is disjoint from its conjugate, the
   places above $\ND{D}$ are those of $\PiD{D}$ and their conjugates, and $\ND{D}$ is a uniformiser at each of them.
   For every \m{w\in\PiD{D}}, every ramified column has the form \m{\psi-\zw{D}{w}\psi} with \m{\psi\in\Col{D}}.
   If \m{t\in\Tadm{D}{q}} and $S$ is a set of places prime to $q$ whose conjugates are not chosen, then
   $\tdat{D}{t}{j}$ is fixed by the projection to the vectors that are vacua at the places of $S$ and their
   conjugates.
-\item (\emph{Exchange}, unit~147) \m{|\YI{D}{j}|\le\nD{D}{m}} for \m{j\le m}. For \m{j<m} the parameters, weights
+\item (\emph{Exchange}, unit~147) \m{|\YI{D}{j}|\le\nD{D}{m(D)}} for \m{j\le m(D)}. For \m{j<m(D)} the parameters, weights
   and signs of $\Ys{D}{j}$ and $\Ys{D}{j+1}$ correspond, in the sense required by Inputs~\ref{in:lib}(e).
 \end{enumerate}}
 
@@ -970,14 +971,14 @@ property.
   admissible filling data as in Setting~\ref{s:filling}, a form $z$ on $V$ and a subgroup $\Delta$ of $\Gamma(V)$,
   the product of $z$ and $\mathrm{P}_{\mathsf{S}}(\phi,\Delta)$ is integrable on \m{\Delta\backslash G(V)}, with
   integral $\sum_a\phi_a\int_{G(V)}z\cdot\mathrm{cb}_a$. \emph{The last stage}: there is a linear map $R$ from
-  $\Stg{D}{m}$ to $\FormY{m}$ such that (1) for all tame $\vartheta$, finitely supported $\Psi$, forms $F$ of
+  $\Stg{D}{m(D)}$ to $\FormY{m(D)}$ such that (1) for all tame $\vartheta$, finitely supported $\Psi$, forms $F$ of
   principal level and columns~$\varphi$, if
-  $\chainY{\vartheta}{m}{(F)}=R\bigl(\chcomb{D}{\vartheta}{\Psi}{m}(\varphi)\bigr)$ then
+  $\chainY{\vartheta}{m(D)}{(F)}=R\bigl(\chcomb{D}{\vartheta}{\Psi}{m(D)}(\varphi)\bigr)$ then
   $\iot{\vartheta}(F)=\Bmu{D}{\vartheta}{\Psi}(\varphi)$; (2) for every linear functional $\mathsf{t}$ on the
-  values of forms of stage~$m$ there is a complex number $C_{\mathsf{t}}$ such that for every \m{\Xi\in\FormY{m}},
-  every \m{\psi\in\Stg{D}{m}} and every function $F$ on \m{G(\Ys{D}{m})} with
+  values of forms of stage~$m(D)$ there is a complex number $C_{\mathsf{t}}$ such that for every \m{\Xi\in\FormY{m(D)}},
+  every \m{\psi\in\Stg{D}{m(D)}} and every function $F$ on \m{G(\Ys{D}{m(D)})} with
   $F(\incl{\gYlast}(h))=\coef{\mathsf{t}}{\psi}(\operatorname{diag}(h,1))$ for all~$h$:
-  $\int_{[G(\Ys{D}{m})]}F\,\cj\Xi=C_{\mathsf{t}}\cdot\langle\Xi,R\psi\rangle$. Here
+  $\int_{[G(\Ys{D}{m(D)})]}F\,\cj\Xi=C_{\mathsf{t}}\cdot\langle\Xi,R\psi\rangle$. Here
   $\coef{\mathsf{t}}{\psi}(g)=\mathsf{t}\bigl(g_\infty^{-1}\psi(g_f)\bigr)$ is the \emph{coefficient} of $\psi$
   at~$\mathsf{t}$, and $\langle\,,\rangle$ the Petersson product.
 \end{enumerate}}
@@ -1020,7 +1021,7 @@ In Setting~\ref{s:data} let $\vartheta$ be a tame character of~$D$ and $j$ a nat
 \item For every place \m{w\in\Qs{\vartheta}}, the component of \m{\psic{D}{\vartheta}{j}} at $w$ is
   $\vartheta^{\mathrm{t}}_w$.
 \item $\levelY{\vartheta}{j}\subseteq\Kch{D}{\Ys{D}{j}}$.
-\item If \m{j<m}, then the datum \m{\datY{\vartheta}{j}} is an arrow, for the kernel \m{\kerY{\vartheta}{j}}, from the
+\item If \m{j<m(D)}, then the datum \m{\datY{\vartheta}{j}} is an arrow, for the kernel \m{\kerY{\vartheta}{j}}, from the
   type of \m{\FormY{j}} to the type of \m{\FormY{j+1}}, and for the pair with the two groups exchanged it is an arrow
   from the type of \m{\cj{\FormY{j+1}}} to the type of \m{\cj{\FormY{j}}} (Inputs~\ref{in:lib}(c)).
 \end{enumerate}
@@ -1094,17 +1095,17 @@ only if they are congruent modulo each of its prime factors, which are distinct.
 
 \begin{proposition}[the chain is equivariant]\label{p:equiv}
 In Setting~\ref{s:data} let $\vartheta$ be a tame character of~$D$, \m{\gamma\in\GD{D}}, $F$ a form of principal
-level on~$\Ys{D}{0}$ and \m{k\in\Kz{\Ys{D}{m}}}, and let \m{g=(g_w)} be the family of the reductions of $k$ at the
+level on~$\Ys{D}{0}$ and \m{k\in\Kz{\Ys{D}{m(D)}}}, and let \m{g=(g_w)} be the family of the reductions of $k$ at the
 chosen places and the places of~$\Qs{\vartheta}$. Assume that every $g_w$ is block upper triangular for the blocks
-of~$\YI{D}{m}$, and that at every chosen place $w$ the diagonal block of number $0$ of $g_w$ is~$\gamma_w$. Then
-\[k\cdot\iot{\vartheta}(F)\;=\;\Bigl(\prod_{w}\prod_{\nu=1}^{m}\ltame{\vartheta}{\nu-1}_w\bigl(\det g_w^{(\nu)}\bigr)\Bigr)\cdot\iot{\vartheta}(\gamma F),\]
+of~$\YI{D}{m(D)}$, and that at every chosen place $w$ the diagonal block of number $0$ of $g_w$ is~$\gamma_w$. Then
+\[k\cdot\iot{\vartheta}(F)\;=\;\Bigl(\prod_{w}\prod_{\nu=1}^{m(D)}\ltame{\vartheta}{\nu-1}_w\bigl(\det g_w^{(\nu)}\bigr)\Bigr)\cdot\iot{\vartheta}(\gamma F),\]
 where \m{k\,\cdot} is right translation of algebraic modular forms and $g_w^{(\nu)}$ the $\nu$-th diagonal block
 of~$g_w$.
 \end{proposition}
 \begin{proof}
 The identification of forms on the definite space with algebraic modular forms commutes with right translation,
-so the claim is an identity for $\chainY{\vartheta}{m}{(F)}$. We prove it for $\chainY{\vartheta}{j}{(F)}$ and
-every $j$ for which the data of the first $j$ lifts are arrows, by induction on~$j$; for \m{j=m} this is
+so the claim is an identity for $\chainY{\vartheta}{m(D)}{(F)}$. We prove it for $\chainY{\vartheta}{j}{(F)}$ and
+every $j$ for which the data of the first $j$ lifts are arrows, by induction on~$j$; for \m{j=m(D)} this is
 Lemma~\ref{l:tame}(iii). For \m{j=0} the chain is the identity, the product is empty, and $k$ acts on a form of
 principal level through its reductions at the chosen places, which are~$\gamma$. For the step let $g'_w$ be the
 upper left block of $g_w$, on the indices of~$\YI{D}{j}$. It is block upper triangular, and
@@ -1174,7 +1175,7 @@ In Setting~\ref{s:filling}, with Weil data for~$E$ and $\mathsf{S}$ admissible i
 \m{u\in\Uni{\mathcal{Y}}}, \m{a\in G(X_0)} and \m{h\in G(V)} with finite component in~$K^{\mathrm{pr}}_{\mathsf{S}}$.
 Then
 \[\mathrm{P}_{\mathsf{S}}\bigl(\mathrm{cc}_{\mathsf{S}}(\psi),\Besr{\mathcal{Y}}\bigr)\bigl(u\,\incl{\mathcal{Y}}(a)\,h\bigr)
-=\psi_E\Bigl(-\frac{\sigma(u)}{g_{\mathsf{S}}\varpi_{\mathsf{S}}}\Bigr)\cdot\Bigl\langle\mathsf{A}\bigl(a_\infty^{-1}\psi(a_f\eta)\bigr),\,W(h_\infty)\Bigr\rangle ,\]
+=\psi_E\Bigl(-\frac{\sigma(u)}{g_{\mathsf{S}}\varpi_{\mathsf{S}}}\Bigr)\cdot\Bigl\langle\mathfrak{J}\bigl(a_\infty^{-1}\psi(a_f\eta)\bigr),\,W(h_\infty)\Bigr\rangle ,\]
 where $\sigma(u)$ is the sum of the entries of $u$ just above the diagonal along the frame of the shape, in the
 coordinates of the filling data, $a_\infty^{-1}$ acts on the Weyl coordinates of the weight, and
 $\langle\,,\rangle$ is the bilinear dot product of coordinate vectors.
@@ -1183,7 +1184,7 @@ $\langle\,,\rangle$ is the bilinear dot product of coordinate vectors.
 Write \m{a_f\eta=\gamma\,\mathsf{g}\,k} with $\gamma$ a rational point of~$X_0$, $\mathsf{g}$ the chosen
 representative of the class of \m{a_f\eta} and \m{k\in K_{\mathsf{S}}}. \emph{First}, if a point $g$ has finite
 component, translated by $\mathsf{g}$ and~$\eta$, in the principal level, then
-$\mathrm{P}_{\mathsf{S}}(\mathrm{cc}_{\mathsf{S}}(\psi),\Besr{\mathcal{Y}})(g)=\langle\mathsf{A}(\psi(\mathsf{g})),W(g_\infty)\rangle$:
+$\mathrm{P}_{\mathsf{S}}(\mathrm{cc}_{\mathsf{S}}(\psi),\Besr{\mathcal{Y}})(g)=\langle\mathfrak{J}(\psi(\mathsf{g})),W(g_\infty)\rangle$:
 a term \m{\mathrm{cb}_{a'}(\gamma'g)} with \m{\gamma'\in\Besr{\mathcal{Y}}} can be non-zero only if $a'$ belongs to
 the class of $\mathsf{g}$ and $\gamma'$ comes from the group of the rational unipotent elements that this class
 conjugates into the principal level; so the sum over the classes reduces to this class, and over that group the
@@ -1192,7 +1193,7 @@ unipotent group (Inputs~\ref{in:units}(d), fact~(3)), there is a rational unipot
 part of \m{\varsigma u}, conjugated by~$a_f\eta$, lies in the principal level. By Lemma~\ref{l:poinbasic}(i) the
 series is unchanged if its argument is multiplied on the left by
 $\varsigma$ and by \m{\incl{\mathcal{Y}}(\gamma^{-1})}, and the first step applies to the new point. The Bessel
-vector transforms under the real points of $X_0$ by the Weyl representation, which $\mathsf{A}$ intertwines, and
+vector transforms under the real points of $X_0$ by the Weyl representation, which $\mathfrak{J}$ intertwines, and
 under the real unipotent part by the character of~$\sigma$; the level of $\psi$ absorbs~$k$; and for a unipotent
 element whose finite part lies in the principal level the value of the character at the real part equals
 $\psi_E(-\sigma/(g_{\mathsf{S}}\varpi_{\mathsf{S}}))$ of the whole element. Since $\sigma$ is additive on products
@@ -1288,7 +1289,7 @@ By strong induction on~$i$, for all $\mathcal{Y}$, $\mathcal{R}$, $\xi^{\star}$.
 functional $\mathsf{t}_0$ such that the function of stage $2i$, on the image of $\incl{\gY{2i}}$ translated by
 \m{(\xi_{2i},y_{2i})}, is the coefficient at $\mathsf{t}_0$ of the chain of $i$ pairs. For \m{i=0} the stage function
 is the Poincar\'e series, and Proposition~\ref{p:normal} with \m{u=1} (so that the character is~$1$) and the
-hypothesis on $y_0$ presents it as $\langle\mathsf{A}(a_\infty^{-1}\varphi(a_f)),W(\xi_0)\rangle$, a linear
+hypothesis on $y_0$ presents it as $\langle\mathfrak{J}(a_\infty^{-1}\varphi(a_f)),W(\xi_0)\rangle$, a linear
 functional of the value of $\varphi$; the central translation in \m{\colco{D}} cancels~$\eta$. For \m{i>0} the claim
 is the induction hypothesis for \m{i-1}, with the grading $\gY{2i}$ and the middle arrow pair. Now unfold twice:
 by Definition~\ref{d:stage} the function of stage \m{2i+2} at the given point is an iterated integral over
@@ -1441,15 +1442,15 @@ integral; and \m{J_V(z_a,z_{l-1-a})} is $1$, or \m{-\mathfrak{N}} at the middle 
 odd, $a$ is the middle index and $w$ or $\cj w$ lies in~$\Sigma$, where it gives only
 $\ord_w\beta_a+\ord_{\cj w}\beta_a\ge-1$. For the middle index the claim is symmetric in $w$ and~$\cj w$, so let
 \m{w\in\Sigma}; then \m{\cj w\ne w}. Suppose the claim fails, so that the sum is~$-1$. Let $\gamma$ be the family with \m{\gamma_{a'}=\beta_{a'}}
-up to the middle index and $\gamma_{a'}=\cj{\beta_{l-1-a'}}^{-1}$ beyond, and $\mathsf{d}$ the diagonal matrix with
+up to the middle index and $\gamma_{a'}=\cj{\beta_{l-1-a'}}^{-1}$ beyond, and $\mathfrak{H}$ the diagonal matrix with
 $1$ on $X$ and $\gamma$ on the string; it is an adapted basis of itself. Since \m{\cj w\ne w}, there is a finite
-point $y$, equal to $1$ outside $w$ and~$\cj w$, such that \m{x_{V,f}\,y\,h} and $\mathsf{d}$ have the same
+point $y$, equal to $1$ outside $w$ and~$\cj w$, such that \m{x_{V,f}\,y\,h} and $\mathfrak{H}$ have the same
 component at~$w$. Choose a pair $(\mathbf{b}',\beta')$ adapted at \m{yh} (Lemma~\ref{l:adapted}(ii)). By
 Lemma~\ref{l:adapted}(vi) its diagonal has the orders of $\gamma$ at~$w$ and those of $\beta$ away from $w$
 and~$\cj w$. At $\cj w$ its orders are at most those of~$\gamma$, by Lemma~\ref{l:adapted}(v) for the matrices
-\m{x_{V,f}\,yh} and~$\mathsf{d}$. Indeed, the matrix that compares the two lattices is
-\m{(x_{V,f}\,yh)^{-1}\mathsf{d}=(x_{V,f}\,yh)^{*}J_V\,\mathsf{d}}, and since \m{x_{V,f}\,yh}
-agrees with $\mathsf{d}$ at~$w$, its component at~$\cj w$ is that of \m{\mathsf{d}^{*}J_V\mathsf{d}}. This matrix
+\m{x_{V,f}\,yh} and~$\mathfrak{H}$. Indeed, the matrix that compares the two lattices is
+\m{(x_{V,f}\,yh)^{-1}\mathfrak{H}=(x_{V,f}\,yh)^{*}J_V\,\mathfrak{H}}, and since \m{x_{V,f}\,yh}
+agrees with $\mathfrak{H}$ at~$w$, its component at~$\cj w$ is that of \m{\mathfrak{H}^{*}J_V\mathfrak{H}}. This matrix
 is the identity on~$X$, and its only non-zero entries on the string are
 \m{\cj{\gamma_{a'}}\gamma_{l-1-a'}=1} off the middle index and \m{-\mathfrak{N}\,\cj{\gamma_a}\gamma_a} at the middle
 index~$a$, whose order at~$\cj w$ is \m{1+\ord_w\beta_a+\ord_{\cj w}\beta_a=0} by the assumed failure. So the
@@ -1461,7 +1462,7 @@ Proposition~\ref{p:orbit} applies to $h$ and \m{yh}: there is \m{k\in\Kz{V}} wit
 $\varsigma=yhkh^{-1}\in\Besf{\mathcal{Y}}$. For this $\varsigma$ and~$w$ the forbidden inclusion holds: for
 \m{a_0\in\Kw{X}{w}}, the conjugate $(\varsigma h)^{-1}\inclf{\mathcal{Y}}(a_0)(\varsigma h)$ is $1$ outside $w$,
 $\cj w$, and at $w$ it is $k^{-1}$ times the conjugate of the block matrix of $a_0$ and~$1$ by
-\m{\mathsf{d}^{-1}x_{V,f}}, times~$k$; the lattice of $\mathsf{d}$ is stable under such block matrices, so
+\m{\mathfrak{H}^{-1}x_{V,f}}, times~$k$; the lattice of $\mathfrak{H}$ is stable under such block matrices, so
 this is integral. This contradicts the assumption.
 \end{proof}
 \leanline{\lean{ideleLogValaddrevnonpos}}
@@ -1538,7 +1539,7 @@ In Setting~\ref{s:data}:
 (i) The ideal is the product of the chosen places, and those above $g_i$ have norm $g_i$ and are $\fD{D}$ in
 number. (ii) Both orders are the multiplicity of $w$ in the ideal of~$\piGb{D}$. (iii) By the self-duality of the
 Weil data, \m{\mathbf{j}\alpha\cj\alpha} has at $w$ the order of the inverse different, which
-\m{\vpi{P}{\mu}^{-1}} generates; so \m{(\mathbf{j}\,\gD{D}\,\vpi{P}{\mu})^{-1}} has the order of
+\m{\vpi{P}{\mu(D)}^{-1}} generates; so \m{(\mathbf{j}\,\gD{D}\,\vpi{P}{\mu(D)})^{-1}} has the order of
 \m{\alpha\cj\alpha/\gD{D}}, and
 $\ideA{D}\cj{\ideA{D}}=\alpha\cj\alpha/(\cgD{D}\cj{\cgD{D}})$, where \m{\cgD{D}\cj{\cgD{D}}} has the order of
 \m{\piGb{D}\cj{\piGb{D}}=\gD{D}} by~(ii). (iv) This is Inputs~\ref{in:units}(a), by the definition of the spaces
@@ -1553,12 +1554,12 @@ In Setting~\ref{s:data} let $\vartheta$ be a tame character of~$D$, $\xi$ and $y
 as in Definition~\ref{d:stage} with \m{y_0\in\Kch{D}{\Ys{D}{0}}}, let \m{\varphi\in\Colram{D}} be a ramified column,
 $j$ a natural number with \m{j\le2\rhoD{D}+1}, and \m{g\in G(\Ys{D}{j})} a point with
 $\unf{\vartheta}{\varphi}{\xi}{y}{j}{\gY{j}}(g)\ne0$. Then
-\[\near{\gY{j}}{\ideA{D}}{\Qs{\vartheta}}{\lfloor(m-j+1)/2\rfloor}{j}{g_f}.\]
+\[\near{\gY{j}}{\ideA{D}}{\Qs{\vartheta}}{\lfloor(m(D)-j+1)/2\rfloor}{j}{g_f}.\]
 \end{proposition}
 \begin{proof}
 By induction on~$j$. For \m{j=0}, Lemma~\ref{l:poinbasic}(ii) moves $g_f$ into the principal level by an element of
 the finite Bessel group, and Lemma~\ref{l:nearzero} applies, by Lemma~\ref{l:vals}(iv) with
-$\lsc{D}{0}=(\ideA{D}/\cj{\ideA{D}})^{\lfloor(m+1)/2\rfloor}$. For the step from $j$ to \m{j+1}: the value at $g$ is an
+$\lsc{D}{0}=(\ideA{D}/\cj{\ideA{D}})^{\lfloor(m(D)+1)/2\rfloor}$. For the step from $j$ to \m{j+1}: the value at $g$ is an
 integral over \m{\varsigma\in[\Bes{\gY{j}}]} of the stage function at \m{\varsigma\cdot(\xi_j,y_j)} times a constant
 term, so both factors are non-zero for some~$\varsigma$. The induction hypothesis at that point is hypothesis (a) of
 Proposition~\ref{p:step}, which we apply with \m{\mathfrak{a}=\ideA{D}}, \m{Q=\Qs{\vartheta}}, the datum
@@ -1796,12 +1797,12 @@ In Setting~\ref{s:data} let $i$ be a natural number with \m{i\le\rhoD{D}}. Then 
 evaluation for $\ND{D}$, $\PiD{D}$ and $\piGb{D}$ in the sense of the note \emph{Two consecutive theta lifts}: there is
 a complex number $C_i$ such that for every natural number $n$ prime to $\ND{D}$, every proposition $p$ and every
 finite vector $t_0$ of $\Hom(\Ys{D}{2i+1},\Ys{D}{2i}^{-}\oplus\Ys{D}{2i+2})$ for which \m{\piGb{D}\,t_0} is integral
-on the rows of the first summand and \m{\pi_g\,t_0} on the rows of the second, at all places not
+on the rows of the first summand and \m{\pi_g(D)\,t_0} on the rows of the second, at all places not
 dividing~$n$ (two conjugate weights),
 \[\begin{gathered}\pairEvalY{i}\bigl(\varrho_f(t_0)\mathrm{vac}\bigr)\in\Adm{v}{\mathcal{I}_n}{n}{d_i}{p}{1},\\
 v(t_1,t_2)=C_i\cdot\transum{\XIo{D}{2i}}{\XI{D}{2i+1}}{\PiD{D}}{\ND{D}}{\XIo{D}{2i+2}}\bigl(\varrho_f(t_1)\mathrm{vac}\tensor\varrho_f(t_2)\mathrm{vac}\bigr),\end{gathered}\]
-where $\mathcal{I}_n$ is the set of the pairs of finite matrices \m{(t_1,t_2)} with \m{\pi_g\,t_1} and
-\m{\pi_g\,t_2} integral at the places not dividing~$n$, and $d_i$ is the order of \m{\Oh/\piGb{D}} to the
+where $\mathcal{I}_n$ is the set of the pairs of finite matrices \m{(t_1,t_2)} with \m{\pi_g(D)\,t_1} and
+\m{\pi_g(D)\,t_2} integral at the places not dividing~$n$, and $d_i$ is the order of \m{\Oh/\piGb{D}} to the
 power $(\nD{D}{2i}+\nD{D}{2i+2})\cdot\nD{D}{2i+1}$.
 \end{proposition}
 \begin{proof}
@@ -1813,19 +1814,19 @@ $\ND{D}$ is split and squarefree along it with the principal idele $\piId{D}$ of
 \m{(\ideA{D},\piId{D},\lsc{D}{2i+1})} (Lemma~\ref{l:vals}(iv)). The integral adele $\beta$ is~$\piGb{D}$, and
 \m{\delta=\cj{\cgD{D}}^{-1}\cgD{D}}, of norm one, satisfies
 \m{\delta=(\cj\alpha/\alpha)\cdot(\ideA{D}/\cj{\ideA{D}})} because \m{\ideA{D}=\alpha/\cj{\cgD{D}}}. The family
-$\kappa$ is $1$ at every index except the point of $\XI{D}{m}$ in the last pair, where it is~$\delta$. At the
+$\kappa$ is $1$ at every index except the point of $\XI{D}{m(D)}$ in the last pair, where it is~$\delta$. At the
 places above $\ND{D}$, \m{\delta=1} and $\piGb{D}$ is a unit, because chosen places do not divide~$\ND{D}$
-(Lemma~\ref{l:vals}(ii)); and \m{\pi_g\kappa_b} and \m{\piGb{D}\kappa_b} are integral, $\delta$ having at every
-place the order of \m{\piGb{D}/\pi_g}. \emph{The hypothesis on weights}: the zero part of the middle pair joins
-only indices that carry the same weight; that of the last pair also joins the point of $\XI{D}{m}$ to the only
-string vector of~\m{\gY{2\rhoD{D}}}, where the two weights are $\piGb{D}$ and \m{\pi_g\delta}, of the same absolute
+(Lemma~\ref{l:vals}(ii)); and \m{\pi_g(D)\kappa_b} and \m{\piGb{D}\kappa_b} are integral, $\delta$ having at every
+place the order of \m{\piGb{D}/\pi_g(D)}. \emph{The hypothesis on weights}: the zero part of the middle pair joins
+only indices that carry the same weight; that of the last pair also joins the point of $\XI{D}{m(D)}$ to the only
+string vector of~\m{\gY{2\rhoD{D}}}, where the two weights are $\piGb{D}$ and \m{\pi_g(D)\delta}, of the same absolute
 value at every place: this is the reason for \m{\kappa=\delta} there. \emph{The hypothesis on lattices}: scaled
 neighbour vectors land in the lattices of the outer spaces. In the middle pair this is the lattice lemma of that
 note (Lemma~4.3 there) for $\gY{2i}$ and $\gY{2i+2}$, whose scales $\lsc{D}{2i}$ and $\lsc{D}{2i+2}$ are the powers
 of \m{\ideA{D}/\cj{\ideA{D}}} with exponents \m{\rhoD{D}-i+1} and \m{\rhoD{D}-i} (Lemma~\ref{l:vals}(iv)). In the
 last pair it is the same lemma for \m{\gY{2\rhoD{D}}}, with exponent~$1$, applied to the sum of the two congruences
 of a neighbour vector, one of them multiplied by the unit $\varepsilon$ with \m{\cj\varepsilon\varepsilon=-1}; the
-frame of the standard space $\Ys{D}{m}$ is~$1$.
+frame of the standard space $\Ys{D}{m(D)}$ is~$1$.
 \end{proof}
 \leanline{\lean{isAdmissibleEvalpairEvalY}}
 
@@ -1833,7 +1834,7 @@ frame of the standard space $\Ys{D}{m}$ is~$1$.
 In Setting~\ref{s:data} there is a complex number $C$ such that for every tame character $\vartheta$ of $D$ and
 every tuple \m{y=(y_j)} of finite points with $y_j\in\Kaw{\lvn{\vartheta}}{\Ys{D}{j}}$ for all~$j$:
 \[\begin{gathered}\evD{\vartheta}{y}{\rhoD{D}}\tensor\dots\tensor\evD{\vartheta}{y}{0}\\
-{}\in\Adm{C\cdot\redvac{D}{\cdot}}{\Tadm{D}{\lvn{\vartheta}}}{\lvn{\vartheta}}{\cutB^{\,2m}}{\Qs{\vartheta}=\emptyset}{1}.\end{gathered}\]
+{}\in\Adm{C\cdot\redvac{D}{\cdot}}{\Tadm{D}{\lvn{\vartheta}}}{\lvn{\vartheta}}{\cutB^{\,2m(D)}}{\Qs{\vartheta}=\emptyset}{1}.\end{gathered}\]
 \end{proposition}
 \begin{proof}
 Write \m{n=\lvn{\vartheta}}. \emph{Each moved datum.} \m{\ups{\vartheta}{j}} is named by an indicator modulo the
@@ -1849,7 +1850,7 @@ value~$1$. So $\tUps{\vartheta}{y}{j}$ is such a combination. \emph{Each pair.} 
 the arrow product of two translated vacua is a root of unity times a translated vacuum of
 $\Hom(\Ys{D}{2i+1},\Ys{D}{2i}^{-}\oplus\Ys{D}{2i+2})$, at the vector with rows \m{-\varepsilon\cj{t}} on the first
 summand and $t'$ on the second, which satisfies the integrality of Proposition~\ref{p:evalpair}: the conjugated
-block has the weight~$\piGb{D}$, the other block the weight~$\pi_g$. Applying
+block has the weight~$\piGb{D}$, the other block the weight~$\pi_g(D)$. Applying
 \m{\pairEvalY{i}} and Proposition~\ref{p:evalpair} (with $n$, prime to $\ND{D}$), $\evD{\vartheta}{y}{i}$ is an
 admissible combination of the vectors \m{v(t_1,t_2)} of that proposition, each of them $C_i$ times the translate
 sum of the pair~$i$ applied to a tensor of two translated vacua.
@@ -1857,8 +1858,8 @@ sum of the pair~$i$ applied to a tensor of two translated vacua.
 the product of the denominators and of the sizes; the pure tensor of the vectors \m{v(t_1,t_2)} of the pairs is
 \m{\prod_iC_i} times a reduced vacuum, up to the normalisation of the vacuum, which is absorbed in~$C$. The
 denominators: all are powers of the order of \m{\Oh/\piGb{D}}, which is \m{\gD{D}^{\fD{D}}} (Lemma~\ref{l:vals}(i)),
-with exponents bounded, for each pair, by \m{4\,\nD{D}{m}^{2}}; so each pair contributes a divisor of \m{\cutB^{4}}
-and the \m{\rhoD{D}+1} pairs a divisor of \m{\cutB^{4(\rhoD{D}+1)}=\cutB^{\,2m}}.
+with exponents bounded, for each pair, by \m{4\,\nD{D}{m(D)}^{2}}; so each pair contributes a divisor of \m{\cutB^{4}}
+and the \m{\rhoD{D}+1} pairs a divisor of \m{\cutB^{4(\rhoD{D}+1)}=\cutB^{\,2m(D)}}.
 \end{proof}
 \leanline{\lean{existsisAdmissibleCombreducedVacuum}}
 
@@ -1880,11 +1881,11 @@ term is the tensor of the two data.
 
 \begin{lemma}\label{l:redvaccomb}
 In Setting~\ref{s:data} let $q$ be a natural number, $p$ a proposition and \m{t\in\Tadm{D}{q}}. Then
-\[\begin{gathered}\redvac{D}{t}\in\Adm{v}{\Tadm{D}{q\,\ND{D}}}{q}{1}{p}{\ND{D}^{\,\fD{D}\nD{D}{m}(\rhoD{D}+1)}},\\
+\[\begin{gathered}\redvac{D}{t}\in\Adm{v}{\Tadm{D}{q\,\ND{D}}}{q}{1}{p}{\ND{D}^{\,\fD{D}\nD{D}{m(D)}(\rhoD{D}+1)}},\\
 v(t')=\bigotimes_{i\le\rhoD{D}}\bigl(\tdat{D}{t'}{2i}\tensor\tdat{D}{t'}{2i+1}\bigr).\end{gathered}\]
 \end{lemma}
 \begin{proof}
-Factor by factor: \m{\ptr{D}{\tdat{D}{t}{\cdot}}{i}} is a sum, over at most \m{\ND{D}^{\fD{D}\nD{D}{m}}}
+Factor by factor: \m{\ptr{D}{\tdat{D}{t}{\cdot}}{i}} is a sum, over at most \m{\ND{D}^{\fD{D}\nD{D}{m(D)}}}
 vectors~$y$, of terms with
 coefficient~$1$, and each term is a root of unity times
 $\varrho_f(t_1)\mathrm{vac}\tensor\varrho_f(t_2)\mathrm{vac}$ with $t_1$, $t_2$ the sums of the entries of $t$ and
@@ -1897,27 +1898,27 @@ These translations live at the places above~$\ND{D}$, so the new tuple is admiss
 \begin{proposition}[an invariant combination of reduced vacua is the chain of a good datum]\label{p:good}
 In Setting~\ref{s:data} let $\vartheta$ be a twist of $D$ and let $\mathsf{w}$ be a tensor in the product of the paired data
 spaces of the \m{\rhoD{D}+1} pairs of definite lifts. Assume that
-\[\mathsf{w}\in\Adm{\redvac{D}{\cdot}}{\Tadm{D}{\lvn{\vartheta}}}{\lvn{\vartheta}}{1}{\Qs{\vartheta}=\emptyset}{\cutB^{\,2m}\cdot\cutB^{\,2\rhoD{D}+2}},\]
+\[\mathsf{w}\in\Adm{\redvac{D}{\cdot}}{\Tadm{D}{\lvn{\vartheta}}}{\lvn{\vartheta}}{1}{\Qs{\vartheta}=\emptyset}{\cutB^{\,2m(D)}\cdot\cutB^{\,2\rhoD{D}+2}},\]
 and that for every tuple \m{\mathbf{b}=(\mathbf{b}_j)} with \m{\mathbf{b}_j\in\Kst{D}{j}} and \m{\mathbf{b}_{2\rhoD{D}+2}=1} the tensor $\mathsf{w}$ is fixed by the
 operator
 \[\bigotimes_{i\le\rhoD{D}}\omega(\mathbf{b}_{2i},\mathbf{b}_{2i+1})\tensor\omega(\mathbf{b}_{2i+1},\mathbf{b}_{2i+2}).\]
 Then there is a finitely supported
 $\Psi\colon\Tr{D}\to\CC$ that is a good datum for $\vartheta$ and such that for every \m{\varphi\in\Stg{D}{0}}
-\[\chnn{D}{\vartheta}{\mathsf{w}}{\rhoD{D}+1}(\varphi)=\chcomb{D}{\vartheta}{\Psi}{m}(\varphi),\]
+\[\chnn{D}{\vartheta}{\mathsf{w}}{\rhoD{D}+1}(\varphi)=\chcomb{D}{\vartheta}{\Psi}{m(D)}(\varphi),\]
 the left side being the chain of pairs extended linearly to tensors.
 \end{proposition}
 \begin{proof}
 Substitute Lemma~\ref{l:redvaccomb} into the combination~$\mathsf{w}$: this gives a finitely supported $\Psi$ on
 \m{\Tadm{D}{\lvn{\vartheta}\ND{D}}} with values in \m{\Oaw{\lvn{\vartheta}}} and
 $\mathsf{w}=\sum_{t}\Psi(t)\bigotimes_i(\tdat{D}{t}{2i}\tensor\tdat{D}{t}{2i+1})$; if \m{\Qs{\vartheta}=\emptyset} its size is
-at most the product of the two sizes, which the comparisons of the data bound by \m{\exp(x^{60})}. This is
+at most the product of the two sizes, which the comparisons of the data bound by \m{\exp(x(D)^{60})}. This is
 condition (i) of Definition~\ref{d:good}. The chain of pairs of a pure tensor of pairs is the chain of the single
-data, so $\chnn{D}{\vartheta}{\mathsf{w}}{\rhoD{D}+1}=\chcomb{D}{\vartheta}{\Psi}{m}$, because \m{m=2(\rhoD{D}+1)}. Joint
-invariance (ii): regrouping the tensor of the $m$ single data into pairs carries the joint action of a tuple $\mathbf{b}$
+data, so $\chnn{D}{\vartheta}{\mathsf{w}}{\rhoD{D}+1}=\chcomb{D}{\vartheta}{\Psi}{m(D)}$, because \m{m(D)=2(\rhoD{D}+1)}. Joint
+invariance (ii): regrouping the tensor of the $m(D)$ single data into pairs carries the joint action of a tuple $\mathbf{b}$
 to the action in the hypothesis, which fixes~$\mathsf{w}$. Condition (iii): let $\mathsf{R}$ be the endomorphism of the
 tensor product of the paired data spaces that is, on the factor of the pair~$i$, the projection
 \m{\mathsf{P}_\Pi\tensor\mathsf{P}_\Pi} followed by the translate sum of that pair (Definition~\ref{d:redvac}); on
-a pure tensor of single data \m{s=(s_j)_{j<m}} it gives the tensor of the pair translates
+a pure tensor of single data \m{s=(s_j)_{j<m(D)}} it gives the tensor of the pair translates
 \m{\ptr{D}{\mathsf{P}_\Pi s}{i}}, \m{i\le\rhoD{D}}. By Lemma~\ref{l:proj}, $\mathsf{R}$ fixes the reduced vacuum of
 every \m{t\in\Tadm{D}{\lvn{\vartheta}}}, hence~$\mathsf{w}$. Applying $\mathsf{R}$ to
 $\mathsf{w}=\sum_{t}\Psi(t)\bigotimes_i(\tdat{D}{t}{2i}\tensor\tdat{D}{t}{2i+1})$ and then the chain of pairs gives~(iii).
@@ -1930,42 +1931,42 @@ $\mathsf{w}=\sum_{t}\Psi(t)\bigotimes_i(\tdat{D}{t}{2i}\tensor\tdat{D}{t}{2i+1})
 \emph{The constants.} Let $C_{\mathrm{v}}$ be the constant of Proposition~\ref{p:redvac}. Let $R$ and the constants
 $C_{\mathsf{t}}$ be as in Inputs~\ref{in:units}(d) (the last stage). For every tuple $\xi$ of real points let
 $\mathsf{t}(\xi)$ be the functional of Proposition~\ref{p:even} for the pair index \m{i=\rhoD{D}}, the grading
-$\gYlast$ of $\Ys{D}{m}$, the last arrow pair, whose finite evaluation is \m{\pairEvalY{\rhoD{D}}} by definition, and
-the trivial real point. Apply Theorem~B with \m{j=m=2\rhoD{D}+2}, the grading $\gYlast$, whose string has
+$\gYlast$ of $\Ys{D}{m(D)}$, the last arrow pair, whose finite evaluation is \m{\pairEvalY{\rhoD{D}}} by definition, and
+the trivial real point. Apply Theorem~B with \m{j=m(D)=2\rhoD{D}+2}, the grading $\gYlast$, whose string has
 length~$0$, and the function $\mathsf{a}(\xi)=C_{\mathsf{t}(\xi)}$; let $C_{\mathrm{u}}$ be the constant it gives. Put
-\[\cD{D}=\Bigl(\frac{C_{\mathrm{u}}\,C_{\mathrm{v}}}{\cutB^{\,2m}}\Bigr)^{-1}\ \text{if this quotient is not zero, and}\ \cD{D}=1\ \text{otherwise.}\]
+\[\cD{D}=\Bigl(\frac{C_{\mathrm{u}}\,C_{\mathrm{v}}}{\cutB^{\,2m(D)}}\Bigr)^{-1}\ \text{if this quotient is not zero, and}\ \cD{D}=1\ \text{otherwise.}\]
 
 \emph{The datum.} Fix a twist~$\vartheta$. Let $M$ be the tensor product of the paired data spaces and
 \[S(q)=\evD{\vartheta}{q^{\circ}}{\rhoD{D}}\tensor\dots\tensor\evD{\vartheta}{q^{\circ}}{0},\]
 where $q^{\circ}$ is the tuple of the chosen representatives of the cosets~$q$; let $\mathsf{w}$ be the vector of
 Theorem~B. By Theorem~B(i), $\mathsf{w}$ is an admissible combination of the values \m{S(\text{cosets of }y)}, $y$ integral
-away from~$\lvn{\vartheta}$, with denominator $1$ and size \m{\cutB^{\,m}}; by Lemma~\ref{l:stage}(iii) these values
+away from~$\lvn{\vartheta}$, with denominator $1$ and size \m{\cutB^{\,m(D)}}; by Lemma~\ref{l:stage}(iii) these values
 are the tensors of Proposition~\ref{p:redvac}. Substituting, $\mathsf{w}$ is an admissible combination of the vectors
-\m{C_{\mathrm{v}}\redvac{D}{t}}, \m{t\in\Tadm{D}{\lvn{\vartheta}}}, with denominator \m{\cutB^{\,2m}}; clearing the
+\m{C_{\mathrm{v}}\redvac{D}{t}}, \m{t\in\Tadm{D}{\lvn{\vartheta}}}, with denominator \m{\cutB^{\,2m(D)}}; clearing the
 constant and the denominator (Inputs~\ref{in:units}(f)), the vector \m{\mathsf{w}^{\star}=\cD{D}\,C_{\mathrm{u}}\,\mathsf{w}} is an admissible
-combination of the reduced vacua themselves with denominator~$1$ and size \m{\cutB^{\,2m}\cdot\cutB^{\,m}}. It is
-invariant as Proposition~\ref{p:good} requires: for a tuple $\mathbf{b}$ with \m{\mathbf{b}_j\in\Kst{D}{j}} and \m{\mathbf{b}_m=1}, the operator
+combination of the reduced vacua themselves with denominator~$1$ and size \m{\cutB^{\,2m(D)}\cdot\cutB^{\,m(D)}}. It is
+invariant as Proposition~\ref{p:good} requires: for a tuple $\mathbf{b}$ with \m{\mathbf{b}_j\in\Kst{D}{j}} and \m{\mathbf{b}_{m(D)}=1}, the operator
 $\bigotimes_i\omega(\mathbf{b}_{2i},\mathbf{b}_{2i+1})\tensor\omega(\mathbf{b}_{2i+1},\mathbf{b}_{2i+2})$ sends \m{S(q)} to $S$ at the tuple moved by the
 images of the $\mathbf{b}_j$ under the inclusions $\inclf{\gY{j}}$, because the finite evaluation of an arrow pair commutes
 with the finite points of the three definite groups (\emph{equivariance of the finite evaluation},
 Inputs~\ref{in:units}(f)); so Theorem~B(ii) applies. Proposition~\ref{p:good} gives a good datum $\Psi$ with
-$\chnn{D}{\vartheta}{\mathsf{w}^{\star}}{\rhoD{D}+1}=\chcomb{D}{\vartheta}{\Psi}{m}$.
+$\chnn{D}{\vartheta}{\mathsf{w}^{\star}}{\rhoD{D}+1}=\chcomb{D}{\vartheta}{\Psi}{m(D)}$.
 
 \emph{The identity.} By the criterion (1) of the last stage it suffices to show, for \m{\varphi\in\Colram{D}},
-\[\chainY{\vartheta}{m}{\bigl(\PoinD{D}(\cD{D}\,\varphi)\bigr)}=R\bigl(\chcomb{D}{\vartheta}{\Psi}{m}(\varphi)\bigr),\]
-and for this to pair both sides with an arbitrary \m{\Xi\in\FormY{m}}. Apply
+\[\chainY{\vartheta}{m(D)}{\bigl(\PoinD{D}(\cD{D}\,\varphi)\bigr)}=R\bigl(\chcomb{D}{\vartheta}{\Psi}{m(D)}(\varphi)\bigr),\]
+and for this to pair both sides with an arbitrary \m{\Xi\in\FormY{m(D)}}. Apply
 Theorem~B(iii) to the form \m{z=\cj\Xi}, the column $\varphi$ and the linear form
 \[L(\mathsf{w}')=\bigl\langle\Xi,R\bigl(\chnn{D}{\vartheta}{\mathsf{w}'}{\rhoD{D}+1}(\varphi)\bigr)\bigr\rangle .\]
 Its hypothesis: for $\xi$ and $y$ with
-\m{y_m=1} and \m{y_0\in\Kch{D}{\Ys{D}{0}}}, Proposition~\ref{p:even} says that the function of stage $m$ on $\gYlast$
+\m{y_{m(D)}=1} and \m{y_0\in\Kch{D}{\Ys{D}{0}}}, Proposition~\ref{p:even} says that the function of stage $m(D)$ on $\gYlast$
 is, on the image of \m{\incl{\gYlast}}, the coefficient at $\mathsf{t}(\xi)$, on the block diagonal elements, of
 \[\psi=\chnn{D}{\vartheta}{\evD{\vartheta}{y}{\cdot}}{\rhoD{D}+1}(\varphi);\]
 by (2) of the last stage its integral against \m{\cj\Xi} is
 \[C_{\mathsf{t}(\xi)}\langle\Xi,R\psi\rangle=\mathsf{a}(\xi)\,L\bigl(S(\text{cosets of }y)\bigr),\]
 again by Lemma~\ref{l:stage}(iii). The conclusion of Theorem~B(iii) is
-\[\bigl\langle\Xi,\chainY{\vartheta}{m}{\bigl(\PoinD{D}\varphi\bigr)}\bigr\rangle=C_{\mathrm{u}}\cdot\bigl\langle\Xi,R\bigl(\chnn{D}{\vartheta}{\mathsf{w}}{\rhoD{D}+1}(\varphi)\bigr)\bigr\rangle .\]
+\[\bigl\langle\Xi,\chainY{\vartheta}{m(D)}{\bigl(\PoinD{D}\varphi\bigr)}\bigr\rangle=C_{\mathrm{u}}\cdot\bigl\langle\Xi,R\bigl(\chnn{D}{\vartheta}{\mathsf{w}}{\rhoD{D}+1}(\varphi)\bigr)\bigr\rangle .\]
 Multiplying by $\cD{D}$ and using linearity in the tensor gives the pairing of $\Xi$ with
-\[R\bigl(\chnn{D}{\vartheta}{\mathsf{w}^{\star}}{\rhoD{D}+1}(\varphi)\bigr)=R\bigl(\chcomb{D}{\vartheta}{\Psi}{m}(\varphi)\bigr).\]
+\[R\bigl(\chnn{D}{\vartheta}{\mathsf{w}^{\star}}{\rhoD{D}+1}(\varphi)\bigr)=R\bigl(\chcomb{D}{\vartheta}{\Psi}{m(D)}(\varphi)\bigr).\]
 As $\Xi$ is
 arbitrary, the two forms agree, and (1) of the last stage gives the theorem. The number $\cD{D}$ was fixed before
 $\vartheta$ and~$\varphi$.
@@ -1999,14 +2000,14 @@ here: this unit unfolds.
 \subhead{Shape of the statements.} (1) Theorem~A is stated for twists, because a good datum is defined for twists;
 Theorems~B and~C and all statements about the chain hold for tame characters. (2) In Theorem~B the grading
 $\mathcal{Y}$ is arbitrary with the right string length, and the subtraction in \m{l=2\rhoD{D}+1-j} is truncated; the
-proof uses it for $\gY{j}$ and, at \m{j=m}, for $\gYlast$. The integrability in (iii) is a hypothesis \emph{inside}
+proof uses it for $\gY{j}$ and, at \m{j=m(D)}, for $\gYlast$. The integrability in (iii) is a hypothesis \emph{inside}
 the hypothesis: the formal text never has to prove that the function of stage \m{j+1} times $z$ is integrable,
 because the unfolding step provides it. (3) The constant $\cD{D}$ is Mathlib's normalising unit of
-\m{C_{\mathrm{u}}C_{\mathrm{v}}/\cutB^{\,2m}}, which is $1$ when the quotient vanishes; the formal text does not show
-that the quotient is non-zero and does not need it. (4) The bound \m{\exp(x^{60})} in the definition of a good
+\m{C_{\mathrm{u}}C_{\mathrm{v}}/\cutB^{\,2m(D)}}, which is $1$ when the quotient vanishes; the formal text does not show
+that the quotient is non-zero and does not need it. (4) The bound \m{\exp(x(D)^{60})} in the definition of a good
 datum is asked only for \m{\Qs{\vartheta}=\emptyset}, and so are all size clauses in this note. (5)
 Lemma~\ref{l:blocks}(ii) is stated for every commutative ring, with the cardinality of an infinite set counted
-as~$0$. (6) The grading $\gYlast$ is defined for every number $M$ with a proof that \m{m=M}, and the functions of
+as~$0$. (6) The grading $\gYlast$ is defined for every number $M$ with a proof that \m{m(D)=M}, and the functions of
 stage \m{j+1} are defined for an arbitrary grading of~$\Ys{D}{j+1}$, which enters only through the constant term.
 (7) The groups of a hermitian space with frame depend on less than the space: $G_f(V)$ on the index set, $G(V)$ on
 the signs; the notation of this note records the space whose frame gives the rational structure.
@@ -2030,7 +2031,7 @@ follows her, having checked each point in the source: one scalar $\cD{D}$ for th
 restriction that acts on the definite chain only, the indefinite chain being paired with a test form directly
 (proof of Theorem~A); in Proposition~\ref{p:sumcut} the average over the finite Bessel group is taken for every coset
 of non-zero multiplicity, the multiplicity and not the indicator of the cut being invariant under the whole
-group; the common weight of the translations is $\pi_g$, and the two blocks of a combined vector carry the two
+group; the common weight of the translations is $\pi_g(D)$, and the two blocks of a combined vector carry the two
 conjugate weights (Propositions~\ref{p:evalpair} and~\ref{p:redvac}); Proposition~\ref{p:redvac} holds for tame
 characters; the normal form of the Poincar\'e series is stated with the coordinates of general filling data, the
 translation by the lattice scale entering only through $\colco{D}$; and the constant of Theorem~A keeps the zero
@@ -2082,14 +2083,14 @@ The statement of the theorem, as the artifact has it:
 \setlength{\columnsep}{9mm}\setlength{\parskip}{0pt}
 \begin{multicols}{2}
 \nt{$P=(N_0,d)$, $K$}{parameters; the field \m{\mathbb{Q}(\sqrt{-d})}}
-\nt{$D$}{admissible data for~$P$, with components $x$, $x_1$, $b$ (scales), $\mu$ (exponent), $m$ (number of
-  lifts), $r$ (rank), $g_0$, $g_1$ (primes), $\pi_g$}
+\nt{$D$}{admissible data for~$P$, with components $x(D)$, $x_1(D)$, $b(D)$ (scales), $\mu(D)$ (exponent), $m(D)$ (number of
+  lifts), $r(D)$ (rank), $g_0(D)$, $g_1(D)$ (primes), $\pi_g(D)$}
 \nt{$\ED{D}$, $\fD{D}$, $\gD{D}$, $\tD{D}$, $\nD{D}{j}$}{the CM field; the number of its infinite places;
-  \m{g_0g_1}; \m{5r}; the rank of stage~$j$}
-\nt{$\mathbf{j}$, $\alpha$, $\upsilon$, $\vpi{P}{\mu}$}{Weil data: an element of trace zero, an idele, the splitting
+  \m{g_0(D)g_1(D)}; \m{5r(D)}; the rank of stage~$j$}
+\nt{$\mathbf{j}$, $\alpha$, $\upsilon$, $\vpi{P}{\mu(D)}$}{Weil data: an element of trace zero, an idele, the splitting
   character; the generator of the different of $\ED{D}$}
-\nt{$\rhoD{D}$}{\m{m/2-1}}
-\nt{$\piGb{D}$, $\cgD{D}$, $\piId{D}$}{the conjugate of $\pi_g$ in $\ED{D}$; an idele generating its ideal; the
+\nt{$\rhoD{D}$}{\m{m(D)/2-1}}
+\nt{$\piGb{D}$, $\cgD{D}$, $\piId{D}$}{the conjugate of $\pi_g(D)$ in $\ED{D}$; an idele generating its ideal; the
   principal idele of $\piN{D}$ (the last two written as in the note of the unit \emph{Trace})}
 \nt{$\ND{D}$, $\piN{D}$, $\PiD{D}$}{the level prime; an integer of norm $\ND{D}$; the places dividing it}
 \nt{$\vartheta$, $\Qs{\vartheta}$, $\vartheta^{\mathrm{t}}$, $\lvn{\vartheta}$}{a tame character; its places; its tame part;
@@ -2124,11 +2125,11 @@ The statement of the theorem, as the artifact has it:
 \nt{$\FormY{j}$, $\datY{\vartheta}{j}$, $\liftY{\vartheta}{j}{(F)}$, $\chainY{\vartheta}{j}{(F)}$}{forms; datum; one
   lift; $j$ lifts}
 \nt{$\iot{\vartheta}$, $\iotL{\vartheta}{(F)}$, $\lastRes{\vartheta}$, $\lastChar{\vartheta}{\kappa}$,
-  $\groupLift{\vartheta}{\gamma}$}{the chain of $m$ lifts; with its level; the level group and its character; a lift
+  $\groupLift{\vartheta}{\gamma}$}{the chain of $m(D)$ lifts; with its level; the level group and its character; a lift
   of~$\gamma$}
 \nt{$\mathsf{S}$, $g_{\mathsf{S}}$, $\varpi_{\mathsf{S}}$, $K_{\mathsf{S}}$, $K^{\mathrm{pr}}_{\mathsf{S}}$, $X_0$,
   $\eta$}{filling data and their components; a central element}
-\nt{$\mathrm{P}_{\mathsf{S}}(\phi,\Delta)$, $\mathrm{cb}_a$, $\mathrm{cc}_{\mathsf{S}}$, $\mathsf{A}$,
+\nt{$\mathrm{P}_{\mathsf{S}}(\phi,\Delta)$, $\mathrm{cb}_a$, $\mathrm{cc}_{\mathsf{S}}$, $\mathfrak{J}$,
   $\sigma(u)$}{Poincar\'e series; cut-off Bessel functions; column coordinates; change of coordinates; simple root sum}
 \nt{$\Col{D}$, $\Colram{D}$, $\colco{D}$, $\PoinD{D}$, $\gpt{D}{\gamma}$}{columns; ramified columns; their
   coordinates; Poincar\'e series; projection to rows}
@@ -2138,7 +2139,7 @@ The statement of the theorem, as the artifact has it:
 \nt{$\Tr{D}$, $\Tadm{D}{q}$, $\tdat{D}{t}{j}$}{translations; admissible ones; translated vacua}
 \nt{$\chn{D}{\vartheta}{\Phi}{j}$, $\chnn{D}{\vartheta}{\Phi}{p}$, $\chcomb{D}{\vartheta}{\Psi}{j}$}{chains of
   definite lifts: single, paired, combined}
-\nt{$\resY{D}$, $\Bmu{D}{\vartheta}{\Psi}$, $\Psi$}{restriction to $\Ys{D}{m}$; the definite side; a good datum}
+\nt{$\resY{D}$, $\Bmu{D}{\vartheta}{\Psi}$, $\Psi$}{restriction to $\Ys{D}{m(D)}$; the definite side; a good datum}
 \nt{$\XIo{D}{j}$, $\transum{I}{I'}{\Sigma}{N}{I''}$, $\ptr{D}{v}{i}$, $\redvac{D}{t}$}{$\XI{D}{j}$ without its point;
   translate sum of three index sets, a set of places and a prime; pair translates of a family~$v$; reduced vacuum}
 \nt{$\mathsf{P}_\Pi$, $\mathsf{R}$, $I'$, $I''$}{projection at $\PiD{D}$; an endomorphism (Proposition~\ref{p:good});
@@ -2147,7 +2148,7 @@ The statement of the theorem, as the artifact has it:
   finite points; stage functions}
 \nt{$\pairEvalY{i}$, $\cutB$, $\tUps{\vartheta}{y}{j}$, $\evD{\vartheta}{y}{i}$}{finite evaluation of a pair; the cut
   bound; moved and evaluated data}
-\nt{$\flag{e}{i}$, $\mathbf{b}$, $\beta$, $\mathsf{k}$, $\mathsf{d}$}{flag order; adapted basis; string diagonal;
+\nt{$\flag{e}{i}$, $\mathbf{b}$, $\beta$, $\mathsf{k}$, $\mathfrak{H}$}{flag order; adapted basis; string diagonal;
   auxiliary matrices}
 \nt{$\mathfrak{a}$, $\mathfrak{b}$, $\ideA{D}$, $\lsc{D}{j}$, $\epsilon_a$, $\Lambda$, $\pi$, $\Sigma$}{ideles; the
   idele and the scale of the data; reference factors; graded lattice basis; an idele of norm~$\mathfrak{N}$; a split set of
@@ -2169,11 +2170,10 @@ The statement of the theorem, as the artifact has it:
 \nt{$\mathsf{e}$, $u_0$, $\mathsf{g}$, $\mathsf{s}$, $S_0$, $\varkappa$, $\mathfrak{p}_w$, $\mathrm{M}_I(\mathfrak{o}_w)$}{in
   the Inputs and in single proofs: an integral adele, a projected vector, a representative, a map of parameters, a
   stabiliser, a number, the maximal ideal at~$w$, a matrix ring}
-\nt{letters with two meanings}{$b$: the third scale of~$D$ (Setting~\ref{s:data} only); $\mathbf{b}$: an adapted basis
+\nt{letters with two meanings}{$\mathbf{b}$: an adapted basis
   (Section~\ref{s:lattices}), and with an index a member of a tuple of level elements; $d$: the prime of~$P$, and a
   denominator of an admissible combination; $t$: a coset, and a tuple of translations in $\Tr{D}$; $T$: a set of
-  cosets, and with two gradings as indices the string map; $x$: the first scale of~$D$, and a point or a
-  parameter; $\varrho$: the Heisenberg operators, and with $D$ the number $\rhoD{D}$; $P$: the parameters, the
+  cosets, and with two gradings as indices the string map; $\varrho$: the Heisenberg operators, and with $D$ the number $\rhoD{D}$; $P$: the parameters, the
   roman $\PoinD{D}$ is the Poincar\'e series and the fraktur one the stage functions; $w$: a finite place, the
   sans-serif $\mathsf{w}$ a vector; $\nu$: a character, and an index or exponent}
 \nt{$\Theta_{D,\vartheta}$}{the chain of lifts on the rows, as in the overview}

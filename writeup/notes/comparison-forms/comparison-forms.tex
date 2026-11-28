@@ -262,6 +262,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
+\input{pointers.tex}
 
 \textbf{Summary.} To bound the volume of a single theta lift at a twist against the volume at the trivial twist, the
 proof needs forms on the definite side that can be compared for all twists at once. This note constructs them: for
@@ -380,26 +381,26 @@ places of~$O$.
 \end{setting}
 
 \begin{setting}[the data; from other units and from the sister note on heights]\label{set:data}
-$P$ are parameters and $D$ admissible data for~$P$, with field \m{E(D)}, number of lifts~$m$, ranks $k(D)$ and~$r(D)$,
-step \m{t(D)=5r(D)}, scales $x(D)$, $x_1(D)$, $b(D)$, second level \m{g(D)=g_0g_1}, the integer \m{\bar\pi_g} of \m{E(D)} with
-\m{\bar\pi_g\overline{\bar\pi_g}=g(D)}, whose prime divisors are the chosen primes, the finite group \m{\mathsf{G}(D)} and
-its good idempotent \m{e_0(D)}, and \m{B_0(D)=\operatorname{budget}(D)/(m\,k(D))}. A lift index is an integer~$j$ with
-\m{1\le j\le m}. A \kw{twist} of~$D$ is a tame character whose tame part is non-trivial at every prime of its
+$P$ are parameters and $D$ admissible data for~$P$, with field \m{E(D)}, number of lifts~$m(D)$, ranks $k(D)$ and~$r(D)$,
+step \m{t(D)=5r(D)}, scales $x(D)$, $x_1(D)$, $b(D)$, second level \m{g(D)=g_0(D)g_1(D)}, the integer \m{\bar\pi_g(D)} of \m{E(D)} with
+\m{\bar\pi_g(D)\overline{\bar\pi_g(D)}=g(D)}, whose prime divisors are the chosen primes, the finite group \m{\mathsf{G}(D)} and
+its good idempotent \m{e_0(D)}, and \m{B_0(D)=\operatorname{budget}(D)/(m(D)\,k(D))}. A lift index is an integer~$j$ with
+\m{1\le j\le m(D)}. A \kw{twist} of~$D$ is a tame character whose tame part is non-trivial at every prime of its
 set~\m{Q(\vartheta)}; the trivial character~$1$ is one. For a twist~$\vartheta$ and a lift index~$j$:
 \m{O_D(\vartheta,j)} is the auxiliary pair of the $j$-th single lift, for \m{(E(D),\ix r,\ix n)} with \m{|\ix r|=r(D)} and
 \m{|\ix n|=r(D)+t(D)}, with space~$W_j(D)$, chosen primes those of~$D$ and twist primes \m{Q(\vartheta)}; \m{\Mgood{j}} is
 the space of good forms on~$W_j(D)$; \m{\alift_D(\vartheta,j)} is the adjoint lift, whose adjoint pairing is
 \m{\ip{\alift_D(\vartheta,j)y}{\Xi}=\ip{y}{\dsc{O_D(\vartheta,j)}(\Xi)}} (Petersson product on the right).
 
-From the note \emph{The height of a ratio of lift volumes}: the index sets \m{\Bix{j}} (of size \m{r(D)+9m+1}),
-\m{\Six} and \m{\Cix} (of size~$3m$), with \m{\ix n=\Bix{j}\sqcup\Six} up to a fixed bijection; the finite set
-\m{\Scl} of classes of \m{\UU(I_{\Six})} at the principal level \m{\bar\pi_g^{2}}, with representatives
+From the note \emph{The height of a ratio of lift volumes}: the index sets \m{\Bix{j}} (of size \m{r(D)+9m(D)+1}),
+\m{\Six} and \m{\Cix} (of size~$3m(D)$), with \m{\ix n=\Bix{j}\sqcup\Six} up to a fixed bijection; the finite set
+\m{\Scl} of classes of \m{\UU(I_{\Six})} at the principal level \m{\bar\pi_g(D)^{2}}, with representatives
 \m{h_{\mathfrak{c}}}; the finite set \m{\Mem{j}} of \kw{choices}, a choice~$i$ having a first component~$i_1$, a
-\m{\Cix\times\Bix{j}} matrix over \m{\OEr/\bar\pi_g^{2}}; the character \m{\mathbf{b}''_D(\vartheta,j)}; the \kw{line
+\m{\Cix\times\Bix{j}} matrix over \m{\OEr/\bar\pi_g(D)^{2}}; the character \m{\mathbf{b}''_D(\vartheta,j)}; the \kw{line
 multiplier} \m{\lmult{\vartheta}{j}{i}{h}}, a coordinate vector of weight \m{\kappa^{+}} with rows \m{\Bix{j}}, for a
 choice~$i$ and \m{h\in\UU(I_{\Bix{j}})(\AAA_f)}; the function \m{\fnat{j}{i}} on \m{\UU(W_j(D))(\AAA)}; for a
 function~$\zeta$ from \m{\Scl} to coordinate vectors of weight~$\kappa^{-}$ with rows~$\Six$, the function
-\[\ttheta{j}{\zeta}(g)=\sum_{\mathfrak{c}\in\Scl}\overline{\tk{W_j(D)}{I_{\Six}}{\mathbf{a}}{\upsilon^{m/2-j}}{\bar\pi_g^{2}}{\mathbf{1}_{I}}{\operatorname{pol}^{-}(\overline{\zeta(\mathfrak{c})})}(g,h_{\mathfrak{c}})}\]
+\[\ttheta{j}{\zeta}(g)=\sum_{\mathfrak{c}\in\Scl}\overline{\tk{W_j(D)}{I_{\Six}}{\mathbf{a}}{\upsilon^{m(D)/2-j}}{\bar\pi_g(D)^{2}}{\mathbf{1}_{I}}{\operatorname{pol}^{-}(\overline{\zeta(\mathfrak{c})})}(g,h_{\mathfrak{c}})}\]
 on \m{\UU(W_j(D))(\AAA)}, with \m{\mathbf{a}} the first character of \m{O_D(1,j)}, \m{\mathbf{1}_I} the indicator of the
 inclusion matrix of \m{\ix r\hookrightarrow\Six} and the polynomial in the negative letters; and the positive real
 number \m{\HV{j}{\vartheta}}, a product of products of Hecke $L$-values at three characters twisted
@@ -517,7 +518,7 @@ Setting~\ref{set:data}, for a lift index~$j$:
 (a) for every finite index set~$\ix a$ there are a real number~$C$ and numbers \m{c(\vartheta)\in\CC}, for the
 twists~$\vartheta$ of~$D$, with \m{|c(\vartheta)|^2=C/\HV{j}{\vartheta}} such that for every twist~$\vartheta$, every choice
 \m{i\in\Mem{j}}, every point~$g$, every matrix~$u'$ with columns~$\ix a$ and every matrix~$w$ with rows~$\ix a$ and
-columns \m{\Bix{j}}, both over \m{\OEr/\bar\pi_g^{2}}, with \m{u'w=i_1}:
+columns \m{\Bix{j}}, both over \m{\OEr/\bar\pi_g(D)^{2}}, with \m{u'w=i_1}:
 \[\fnat{j}{i}(g)=c(\vartheta)\cdot\cks{O_D(\vartheta,j)}{\mathbf{b}''_D(\vartheta,j)}{w}{\phi}{\lmult{\vartheta}{j}{i}{\cdot}}(g);\]
 this note uses it for \m{\ix a=\Cix\sqcup\Bix{j}};
 (b) a good form \m{F\in\Mgood{j}} with
@@ -528,8 +529,8 @@ converge;
 \m{y=\overline{c\cdot\lmult{\vartheta}{j}{i}{h}}} has gauge at most~$1$ at~$h$ for every prime~$p$ prime to the norms of
 the primes in \m{Q(\vartheta)} and every \m{\iota_p}, and, if \m{Q(\vartheta)=\emptyset}, \m{\|\sigma(y)\|^2\le\exp(r(D)\,B_0(D))}
 for all \m{\sigma\in\AutC}.
-(d) The rank bounds, from the unit \emph{Exchange}: \m{6r(D)\le k(D)+m\,(t(D)+1)}, \m{100m+9<k(D)},
-\m{r(D)+1=k(D)+m}, \m{t(D)=5r(D)}, \m{|\ix r|=r(D)} and \m{|\Bix{j}|=r(D)+9m+1}.
+(d) The rank bounds, from the unit \emph{Exchange}: \m{6r(D)\le k(D)+m(D)\,(t(D)+1)}, \m{100m(D)+9<k(D)},
+\m{r(D)+1=k(D)+m(D)}, \m{t(D)=5r(D)}, \m{|\ix r|=r(D)} and \m{|\Bix{j}|=r(D)+9m(D)+1}.
 
 \vspace{3pt}\textbf{Input M} (note \emph{Auxiliary dual pairs, determinant polynomials and the carrier}).\enspace
 (a) For a divided splitting~$\mathcal{V}$ and a matrix~$Z$ over \m{\OEr/\mathfrak{M}_O^{2}\mathfrak{Q}_O}:
@@ -1084,15 +1085,15 @@ between the scales (unit \emph{Data}).
 Let $P$ be parameters and $D$ admissible data for~$P$, with nominal weights \m{w_D(\tau)} at the infinite
 places~$\tau$ of \m{E(D)}, and let \m{\mathbf{m}=(\mathbf{m}_\tau)} be integers with
 \m{w_D(\tau)\le\mathbf{m}_\tau\le w_D(\tau)+x(D)^{42}} for all~$\tau$. Then there is \m{\tm\in\CC}, \m{\tm\ne0}, with
-\m{|\sigma(\tm)|\le\exp\bigl(f(D)\,m\,b(D)/k(D)\bigr)} for all \m{\sigma\in\AutC}, such that for every
-modulus~$\mathfrak{m}$ with ideal generated by~$\bar\pi_g$, every prime~$p$ and every embedding
+\m{|\sigma(\tm)|\le\exp\bigl(f(D)\,m(D)\,b(D)/k(D)\bigr)} for all \m{\sigma\in\AutC}, such that for every
+modulus~$\mathfrak{m}$ with ideal generated by~$\bar\pi_g(D)$, every prime~$p$ and every embedding
 \m{\iota_p\colon\CC\to\CC_p} there are an exponent~$\alpha$, a family of integers \m{\alpha(\tau,i)\ge0} for
 \m{1\le i\le12}, with \m{\sum_i\alpha(\tau,i)=\mathbf{m}_\tau} for all~$\tau$, and a \m{12\times1} matrix~$\mathbf{x}_0$
 modulo~$\mathfrak{m}$ with
-\[p^{-F_D(p)}\le\Bigl|\iota_p\Bigl(\frac{\kappa_0^{12}}{\tm}\cdot\prod_\tau\mathbf{m}_\tau!\cdot\operatorname{coeff}_\alpha\,T_{\bar\pi_g\operatorname{per}}\bigl(\mathbf{1}_{\mathbf{x}_0}\bigr)\Bigr)\Bigr|_p .\]
+\[p^{-F_D(p)}\le\Bigl|\iota_p\Bigl(\frac{\kappa_0^{12}}{\tm}\cdot\prod_\tau\mathbf{m}_\tau!\cdot\operatorname{coeff}_\alpha\,T_{\bar\pi_g(D)\operatorname{per}}\bigl(\mathbf{1}_{\mathbf{x}_0}\bigr)\Bigr)\Bigr|_p .\]
 Here \m{\mathbf{1}_{\mathbf{x}_0}} is the datum of \m{(I_1,I_{12})} given by the indicator of~$\mathbf{x}_0$ modulo~$\mathfrak{m}$ and the
 vacuum, \m{\kappa_0} and \m{\operatorname{per}} are the vacuum scale and the jet scale of \m{E(D)}, the scale of the Taylor
-series is \m{\bar\pi_g\operatorname{per}}, in which the integer~\m{\bar\pi_g}, an element of the imaginary quadratic
+series is \m{\bar\pi_g(D)\operatorname{per}}, in which the integer~\m{\bar\pi_g(D)}, an element of the imaginary quadratic
 field~$K$, is read as a complex number through \m{K\subset\CC}, and \m{F_D(p)} is the \kw{forced part}: the sum
 over~$\tau$ of the divisibility by~$p$ that a derivative of order \m{w_D(\tau)} at~$\tau$ is sure to have (unit
 \emph{Curve}).
@@ -1155,7 +1156,7 @@ In Setting~\ref{set:data}:
 integer~$z$, let \m{\ix n} be a finite index set for which $p$ is flat, that is \m{c_\tau=z} for all~$\tau$ and
 \m{|\ix n|=2z\ge4}, and \m{\sigma\in\AutC}. Then the normalised value of~$p$ at the trivial twist, the squared norm of
 the trivial lift cleared of its denominators, has \m{|\sigma(\,\cdot\,)|\le\exp(x(D)^{34})}.
-\item Let $\ell$ be a prime, \m{\iota\colon\CC\to\CC_\ell} an embedding, $\vartheta$ an $m$-fold twist of~$D$,
+\item Let $\ell$ be a prime, \m{\iota\colon\CC\to\CC_\ell} an embedding, $\vartheta$ an $m(D)$-fold twist of~$D$,
 \m{a\in\CC}, $z$ a form of
 principal level on~$Y_0(D)$ such that $a$ times its image under the chain of lifts for~$\vartheta$ is integral
 at~$\iota$, and \m{s\in\mathsf{G}(D)}. Then $a$ times the image of \m{|\mathsf{G}(D)|\,e_0(D)\,s\,z} under the chain is
@@ -1210,7 +1211,7 @@ the integral standing under the sum over~$i$.
 \begin{proof}
 By adjointness (unit \emph{Exchange}) the left inner product is the Petersson product of~$F$ with the descent of
 the comparison form. By Proposition~\ref{p:thetaprod}\,(b), for the characters \m{b=\mathbf{b}''_D(\vartheta,j)} and
-\m{b'=\upsilon^{m/2-j}}, whose product is the second character of the pair, the descent of the term \m{a=(i,\mathfrak{c})}
+\m{b'=\upsilon^{m(D)/2-j}}, whose product is the second character of the pair, the descent of the term \m{a=(i,\mathfrak{c})}
 is the conjugate of the Weil scalar times \m{\lineScale{j}} times the sum over \m{A\in\congruenceGroup{\cdot}} of the conjugate
 of the coset kernel sum of the line multipliers times the kernel \m{\Theta^{-}_{\zeta_a}(\,\cdot\,,h_{\mathfrak{c}})}, both
 at~\m{g\tilde A}. By hypothesis the coset kernel sum is \m{\fnat{j}{i}/\kappa}. The form~$F$ is invariant under
@@ -1235,7 +1236,7 @@ then \m{\comparisonForm{j}{\vartheta}{\zeta}} is integral at~$\varphi$.
 \begin{proof}[Proof \textup{(}\textup{(a)}: complete; \textup{(b)}: an account of the formal proof\textup{)}]
 (a) By Remark~\ref{r:liftC} the comparison form is a finite sum of point forms, that is of delta forms, and the
 gauge of a delta form is at most the gauge of its value at its point (library). By Lemma~\ref{l:cartan}\,(b), with
-\m{M=g(D)}, which lies in the ideal of the chosen primes because \m{g(D)=\bar\pi_g\overline{\bar\pi_g}}, the gauge of the
+\m{M=g(D)}, which lies in the ideal of the chosen primes because \m{g(D)=\bar\pi_g(D)\overline{\bar\pi_g(D)}}, the gauge of the
 value \m{g(D)^{\operatorname{loss}}\,(y\cdot\zeta_a)} is at most the product of the gauges of~$y$ and of
 \m{\overline{\zeta_a}}, the powers of \m{|g(D)|_p} cancelling. The first is at most~$1$ by Input~L\,(c), and the second
 by hypothesis. (b) The squared norm is a class sum of squared norms of sums of values of delta forms. The norm of
@@ -1267,7 +1268,7 @@ Input~L\,(d). Now
 kernel vector at \m{(g,h_{\mathfrak{c}})} in the place \m{(i,\mathfrak{c})} and zero at the other choices, hence the inner
 product of~$\Xi$ with the comparison form of this table. That comparison form is a sum, over the classes of the
 level~$\Gamma_i$, of sums over~$\mathfrak{c}$ of product forms as in Corollary~\ref{c:orth}, the sum over the classes
-\m{\mathfrak{c}} being a class sum at the principal level \m{\bar\pi_g^{2}}, which is free. Each inner sum pairs to zero
+\m{\mathfrak{c}} being a class sum at the principal level \m{\bar\pi_g(D)^{2}}, which is free. Each inner sum pairs to zero
 with~$\Xi$.
 \end{proof}
 \leanline{\lean{tableThetaadjoint}}
@@ -1328,16 +1329,16 @@ splitting, the representatives of classes and the number \m{\lineScale{j}} are c
 statements hold for every choice. The glued lattice for a twist is the one for the trivial twist, transported:
 this is used in Lemma~\ref{l:adj}.
 \item \emph{Theorem~A is stated for twists.} The maps \m{\operatorname{gl}_\vartheta} and the number \m{\gamma(\vartheta)}
-are defined for every twist; the height bound later uses them at the powers of $m$-fold twists.
+are defined for every twist; the height bound later uses them at the powers of $m(D)$-fold twists.
 \item \emph{Hypotheses not used as stated.} In Lemma~\ref{l:small}\,(b) the formal statement asks that $\ix L$ be
 non-empty. In Lemma~\ref{l:cartan}\,(a) the divided splitting enters only through \m{\bar\varpi_{\mathcal{V}}}.
 \item \emph{Truncated subtraction.} Differences of natural numbers in the formal text, as in the depth loss and
 the exponents of~$\upsilon$, are truncated at zero or are integers as the text specifies; the note writes
-\m{\upsilon^{m/2-j}} for the integer exponent \m{\lfloor m/2\rfloor-j}.
-\item \emph{The scale in Proposition~\ref{p:depth}.} The data contain an integer~$\pi_g$ of~$K$ of norm \m{g(D)}, and
-\m{\bar\pi_g} is its complex conjugate, regarded as an integer of \m{E(D)}. The formal scale of the Taylor series is
-the jet scale times the complex conjugate of the image of~$\pi_g$ in~$\CC$: it is \m{\bar\pi_g}, read in~$\CC$
-through~$K$, and not~$\pi_g$. At the primes above \m{g(D)}, which split in~$K$, the two have different valuations.
+\m{\upsilon^{m(D)/2-j}} for the integer exponent \m{\lfloor m(D)/2\rfloor-j}.
+\item \emph{The scale in Proposition~\ref{p:depth}.} The data contain an integer~$\pi_g(D)$ of~$K$ of norm \m{g(D)}, and
+\m{\bar\pi_g(D)} is its complex conjugate, regarded as an integer of \m{E(D)}. The formal scale of the Taylor series is
+the jet scale times the complex conjugate of the image of~$\pi_g(D)$ in~$\CC$: it is \m{\bar\pi_g(D)}, read in~$\CC$
+through~$K$, and not~$\pi_g(D)$. At the primes above \m{g(D)}, which split in~$K$, the two have different valuations.
 \item \emph{Letters that differ from the formal text.} The exponent of the parameters is~$s$ in the formal text
 and~$\mu$ here; the number of Proposition~\ref{p:depth} is~$t$ there and \m{\tm} here; the degree in
 Proposition~\ref{p:crude} is~$d$ there and~$\mathsf{d}$ here; the level of Proposition~\ref{p:period} is~$K$ there
@@ -1371,7 +1372,7 @@ of \UnitProofs{} proofs.
 
 \subhead{Revision.} This text was revised after the report of an independent referee (26 November 2026), who
 compared the statements with the Lean text and re-derived the complete proofs. The changes: in
-Proposition~\ref{p:depth} the scale is \m{\bar\pi_g\operatorname{per}}, not its conjugate; in Lemma~\ref{l:small}\,(a) the
+Proposition~\ref{p:depth} the scale is \m{\bar\pi_g(D)\operatorname{per}}, not its conjugate; in Lemma~\ref{l:small}\,(a) the
 automorphism is \m{\mathrm{conj}\circ\sigma}; the input from the unit \emph{SiegelWeil} states the vacuum condition
 of the corrected dossier; the theorem on periods and the $p$-adic logarithm of the theta function are cited as the
 catalogue and the second reader allow; the proofs of Proposition~\ref{p:glue} and Lemma~\ref{l:tt} are completed;
@@ -1414,7 +1415,7 @@ norm.
 \nt{$\tau$, $w$, $\bar w$, $k_w$}{an infinite place; a finite place, its conjugate, its residue field}
 \nt{$\upsilon$}{the character of the Weil data}
 \nt{$\ix r,\ix n,\ix N,\ix m,\ix a,\ix l,\ix L,\ix c$, $\ix n'$, $\ix n_1$, $\ix n_2$}{finite index sets}
-\nt{$\mathfrak{m}$, $\lpl$, $\mathfrak{M}$, $\mathfrak{Q}$}{a modulus; level places; products of chosen and
+\nt{$\mathfrak{m}$; $\lpl$; $\mathfrak{M}$, $\mathfrak{Q}$}{a modulus; level places; products of chosen and
 twist primes}
 \nt{$\UU(S)(\AAA)$, $G_\infty(s)$, $\KK{\ix n}$, $\Gamma$, $\Gamma'$, $\Gamma(\varpi_2)$, $\varpi_2$}{unitary groups;
 stabiliser of the standard lattice; levels; a generator of \m{\mathfrak{M}_O^{2}}}
@@ -1444,16 +1445,16 @@ inner product of forms}
 objects}
 \nt{$\stackOverGenScalar{\mathcal{V}}{s}$, $\congruenceGroup{\mathcal{V}}$, $\IsGlued{\mathcal{V}}{s}{L}$}{Definition~\ref{d:glue}}
 \nt{$\productForm{\mathcal{V}}{L}{h}{y}(\eta)$, $y\cdot\eta$, $\loss{\mathcal{V}}$}{product form; Cartan product; loss}
-\nt{$P$, $D$, $E(D)$, $m$, $k(D)$, $r(D)$, $t(D)$, $x(D)$, $x_1(D)$, $b(D)$, $g(D)$, $f(D)$}{parameters and admissible data
+\nt{$P$, $D$, $E(D)$, $m(D)$, $k(D)$, $r(D)$, $t(D)$, $x(D)$, $x_1(D)$, $b(D)$, $g(D)$, $f(D)$}{parameters and admissible data
 (Convention~0.1): field, number of lifts, ranks, step, scales, second level, number of infinite places}
-\nt{$\bar\pi_g$, $\pi_g$, $\mathsf{G}(D)$, $e_0(D)$, $B_0(D)$, $w_D(\tau)$, $F_D(p)$}{the integer of norm \m{g(D)} and its conjugate, an
+\nt{$\bar\pi_g(D)$, $\pi_g(D)$, $\mathsf{G}(D)$, $e_0(D)$, $B_0(D)$, $w_D(\tau)$, $F_D(p)$}{the integer of norm \m{g(D)} and its conjugate, an
 integer of~$K$; the finite group; the good idempotent; the budget for congruences; nominal weight; forced part}
 \nt{$j$}{the lift index (Convention~0.5)}
 \nt{$\vartheta$, $Q(\vartheta)$}{a twist (Convention~0.5); its primes}
 \nt{$O_D(\vartheta,j)$, $W_j(D)$, $Y_0(D)$}{the auxiliary pair; spaces}
 \nt{$\Mgood{j}$, $\alift_D(\vartheta,j)$, $u_\vartheta$}{good forms; the adjoint lift; its restriction}
-\nt{$\Bix{j}$, $\Six$, $\Cix$, $\Scl$, $\mathfrak{c}$, $h_{\mathfrak{c}}$, $\Mem{j}$, $i$, $i_1$}{index sets; classes and
-representatives; choices}
+\nt{$\Bix{j}$, $\Six$, $\Cix$, $\Scl$, $\Mem{j}$, $i$, $i_1$}{index sets; choices}
+\nt{$\mathfrak{c}$, $h_{\mathfrak{c}}$}{a class; its representative}
 \nt{$\mathbf{b}''_D(\vartheta,j)$, $\mathbf{a}$, $\lmult{\vartheta}{j}{i}{h}$, $\fnat{j}{i}$, $\ttheta{j}{\zeta}$,
 $\HV{j}{\vartheta}$}{objects of the sister note on heights}
 \nt{$\smallHookNumber{j}$, $\SmallFormValues{j}$, $\Tables{j}$, $\zeta$, $\zeta_a$, $a$}{hook number; table values;
@@ -1472,7 +1473,8 @@ of Input~L and of the proof}
 \nt{$\Omega(P,\mu)$, $\operatorname{per}(P,\mu)$, $\kappa_0(P,\mu)$, $\operatorname{per}$, $\kappa_0$, $C(P)$}{the period constant, the jet scale and the vacuum scale of the parameters; the constant of $P$}
 \nt{$T_c(f)$, $\operatorname{jet}_Q(F)$, $\operatorname{jet}^{\kappa}(F)$, $M(\mathbf{L},w)$, $u$, $w_\kappa$, $B$}{scaled Taylor series;
 jets; the bound of Proposition~\ref{p:jet}}
-\nt{$\mathbf{m}$, $\tm$, $\alpha$, $\mathbf{x}_0$, $\mathbf{1}_{\mathbf{x}_0}$, $V$, $y_0$, $\lambda(l)$, $v_p$}{objects of
+\nt{$\mathbf{m}$, $\tm$}{the family $\mathbf{m}=(\mathbf{m}_\tau)$ of orders of an indicator jet; the number $\tm$ of its depth}
+\nt{$\alpha$, $\mathbf{x}_0$, $\mathbf{1}_{\mathbf{x}_0}$, $V$, $y_0$, $\lambda(l)$, $v_p$}{objects of
 Proposition~\ref{p:depth}; $v_p$ the $p$-adic valuation; $\alpha$ also a character in Setting~\ref{set:bg}}
 \nt{$\Theta$, $\vartheta_p$, $\Lambda$, $\varrho_i$, $w_i$, $c_i$, $S$ (period factor), $N(\alpha)$, $e(\alpha)$,
 $\Theta_\alpha$, $H$, $j_b$}{objects of its proof}
@@ -1486,8 +1488,9 @@ $\Delta'$}{points and matrices}
 $e$, $\mathfrak{e}'$ also embeddings}
 \nt{$\Psi$, $\Psi_{Y,e}$, $\Psi_{L,e}$, $\mathbf{1}_{I}$, $\Theta^{\pm}$, $w_s$, $y_i(h)$}{functions on matrices; kernels;
 the scaled multiplier}
-\nt{$l_0$, $l$, $q$, $M$, $\mathbf{R}$, $\mathbf{z}$ (point), $c$, $\mathsf{d}$, $\boldsymbol{\beta}$ (bound), $f$, $\rho$,
+\nt{$l_0$, $l$, $q$, $M$, $\mathbf{R}$, $\mathbf{z}$ (point), $c$, $\boldsymbol{\beta}$ (bound), $f$, $\rho$,
 $Q$, $J$, $t$}{numbers, parameters, matrices, auxiliary objects of the statements}
+\nt{$\mathsf{d}$}{a degree}
 \nt{$s$}{in Definition~\ref{d:glue} also an \m{\ix a\times\ix N} matrix; $s$ also a sign vector in Lemma~\ref{l:small}; $s$ also an element of \m{\mathsf{G}(D)} in Lemma~\ref{l:cleared}}
 \nt{$\nu$}{in Lemma~\ref{l:cartan} also a natural number, the exponent of the loss of the Cartan product}
 \nt{$\mathbb{H}$, $\mathcal{Z}$, $d_X(\tau)$, $r'$, $R$ (field), $\mathbb{Q}$}{the hyperbolic plane; a

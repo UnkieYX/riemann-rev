@@ -55,7 +55,7 @@
   "F": "\\Phi_0",
   "ρ": "\\rho",
   "hF": "\\mathfrak{h}",
-  "m": "\\mathsf{m}",
+  "m": "\\mathsf{i}",
   "C": "C",
   "B": "B",
   "X": "X",
@@ -560,7 +560,7 @@
      "W",
      "s"
     ],
-    "tex": "\\mathsf{m}(#1,#2,#3)",
+    "tex": "\\mathsf{i}(#1,#2,#3)",
     "symbol": ""
    },
    "binders": {}

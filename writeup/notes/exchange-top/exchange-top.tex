@@ -275,6 +275,7 @@ mathematics\par}}
 {\color{rulegrey}\hrule height 0.6pt}
 \vspace{7pt}
 \thispagestyle{empty}
+\input{pointers.tex}
 
 \textbf{Summary.} Let $\sX$ be a hermitian space over a CM field and let $\sV$, $\sV'$ be hermitian spaces whose
 ranks add up to the rank of $\sX$. The \emph{exchange identity} says that the theta integrals of the pairs
@@ -361,12 +362,12 @@ $\U(\sV'\oplus\sW_1)$ which is non-negative and does not vanish near~$1$. Assume
 
 \emph{(the period condition) for every split tame character $\fc$ of weight $\kappa$, with
 $\omega=\omega_{\fc}^{-1}\upsilon^{|\bn|/2}$, and every real point $\sh$ of $\U(\sV'\oplus\sW_1)$ there is a real
-point $\mathsf{p}$ of $\U(\sV')\times\U(\sW_1)$ such that, for all $B\in\GL_{\bb}(\A_E)$, with $\det_\infty B$ the idele that is $\det B$ at the
+point $\mathfrak{G}$ of $\U(\sV')\times\U(\sW_1)$ such that, for all $B\in\GL_{\bb}(\A_E)$, with $\det_\infty B$ the idele that is $\det B$ at the
 infinite places and $1$ at the finite ones, all characters $\omega'$, finite data $F$, adelic matrices $\sx$ and points
 $\sg$, $\sy$:}
 \begin{multline*}
 \int_{[\U(\sW_1)]}\thetaOnRealData{\sW_1}{\sV'\oplus\sW_1}{\omega}{\omega\omega'}{F\boxtimes F_{\fc}}{\tbinom{\sx}{0}}{(\sg,\sy\oplus\mathsf{u})}\\
-\Bigl(\omega_\infty(1,\mathsf{p}\sh)\,\mathrm{sl}_{\fS}\bigl((\mathsf{p}\sh)^{-1}\tbinom{B}{0};\fv\bigr)\Bigr)\,d\mathsf{u}\\
+\Bigl(\omega_\infty(1,\mathfrak{G}\sh)\,\mathrm{sl}_{\fS}\bigl((\mathfrak{G}\sh)^{-1}\tbinom{B}{0};\fv\bigr)\Bigr)\,d\mathsf{u}\\
 =\frac{\Omega(\sh)\,\mathrm{l}(\fc)}{\omega^{\mathrm{bc}}_{\fc}(\det_\infty B)\,|\det_\infty B|^{|\bn|/2}}\;
 \thetaOnRealData{\sW_1}{\sV'}{\omega}{\omega'}{F}{\sx}{(\sg,\sy)}\bigl(\mathrm{sl}_{\fS}(B;\fv')\bigr);
 \end{multline*}
@@ -466,9 +467,9 @@ of $\sO$ and to $0$ elsewhere. The character $\chi$ is \kw{tame} if there are a 
 surjective homomorphism $\sO\to\bar{\sR}$ with kernel $\varpi\sO$ and a primitive multiplicative character $\bar\chi$
 of $\bar{\sR}$ such that $\inu{\chi}$ is $\bar\chi$ composed with the reduction $\sz\mapsto\bar{\sz}$. Here a
 multiplicative character $\bar\chi$ of a finite commutative ring $\bar{\sR}$ (extended by $0$ to the non-units) is
-\kw{primitive} if for every $\mathsf{a}\ne0$ in $\bar{\sR}$ there is $\mathsf{c}$ with
-$\bar\chi(1+\mathsf{c}\mathsf{a})\notin\{0,1\}$, and an additive character $\bar{\mathrm{e}}$ of $\bar{\sR}$ is
-\kw{primitive} if for every $\mathsf{a}\ne0$ there is $\mathsf{c}$ with $\bar{\mathrm{e}}(\mathsf{c}\mathsf{a})\ne1$,
+\kw{primitive} if for every $\mathfrak{R}\ne0$ in $\bar{\sR}$ there is $\mathsf{c}$ with
+$\bar\chi(1+\mathsf{c}\mathfrak{R})\notin\{0,1\}$, and an additive character $\bar{\mathrm{e}}$ of $\bar{\sR}$ is
+\kw{primitive} if for every $\mathfrak{R}\ne0$ there is $\mathsf{c}$ with $\bar{\mathrm{e}}(\mathsf{c}\mathfrak{R})\ne1$,
 that is, if it is non-trivial on every non-zero ideal. For an integral
 $\ssx\in\Mat{\bb}{\bn}(\sF)$ the \kw{standard column datum} and, for an identification
 $\se\colon\bb\sqcup\ba\simeq\bn$, the \kw{standard row datum} are the functions
@@ -645,12 +646,12 @@ $f(\operatorname{lev}_{\fS_1}(\sq,\sg))$ does not depend on the torus coordinate
 (M.~Kneser, J.~reine angew.\ Math.\ 218 (1965), §1 and Satz~2; a weaker form, a consequence of strong
 approximation for the special unitary group with the hypothesis on the torus); \emph{unfolding in stages}: let
 $\mathcal{G}_1\times\mathcal{G}_2\to\mathcal{G}$ be a closed embedding of a product of unimodular groups in a unimodular
-group, written $(\mathsf{l},\mathsf{a})\mapsto\mathsf{l}\mathsf{a}$, let $\mathcal{G}_0\subset\mathcal{G}_2$ be a discrete
+group, written $(\mathsf{l},\mathfrak{R})\mapsto\mathsf{l}\mathfrak{R}$, let $\mathcal{G}_0\subset\mathcal{G}_2$ be a discrete
 subgroup and $\Omega$ a non-negative function on $\mathcal{G}$ that does not vanish near some point; then there is
 $\mathrm{R}\ne0$ such that $\int_{\mathcal{G}_0\backslash\mathcal{G}}f=\mathrm{R}\,\rc$ for every continuous integrable
 function $f$ on $\mathcal{G}$, invariant on the left under $\mathcal{G}_0$, and every number $\rc$ with the following
 property: for every $\sg\in\mathcal{G}$ there is a shift $\sk\in\mathcal{G}_1\times\mathcal{G}_2$ with
-$\int_{\mathcal{G}_1}\int_{\mathcal{G}_0\backslash\mathcal{G}_2}f(\mathsf{l}\,\mathsf{a}\,\sk\,\sg)\,d\mathsf{a}\,d\mathsf{l}=\Omega(\sg)\,\rc$
+$\int_{\mathcal{G}_1}\int_{\mathcal{G}_0\backslash\mathcal{G}_2}f(\mathsf{l}\,\mathfrak{R}\,\sk\,\sg)\,d\mathfrak{R}\,d\mathsf{l}=\Omega(\sg)\,\rc$
 (reference to be confirmed); the averaging criterion for the vanishing of an integral over a quotient;
 $\LP{\fc}{e}>0$.}
 
@@ -911,23 +912,23 @@ for all $\sy$ and $\mathrm{n}(\sx)\ne0$. Then $\dS\in\cP$.
 \begin{proof}
 The partner $\dS$ is locally constant and vanishes off the compact set of primitive matrices, so there is an
 exponent $\mathbf{i}$ with $\dS(\sy+\varpi^{\mathbf{i}}\sz)=\dS(\sy)$ for all $\sy$ and all integral $\sz$. Put
-$\mathsf{d}=\varpi^{-\mathbf{i}}\bigl(1-\sx(1-\varpi^{\mathbf{i}})\ssx\bigr)$. It is invertible, with integral inverse
-$\varpi^{\mathbf{i}}+(1-\varpi^{\mathbf{i}})\sx\ssx$, and $\ssx\mathsf{d}=\ssx$, $\mathsf{d}\sx=\sx$. The function
-\[G'(\sy)=\int_{\GL_{\bn}(\sO)}\dS(\sk^{-1}\sx)\,G(\mathsf{d}\,\sk\,\sy)\,d\sk\]
+$\mathfrak{U}=\varpi^{-\mathbf{i}}\bigl(1-\sx(1-\varpi^{\mathbf{i}})\ssx\bigr)$. It is invertible, with integral inverse
+$\varpi^{\mathbf{i}}+(1-\varpi^{\mathbf{i}})\sx\ssx$, and $\ssx\mathfrak{U}=\ssx$, $\mathfrak{U}\sx=\sx$. The function
+\[G'(\sy)=\int_{\GL_{\bn}(\sO)}\dS(\sk^{-1}\sx)\,G(\mathfrak{U}\,\sk\,\sy)\,d\sk\]
 lies in $\cP$: the integrand is a locally constant family of elements of $\cP$ over a compact group, by (i) and
 (ii), so the integral is a finite combination of its members (unit 105). We show $G'=\mathrm{K}_0\dS$ with
-$\mathrm{K}_0=\int|G(\mathsf{d}\sk\sx)|\,d\sk$, which is positive because the integrand is continuous,
-non-negative and equal to $\mathrm{n}(\sx)\ne0$ at $\sk=1$. If $G(\mathsf{d}\sk\sy)\ne0$ then $\mathsf{d}\sk\sy$ is
-integral and $\ssx\sk\sy=\ssx\mathsf{d}\sk\sy$ has a unit determinant, so $\sy$ is primitive; hence both sides
+$\mathrm{K}_0=\int|G(\mathfrak{U}\sk\sx)|\,d\sk$, which is positive because the integrand is continuous,
+non-negative and equal to $\mathrm{n}(\sx)\ne0$ at $\sk=1$. If $G(\mathfrak{U}\sk\sy)\ne0$ then $\mathfrak{U}\sk\sy$ is
+integral and $\ssx\sk\sy=\ssx\mathfrak{U}\sk\sy$ has a unit determinant, so $\sy$ is primitive; hence both sides
 vanish at a $\sy$ that is not primitive. Let $\sy=\colk{\se}{\mathsf{l}}$ and $\sx=\colk{\se}{\mathsf{j}}$ with
 $\mathsf{l},\mathsf{j}\in\GL_{\bn}(\sO)$ (Input~2). Replacing $\sk$ by $\sk\,\mathsf{j}\mathsf{l}^{-1}$,
-\[G'(\sy)=\int\dS(\mathsf{l}\mathsf{j}^{-1}\sk^{-1}\sx)\,G(\mathsf{d}\sk\sx)\,d\sk .\]
+\[G'(\sy)=\int\dS(\mathsf{l}\mathsf{j}^{-1}\sk^{-1}\sx)\,G(\mathfrak{U}\sk\sx)\,d\sk .\]
 Where the integrand is non-zero, $\sg=\ssx\sk\sx$ lies in $\GL_{\bb}(\sO)$ and
 $\sk\sx=\sx\sg+\varpi^{\mathbf{i}}\sz$ with $\sz$ integral, so $\mathsf{l}\mathsf{j}^{-1}\sk^{-1}\sx=\sy\sg^{-1}$ up to
 $\varpi^{\mathbf{i}}$ times an integral matrix. By the choice of $\mathbf{i}$ and the law $\dS(\sy\sg)\chi(\det\sg)=\dS(\sy)$ of a
 partner (unit 112), $\dS(\mathsf{l}\mathsf{j}^{-1}\sk^{-1}\sx)=\chi(\det\sg)\dS(\sy)$, while
-$G(\mathsf{d}\sk\sx)=\mathrm{n}(\mathsf{d}\sk\sx)\chi^{-1}(\det\sg)$. The product is
-$\dS(\sy)\,|G(\mathsf{d}\sk\sx)|$, since $|\chi|=1$ on units. So $G'=\mathrm{K}_0\dS$ and $\dS\in\cP$.
+$G(\mathfrak{U}\sk\sx)=\mathrm{n}(\mathfrak{U}\sk\sx)\chi^{-1}(\det\sg)$. The product is
+$\dS(\sy)\,|G(\mathfrak{U}\sk\sx)|$, since $|\chi|=1$ on units. So $G'=\mathrm{K}_0\dS$ and $\dS\in\cP$.
 \end{proof}
 \leanline{\lean{partnermemofstdColDatum}}
 
@@ -1078,9 +1079,9 @@ applies. In both cases the coefficient vanishes by hypothesis.
 \begin{definition}[the theta functional on real data]\label{d:threal}
 Let $E$ be a CM field with a CM type and Weil data, $\sW_1$ and $\sV$ hermitian spaces with index sets $\bn$ and
 $\ba$, $\omega$ and $\omega'$ characters of $\U(1)(\A)$, $F$ a finite datum for $(\sW_1,\sV)$, $\sx$ an adelic
-$\ba\times\bn$ matrix and $\mathsf{p}$ a point of $\U(\sW_1)(\A)\times\U(\sV)(\A)$. Then
-\[\thetaOnRealData{\sW_1}{\sV}{\omega}{\omega'}{F}{\sx}{\mathsf{p}}\colon\quad
-\fv\longmapsto\theta\bigl(\operatorname{heis}(\sx)\,\omega_{\sW_1,\sV}(\omega,\omega')(\mathsf{p})(\fv\otimes F)\bigr)\]
+$\ba\times\bn$ matrix and $\mathfrak{G}$ a point of $\U(\sW_1)(\A)\times\U(\sV)(\A)$. Then
+\[\thetaOnRealData{\sW_1}{\sV}{\omega}{\omega'}{F}{\sx}{\mathfrak{G}}\colon\quad
+\fv\longmapsto\theta\bigl(\operatorname{heis}(\sx)\,\omega_{\sW_1,\sV}(\omega,\omega')(\mathfrak{G})(\fv\otimes F)\bigr)\]
 is a continuous linear functional on the real data of the pair; $\operatorname{heis}(\sx)$ is the operator of
 the Heisenberg group attached to the vector of $\sx$.
 \end{definition}
@@ -1105,9 +1106,9 @@ adelic frame. As $T$ is invertible, the coefficient is the integral over the quo
 stabilizer $\operatorname{Stab}$ of $\mathsf{v}'$ of the theta term at $\mathsf{v}'$ (Input~3). Let $\tau$ be an
 infinite place where $T_\tau$ is not of the form $-\mathsf{c}^{*}\mathsf{c}$, and $\mathsf{w}_0$ the component of $\mathsf{v}'$ at
 $\tau$. The hermitian matrix $\mathsf{w}_0^{*}\operatorname{diag}(\sY)\mathsf{w}_0$ is not negative semidefinite, so
-some vector $\mathsf{a}_0$ has $\mathsf{a}_0^{*}\mathsf{w}_0^{*}\operatorname{diag}(\sY)\mathsf{w}_0\mathsf{a}_0=1$;
+some vector $\mathfrak{R}_0$ has $\mathfrak{R}_0^{*}\mathsf{w}_0^{*}\operatorname{diag}(\sY)\mathsf{w}_0\mathfrak{R}_0=1$;
 by Witt's theorem (Input~2) an element $\mathsf{u}_0$ of the real unitary group carries
-$\mathsf{w}_0\mathsf{a}_0$ to the basis vector of the index $\mathbf{i}$.
+$\mathsf{w}_0\mathfrak{R}_0$ to the basis vector of the index $\mathbf{i}$.
 
 \emph{No invariant functional.} Let $e_0\ge0$ be the integer with (number of positive signs of
 $\sZ)=\kappa(\tau)+e_0+1$. We claim that a continuous linear functional $\cL_1$ on the Fock model of the pair
@@ -1150,9 +1151,9 @@ $(\bb\sqcup\bn)\times\ba$ matrix over $\sF_\Sigma$; let $\dL$ be a function with
 set $\mathcal{U}$ and $\dL=\mathrm{st}_{\fA}\bigl(\sy\mapsto\rc_0\,\inu{\chi}(\det(\sy\mathsf{n}))\bigr)$; let
 $\fv$ be a rapid real datum; let $\omega$, $\omega''$ be characters with $\omega''=\omega\,\upsilon^{|\bb|}$; and
 let $\mathsf{c}$, $\mathsf{w}$, $\sq$, $\sg$ be the coordinates of a point. Put $f=\loc{\fv}{[\dL]}$ and
-$\mathsf{p}=\operatorname{rad}_{\fS}(\mathsf{c},\mathsf{w})\,\operatorname{lev}_{\fS}(\sq,\sg)$. Then:
+$\mathfrak{G}=\operatorname{rad}_{\fS}(\mathsf{c},\mathsf{w})\,\operatorname{lev}_{\fS}(\sq,\sg)$. Then:
 \begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2.3em,itemsep=1pt]
-\item the theta terms of $\fS$ for $(\sV,\omega'',\omega',f)$ at $\mathsf{p}$ are integrable;
+\item the theta terms of $\fS$ for $(\sV,\omega'',\omega',f)$ at $\mathfrak{G}$ are integrable;
 \item for every rational $\ba\times\bb$ matrix $\mathsf{v}$, with $\mathsf{v}'=\mathrm{x}_{\sV}^{-1}\mathsf{v}$,
 every adelic $\ba\times\bb$ matrix $Y$ with $\mathsf{v}'\sq=\mathrm{sc}_EY$ and every point $\sk$ of $\U(\sV)(\A)$,
 with $\sy=\sk_f^{-1}Y_f$, the theta term at $\mathsf{v}$ and $\sk$ equals
@@ -1169,17 +1170,17 @@ components of $\sy$ at $\Sigma$;
 \item for all signs $\mathsf{t}'$ on $\bb$ and every $\bb\times\bb$ matrix $T$ over $E$ that, as an adelic matrix, is not represented
 by $\mathsf{t}'$: if every non-zero real slice $\mathrm{sl}_{\fS}(\sx;\fv)$ has a Gram matrix
 $\sx^{*}\operatorname{diag}(\sV)\sx$ that is represented by $\mathsf{t}'$, then
-$\cf{\fS}{\mathbf{j} T}{\thI{\sX}{\sV}{\omega''}{\omega'}{f}}(\mathsf{p})=0$.
+$\cf{\fS}{\mathbf{j} T}{\thI{\sX}{\sV}{\omega''}{\omega'}{f}}(\mathfrak{G})=0$.
 \end{enumerate}
 \end{proposition}
 \begin{proof}
 (1) The datum is named at a set of places disjoint from its conjugate by a Schwartz--Bruhat function, and $\fv$ is
 rapid; integrability then holds once the matrices at which $\dL$ does not vanish give left-invertible transposed
-coordinate matrices at $\mathsf{p}$ (Input~3). Where $\dL\ne0$ the matrix $\sy(\fA_1\mid\fA_2)$ of the standard
-datum has a unit determinant, and the coordinate matrix of $\mathsf{p}$ on the frame of $\fS$ is the adelic frame
+coordinate matrices at $\mathfrak{G}$ (Input~3). Where $\dL\ne0$ the matrix $\sy(\fA_1\mid\fA_2)$ of the standard
+datum has a unit determinant, and the coordinate matrix of $\mathfrak{G}$ on the frame of $\fS$ is the adelic frame
 times a block triangular matrix with diagonal blocks $\sq$ and an invertible one; this gives the left inverse.
 
-(2) Move the datum through the two factors of $\mathsf{p}$. The radical element contributes the character
+(2) Move the datum through the two factors of $\mathfrak{G}$. The radical element contributes the character
 $\mathrm{e}_{\A}(\frac12\tr(\mathsf{w}\,\mathsf{v}^{*}\mathrm{J}_{\sV}\mathsf{v}))$ and the Heisenberg operator of $\mathsf{v}'\mathsf{c}^{*}\operatorname{diag}(\sW_1)$; the Levi element
 contributes $\omega'_{\ba}(\det\sq)^{-1}|\det\sq|^{|\ba|/2}$ and replaces $\mathsf{v}'$ by $\mathsf{v}'\sq$ (Input~3, with
 $\omega''=\omega\upsilon^{|\bb|}$). What remains is the source term of the local datum on the adapted frame: the
@@ -1256,15 +1257,15 @@ $\rC\,|\rc|^2=\LP{\fc}{|\bn|-\lfloor|\bm|/2\rfloor}\cdot\cN(\fc)$ and
 Both data are rapid by assumption. \emph{The constant.} The inclusion of $\U(\sV')\times\U(\sW_1)$ in
 $\U(\sV'\oplus\sW_1)$ is a closed embedding. Unfolding in stages (Input~5), with the weight that is
 $\Omega$ at the infinite places on the points whose finite part lies in $\mathcal{K}_f$ up to a block
-element, and $0$ on the other points, gives a number $\mathrm{R}\ne0$. Let $\mathsf{a}=\det(\mathrm{sc}_E\,\mathrm{x}_{\sV'})$,
+element, and $0$ on the other points, gives a number $\mathrm{R}\ne0$. Let $\mathfrak{R}=\det(\mathrm{sc}_E\,\mathrm{x}_{\sV'})$,
 an idele, and
-$\mathrm{k}=\operatorname{vac}_{\fS}(\sV'\oplus\sW_1)\,\operatorname{vac}_{\fS}(\sV')^{-1}\,|\mathsf{a}|^{|\bn|/2}$.
+$\mathrm{k}=\operatorname{vac}_{\fS}(\sV'\oplus\sW_1)\,\operatorname{vac}_{\fS}(\sV')^{-1}\,|\mathfrak{R}|^{|\bn|/2}$.
 Take $\rC=|\mathrm{R}\,\mathrm{k}|^{-2}$. Fix a split tame character $\fc$ of weight $\kappa$, and let $\fA$ be the
 frame of $\fS$ adapted to the places of $\fc$. By Lemma~\ref{l:rowstd} there is $\rc_1$ with $|\rc_1|=1$ and
 $\str{\se'}{\chi_{\fc}}{\fA_3'}=\mathrm{st}_{\fA}(\sy\mapsto\rc_1\inu{\chi_{\fc}}(\det\sy))$. Let $(\cM,\cD)$ be the
 equivariant lift of Proposition~\ref{p:lift} for $\sX$, $\sV'\oplus\sW_1$, $\sV'$, the data $\fv$, $\fv'$ and the
 constant
-\[\rc=\mathrm{R}\,\mathrm{k}\,\rc_1\,\omega^{\mathrm{bc}}_{\fc}(\mathsf{a})\,\mathrm{l}(\fc).\]
+\[\rc=\mathrm{R}\,\mathrm{k}\,\rc_1\,\omega^{\mathrm{bc}}_{\fc}(\mathfrak{R})\,\mathrm{l}(\fc).\]
 Then $\rC|\rc|^2=|\mathrm{l}(\fc)|^2$, and this is $\LP{\fc}{|\bb|+|\bn|-|\bm|/2}$ times
 $|\mathrm{l}(\fc)|^2/\LP{\fc}{|\bn|/2}$ because $|\bm|=|\bn|+2|\bb|$ and the products of $L$-values are positive.
 For an integral $\sz$ the row and column data of $\sz$ are partners, so the asserted identity is
@@ -1280,14 +1281,14 @@ small integral is the integral of the theta term at $1$ over $\U(\sV')(\A)$, the
 (Input~3). By unfolding in stages the first is $\mathrm{R}$ times the number $\rc'$ for which the inner integral
 over $[\U(\sW_1)]$ of the large theta term at a point $\sh$, shifted by a point of $\U(\sV')\times\U(\sW_1)$ that
 may depend on $\sh$, is $\Omega(\sh)\,\rc'$ times the small theta term; the shift of Input~5 is the point
-$\mathsf{p}$ of the period condition. If the finite part of the point lies in $\mathcal{K}_f$ up to a block element, insert the explicit terms of
+$\mathfrak{G}$ of the period condition. If the finite part of the point lies in $\mathcal{K}_f$ up to a block element, insert the explicit terms of
 Proposition~\ref{p:terms}\,(2): for the large pair with the constant $\rc_1$ and the matrix $1$, for the small one
 with the frame $\binom10$; the standard row datum is fixed by the integral point, the named vector of the large
 pair is the product of the vector named by the indicator of the integral matrices and of $F_{\fc}$, and the
 period condition, used with $B=\sy^{-1}Y$, evaluates the integral over $[\U(\sW_1)]$. The characters are collected
 as follows: $\omega(\det B)$ splits into its infinite and finite parts; the quotient of the values of
 $\inu{\chi_{\fc}}$ at $\det\sx$ and at its conjugate is the value of $\omega_{\fc}$ at the finite part (unit 38);
-$|\det\sy|=1$ for unitary $\sy$. The result is $\rc'=\mathrm{k}\,\rc_1\,\omega^{\mathrm{bc}}_{\fc}(\mathsf{a})\,\mathrm{l}(\fc)$.
+$|\det\sy|=1$ for unitary $\sy$. The result is $\rc'=\mathrm{k}\,\rc_1\,\omega^{\mathrm{bc}}_{\fc}(\mathfrak{R})\,\mathrm{l}(\fc)$.
 If the finite part does not lie in $\mathcal{K}_f$ up to a block element, the large theta term vanishes: were the
 finite matrix integral, Witt's theorem over $\hat{\mathfrak{o}}_E$ (Input~2) would produce such a block element. So
 the coefficient of $\cD(\dS_0)$ is $\mathrm{R}\rc'-\rc=0$ times the small coefficient.
@@ -1329,10 +1330,10 @@ $\bb\times\bb$ matrix $\mathsf{c}$.
 Put $\mathsf{w}=(\sx^{*}\mathrm{J}\sx)^{-1}\sx^{*}$ and, for an $\bm\times\bm$ matrix $\sg$,
 $\mathsf{S}_0(\sg)=(\sg\sx\mathsf{w}-\sx\mathsf{w}\sg^{*})\mathrm{J}$, which is skew for $\mathrm{J}$, so that
 $\exp\mathsf{S}_0(\sg)$ is unitary. The map $\sg\mapsto\exp(\mathsf{S}_0(\sg))(\sg-\mathsf{S}_0(\sg))$ has derivative the identity at
-$\sg=1$, so it has a smooth local inverse $\mathsf{A}$ near $1$ (and a smooth function defined everywhere agrees
-with it near $1$, unit 112). With $\mathsf{p}(\sy)=1-(\sx-\sy)\mathsf{w}\mathrm{J}$ one has
-$\mathsf{p}(\sy)\sx=\sy$ and $\mathsf{p}(\sx)=1$; put $\sk(\sy)=\exp\mathsf{S}_0(\mathsf{A}(\mathsf{p}(\sy)))$. Near $\sx$,
-$\sk(\sy)\bigl(\mathsf{A}\mathsf{p}(\sy)-\mathsf{S}_0(\mathsf{A}\mathsf{p}(\sy))\bigr)\sx=\mathsf{p}(\sy)\sx=\sy$, and
+$\sg=1$, so it has a smooth local inverse $\mathbf{C}$ near $1$ (and a smooth function defined everywhere agrees
+with it near $1$, unit 112). With $\mathfrak{G}(\sy)=1-(\sx-\sy)\mathsf{w}\mathrm{J}$ one has
+$\mathfrak{G}(\sy)\sx=\sy$ and $\mathfrak{G}(\sx)=1$; put $\sk(\sy)=\exp\mathsf{S}_0(\mathbf{C}(\mathfrak{G}(\sy)))$. Near $\sx$,
+$\sk(\sy)\bigl(\mathbf{C}\mathfrak{G}(\sy)-\mathsf{S}_0(\mathbf{C}\mathfrak{G}(\sy))\bigr)\sx=\mathfrak{G}(\sy)\sx=\sy$, and
 $\bigl(\sg-\mathsf{S}_0(\sg)\bigr)\sx$ lies in the column space of $\sx$, since $\sg\sx\mathsf{w}\mathrm{J}\sx=\sg\sx$.
 \end{proof}
 \leanline{\lean{existscontDiffwitt}}
@@ -1369,7 +1370,7 @@ condition let $\sy=\mathsf{f}_0(\sh^{-1}\sx_0)$. If $\Omega_1(\sy)=0$ both sides
 $\mathsf{c}_\tau$ preserving the form of $\sV'$ with $\sk(\sy_\tau)\sx_0\mathsf{c}_\tau=(\sh^{-1}\sx_0)_\tau$, hence
 elements $\mathsf{u}_\tau$ of the real unitary group of $\sV'$; then $\sh_\tau\sk(\sy_\tau)(\mathsf{u}_\tau\oplus1)$
 fixes $\sx_0$, so it is $1\oplus\mathsf{q}_\tau$ with $\mathsf{q}_\tau$ in the real unitary group of $\sW_1$. Use
-the point $\mathsf{p}=(\mathsf{u},\mathsf{q}^{-1})$. At the slice argument $\sx=\sh^{-1}\sx_0\mathsf{u}^{-1}B$ one
+the point $\mathfrak{G}=(\mathsf{u},\mathsf{q}^{-1})$. At the slice argument $\sx=\sh^{-1}\sx_0\mathsf{u}^{-1}B$ one
 checks $\mathsf{f}_0(\sx)=\sy$, so the slices of $\fx$ and $\fx'$ are those written above. The Weil representation
 of the point on $\fv\boxtimes\fv_1$ factors by Lemma~\ref{l:box}; the theta kernel of $(\sW_1,\sW_1)$ with
 $\fv_1$, integrated over $[\U(\sW_1)]$, is the theta integral on the large side, which is constant
@@ -1428,16 +1429,16 @@ $\mathsf{P}^{*}\operatorname{diag}(\sW)\mathsf{P}=\mathsf{B}$; multiply by $\mat
 Let $E$ be a CM field with a CM type and Weil data, $\sW$ and $\sW'$ hermitian spaces with index sets $\bn$ and
 $\bn'$, and $\fS$ a splitting of $\sW$ over $\sW'$ along $\br$ that is adapted at $1$ with signs $\mathsf{t}$; let
 $\mathsf{L}$, $\mathsf{I}$, $\mathsf{K}$ be the blocks of its mixed model and $\mathrm{P}_{+}$ the projections to
-the positive coordinates. For all coordinate vectors $\mathsf{a}$ and $\mathsf{u}$ there is $\mathsf{U}$ with
-$\mathrm{P}_{+}\mathsf{U}=\mathsf{L}(-\mathsf{a})+\mathsf{I}\,\mathrm{P}_{+}\mathsf{u}+\mathsf{K}(-\mathsf{a})$
+the positive coordinates. For all coordinate vectors $\mathfrak{R}$ and $\mathsf{u}$ there is $\mathbf{F}$ with
+$\mathrm{P}_{+}\mathbf{F}=\mathsf{L}(-\mathfrak{R})+\mathsf{I}\,\mathrm{P}_{+}\mathsf{u}+\mathsf{K}(-\mathfrak{R})$
 such that, for every polynomial in the positive coordinates, with Fock vector $\fv$: the slice of $\fv$ at
-$\mathsf{a}$, evaluated at $\mathsf{u}$, is $\fv(\mathsf{U})$.
+$\mathfrak{R}$, evaluated at $\mathsf{u}$, is $\fv(\mathbf{F})$.
 \end{lemma}
 \begin{proof}
-Put $\mathsf{J}_0(\mathsf{a},\mathsf{z},\mathsf{b})=\mathsf{L}\mathsf{a}+\mathsf{I}\mathsf{z}+\mathsf{K}\mathsf{b}$ and
-$\mathsf{U}=\mathsf{J}_0(-\mathsf{a},\mathsf{u},-\mathsf{a})$. Lemma~\ref{l:frame} gives
-$\mathrm{P}_{+}\mathsf{J}_0(\mathsf{a},\mathsf{z},\mathsf{b})=\mathsf{J}_0(\tfrac12(\mathsf{a}+\mathsf{b}),\mathrm{P}_{+}\mathsf{z},\tfrac12(\mathsf{a}+\mathsf{b}))$
-and $\langle\mathsf{J}_0(\mathsf{a},\mathsf{u},\mathsf{a}),\mathsf{J}_0(\mathsf{c},\mathsf{z},\mathsf{c})\rangle=2\langle\mathsf{a},\mathsf{c}\rangle+\langle\mathsf{u},\mathsf{z}\rangle$,
+Put $\mathsf{J}_0(\mathfrak{R},\mathsf{z},\mathsf{b})=\mathsf{L}\mathfrak{R}+\mathsf{I}\mathsf{z}+\mathsf{K}\mathsf{b}$ and
+$\mathbf{F}=\mathsf{J}_0(-\mathfrak{R},\mathsf{u},-\mathfrak{R})$. Lemma~\ref{l:frame} gives
+$\mathrm{P}_{+}\mathsf{J}_0(\mathfrak{R},\mathsf{z},\mathsf{b})=\mathsf{J}_0(\tfrac12(\mathfrak{R}+\mathsf{b}),\mathrm{P}_{+}\mathsf{z},\tfrac12(\mathfrak{R}+\mathsf{b}))$
+and $\langle\mathsf{J}_0(\mathfrak{R},\mathsf{u},\mathfrak{R}),\mathsf{J}_0(\mathsf{c},\mathsf{z},\mathsf{c})\rangle=2\langle\mathfrak{R},\mathsf{c}\rangle+\langle\mathsf{u},\mathsf{z}\rangle$,
 the real frame matrix being orthonormal. Both sides of the asserted identity are continuous and linear in the
 polynomial vector, so it suffices to compare them on the Heisenberg translates of the vacuum (unit 37), where the
 slice is explicit and both sides are the same Gaussian exponential by the two formulas.
@@ -1450,7 +1451,7 @@ index sets $\bn$, $\bn'$, $\br$, $\br'$; let $\fA$ be a base-adapted splitting o
 and $\fS$ a base-adapted splitting of $\sV'$ over $\sV$ along one line. Let $e$ be a natural number, $\kappa(\tau)$
 natural numbers at the infinite places, $\mathrm{b}$ a parameter of the cone integral and $\mathrm{z}$ a real
 number with $1\le\mathrm{z}$, and suppose $|\bn'|=2(e+\negc(\sW'))$. Then the cone integral with weights $e+\kappa$,
-\[\fv'\longmapsto\iint\operatorname{cone}_{\fA,\fS}(e+\kappa,\mathrm{b},\mathrm{z};\fv',\mathsf{p})\,d\mathsf{p}\]
+\[\fv'\longmapsto\iint\operatorname{cone}_{\fA,\fS}(e+\kappa,\mathrm{b},\mathrm{z};\fv',\mathfrak{G})\,d\mathfrak{G}\]
 (the integral of the cone integrand of the tower property for the product of two Haar measures) has this
 property: every element of the set $\detVectors{e}{\kappa}$ of the pair $(\sW,\sV)$ is the cone integral of an element
 of the set $\detVectors{e}{\kappa}$ of the pair $(\sW',\sV')$. (Nothing is said about the cone integrals of the other
@@ -1473,8 +1474,8 @@ $\posCoordMatrix{\operatorname{sgn}_{\sW'}}{\operatorname{sgn}_{\sV'}}{G}{\,\cdo
 by the unitary frame matrix, to the block sum of the Levi coordinate $\mathsf{q}_\tau$ on the hyperbolic plane and of
 $\posCoordMatrix{\operatorname{sgn}_{\sW}}{\operatorname{sgn}_{\sV}}{F}{\mathsf{u}}$; so each of its principal
 minors is $\mathsf{q}_\tau$ times the corresponding minor of the smaller matrix. Therefore the cone integrand of
-$\mathrm{R}(\rc')$ at a point $\mathsf{p}$ is $\exp(\mathrm{E}_0(\mathsf{p}))\,\rc'\rc^{-1}\fv$ with the real function
-$\mathrm{E}_0(\mathsf{p})=-\sum_\tau|\mathsf{q}_\tau|^2+\log\bigl(|\mathsf{q}|^{\mathrm{z}}\prod_\tau|\mathsf{q}_\tau|^{2(e+\kappa(\tau))}\bigr)$. For
+$\mathrm{R}(\rc')$ at a point $\mathfrak{G}$ is $\exp(\mathrm{E}_0(\mathfrak{G}))\,\rc'\rc^{-1}\fv$ with the real function
+$\mathrm{E}_0(\mathfrak{G})=-\sum_\tau|\mathsf{q}_\tau|^2+\log\bigl(|\mathsf{q}|^{\mathrm{z}}\prod_\tau|\mathsf{q}_\tau|^{2(e+\kappa(\tau))}\bigr)$. For
 $\fv\ne0$ the function $\exp\mathrm{E}_0$ is integrable with positive integral, and
 $\rc'=\rc\,(\int\exp\mathrm{E}_0)^{-1}$ gives a determinant vector with cone integral $\fv$; for $\fv=0$ take $0$.
 \end{proof}
@@ -1497,18 +1498,18 @@ places of $\fa$; the level indicator $\mathbb{1}_{\fa}$, a function on $\Mat{\bn
 $\mathrm{t}(\fa)$, the product over the twist places of the orders of $\GL_{\br}$ of the residue fields; the level
 group of $\fa$ and its index $\mathrm{i}(\fa)$ in the stabilizer of the integral lattice; and the action of the
 product of the groups $\GL_{\br}$ of the residue fields of the chosen places on $\mathcal{A}(\fa)$. A parameter
-on $\sW(\fa)$ may \kw{fit} $\fa$. A form $F\in\mathcal{A}(\fa)$ \kw{lifts} a family $\mathsf{p}$ of complex
-numbers $\mathsf{p}(\fp,n)$, $n$ a natural number, if at every finite place $\fp\ne\bar{\fp}$ off the places of $\fa$ and their conjugates
+on $\sW(\fa)$ may \kw{fit} $\fa$. A form $F\in\mathcal{A}(\fa)$ \kw{lifts} a family $\mathfrak{G}$ of complex
+numbers $\mathfrak{G}(\fp,n)$, $n$ a natural number, if at every finite place $\fp\ne\bar{\fp}$ off the places of $\fa$ and their conjugates
 it is spherical with the Hecke polynomial that Hecke transfer (Input~7) attaches to the polynomial of
-$\mathsf{p}$ at $\fp$.
+$\mathfrak{G}$ at $\fp$.
 
 \textup{(b)} $P$ are parameters, $D$ admissible data, $\vartheta$ a tame character of $D$ and $j$ a lift index,
 $1\le j\le m$. Then $\sW_{j}(D)$ is the $j$-th space of the tower of the rows, $\fa_D(\vartheta,j)$ the $j$-th
 auxiliary pair, the \kw{forms of principal level} on a space are those of the parameter of the rows fixed by the
 principal level at the chosen places, and the \kw{adjoint lift} $\theta^{*}_{D,\vartheta,j}$ is the adjoint of
 $\theta_{\fa_D(\vartheta,j)}$, a linear map from the forms of principal level on $\sW_{j}(D)$ to
-$\mathcal{A}(\fa_D(\vartheta,j))$. The \kw{eigenpart} of a space for a family $\mathsf{p}$ consists of the forms
-of principal level on which each Hecke operator acts by the value of $\mathsf{p}$. $\Theta^{\circ}_{D,\vartheta}$
+$\mathcal{A}(\fa_D(\vartheta,j))$. The \kw{eigenpart} of a space for a family $\mathfrak{G}$ consists of the forms
+of principal level on which each Hecke operator acts by the value of $\mathfrak{G}$. $\Theta^{\circ}_{D,\vartheta}$
 is the chain of the $m$ lifts as a map on all forms of principal level on the first space $\sY_0(D)$ of the
 chain.
 
@@ -1545,9 +1546,9 @@ whose real part is $\fv$ and whose finite part is the function $\mathrm{t}(\fa)\
 places of $\fa$.
 \end{lemma}
 \begin{proof}
-$\Upsilon(\fa)$ is the sum, over the elements $\mathsf{A}$ of the product of the groups $\GL_{\br}$ of the
+$\Upsilon(\fa)$ is the sum, over the elements $\mathbf{C}$ of the product of the groups $\GL_{\br}$ of the
 residue fields at the twist places, of the translates of the datum of $\mathbb{1}_{\fa}$ by lifts of
-$\mathsf{A}^{-1}$ that reduce to $1$ at the chosen places (unit 134). Each such lift lies in the principal level
+$\mathbf{C}^{-1}$ that reduce to $1$ at the chosen places (unit 134). Each such lift lies in the principal level
 at the chosen places and fixes $y$; by the equivariance of the theta lift each summand gives the same lift.
 \end{proof}
 \leanline{\lean{liftauxDatumeqliftmodDatum}}
@@ -1584,15 +1585,15 @@ $\pet{y'}{R(\sg)y}$; here $\bn$ and $\br$ are the index sets of the definite spa
 \leanline{\lean{gramFactor}\sep \lean{rallisTerm}}
 
 \begin{lemma}[the chain of lifts is spherical]\label{l:spherical}
-Let $P$ be parameters and $D$ admissible data, and let $\mathsf{p}$ be a family of complex numbers
-$\mathsf{p}(\fp,n)$. There is a family $G$ of functions $G(\fp)\colon\CC\to\CC$, one for each finite place, such
-that for every form $y$ in the eigenpart of $\sY_0(D)$ for $\mathsf{p}$ and every finite place $\fp\ne\bar{\fp}$ such
+Let $P$ be parameters and $D$ admissible data, and let $\mathfrak{G}$ be a family of complex numbers
+$\mathfrak{G}(\fp,n)$. There is a family $G$ of functions $G(\fp)\colon\CC\to\CC$, one for each finite place, such
+that for every form $y$ in the eigenpart of $\sY_0(D)$ for $\mathfrak{G}$ and every finite place $\fp\ne\bar{\fp}$ such
 that neither $\fp$ nor $\bar{\fp}$ is a chosen place, the form $\Theta^{\circ}_{D,1}(y)$ is spherical at $\fp$ with
 Hecke polynomial $G(\fp)$.
 \end{lemma}
 \begin{proof}
 A form is spherical with a given Hecke polynomial exactly when its algebraic form is (unit 102). Induct on the
-length of the chain. A form in the eigenpart is spherical at such $\fp$ with the Hecke polynomial of $\mathsf{p}$
+length of the chain. A form in the eigenpart is spherical at such $\fp$ with the Hecke polynomial of $\mathfrak{G}$
 (unit 138). Each further lift is, up to a scalar, the theta lift by a datum that is an arrow (unit 141), and Hecke
 transfer for theta lifts (Input~7) applies: the characters are unramified at $\fp$ because their tame parts are
 trivial off the places of the auxiliary pairs, and the trivial twist has no twist places.
@@ -1627,13 +1628,13 @@ the terms $A\cdot\gramFactor{\fa}\cdot\rallisTerm{D}{\vartheta}{j}{\sW_{j}(D)}{y
 \end{proof}
 
 \begin{lemma}[the adjoint lift transfers eigensystems]\label{l:lifts}
-In Setting~\ref{set:aux}\,(b), let $P$ be parameters, $D$ data, $\vartheta$ a tame character, $\mathsf{p}$ a
-family of complex numbers and $y$ a form in the eigenpart of $\sW_{j}(D)$ for $\mathsf{p}$. Then
-$\theta^{*}_{D,\vartheta,j}\,y$ lifts $\mathsf{p}$.
+In Setting~\ref{set:aux}\,(b), let $P$ be parameters, $D$ data, $\vartheta$ a tame character, $\mathfrak{G}$ a
+family of complex numbers and $y$ a form in the eigenpart of $\sW_{j}(D)$ for $\mathfrak{G}$. Then
+$\theta^{*}_{D,\vartheta,j}\,y$ lifts $\mathfrak{G}$.
 \end{lemma}
 \begin{proof}
 By Lemmas \ref{l:inner} and~\ref{l:adjoint} it is the algebraic form of a theta lift along an arrow; $y$ is
-spherical at the places in question with the Hecke polynomial of $\mathsf{p}$ (unit 138), and Hecke transfer
+spherical at the places in question with the Hecke polynomial of $\mathfrak{G}$ (unit 138), and Hecke transfer
 (Input~7) gives the polynomial required, the characters being unramified there.
 \end{proof}
 \leanline{\lean{liftsauxLift}}
@@ -1849,10 +1850,10 @@ auxPair} the auxiliary pair.
 \nt{$\sR$, $\bar{\sR}$}{a commutative ring; the residue ring of a tame character}
 \nt{$\sF_{\fc}$, $\sF_\Sigma$}{the product of the completions of $E$ at the places of $\fc$, of $\Sigma$}
 \nt{$\Mat{\ba}{\bn}(\sR)$, $\GL_{\bn}(\sR)$; $\sx^{\mathsf T}$, $\sx^{*}$, $\tr$}{matrices with rows $\ba$ and columns $\bn$, invertible matrices; transpose, conjugate transpose, trace}
-\nt{$\sg,\sh,\sk,\sx,\sy,\sz,\ssx,\sq$; $\mathsf{a},\mathsf{b},\mathsf{c},\mathsf{d},\mathsf{f},\mathsf{j},\mathsf{l},\mathsf{n},\mathsf{p},\mathsf{r},\mathsf{t},\mathsf{u},\mathsf{v},\mathsf{w},\mathsf{z}$}{matrices, vectors and points of groups: $\sk$ in a general linear or unitary group, $\sz$ an integral matrix or an element of $\sF$, $\ssx$ a left inverse, $\sq$ a Levi coordinate, $\mathsf{v}$ a rational frame, $\mathsf{c},\mathsf{w}$ the coordinates of a radical element, $\mathsf{t}$ signs, $\mathsf{p}$ a point or a family of eigenvalues, $\mathsf{r}$ a coset representative}
-\nt{$\mathsf{A},\mathsf{B},\mathsf{I},\mathsf{L},\mathsf{M},\mathsf{P},\mathsf{U}$, $\mathsf{J}_0$, $\mathsf{S}_0$, $\mathrm{P}_{+}$}{matrices of §\ref{s:real} and §\ref{s:det}: a local inverse, the form of a split frame, blocks of a mixed model, a matrix of positive coordinates, a frame matrix, a point, a combination of blocks, a skew matrix, the projection to positive coordinates}
+\nt{$\sg,\sh,\sk,\sx,\sy,\sz,\ssx,\sq$; $\mathsf{b},\mathsf{c},\mathsf{f},\mathsf{j},\mathsf{l},\mathsf{n},\mathsf{r},\mathsf{t},\mathsf{u},\mathsf{v},\mathsf{w},\mathsf{z}$; $\mathfrak{R},\mathfrak{U},\mathfrak{G}$}{matrices, vectors, points of groups and linear maps ($\sk$ in a general linear or unitary group, $\ssx$ a left inverse); matrices, vectors, points of groups and linear maps ($\mathsf{c},\mathsf{w}$ coordinates of a radical element, $\mathsf{t}$ signs); $\mathfrak{R}$ a ring element or a coordinate vector, $\mathfrak{U}$ a matrix, $\mathfrak{G}$ a point or a family of eigenvalues}
+\nt{$\mathbf{C},\mathsf{B},\mathsf{I},\mathsf{L},\mathsf{M},\mathsf{P},\mathbf{F}$, $\mathsf{J}_0$, $\mathsf{S}_0$, $\mathrm{P}_{+}$}{matrices of §\ref{s:real} and §\ref{s:det}: a local inverse, the form of a split frame, blocks of a mixed model, a matrix of positive coordinates, a frame matrix, a point, a combination of blocks, a skew matrix, the projection to positive coordinates}
 \nt{$\mathsf{K}$}{in §\ref{s:det} also a block of the mixed model (not the compact open subgroup of Chapters V and VI)}
-\nt{$\se$, $\se'$}{identifications of index sets, $\bb\sqcup\ba\simeq\bn$}
+\nt{$\se$, $\se'$}{identifications of index sets $\bb\sqcup\ba\simeq\bn$}
 \nt{$\colk{\se}{\sk}$, $\rowk{\se}{\sk}$}{the columns of $\sk$ indexed by $\bb$; the rows of $\sk^{-1}$ indexed by $\ba$}
 \nt{$\chi$, $\chi'$, $\inu{\chi}$, $\bar\chi$; $\mathrm{e}_{\sF}$, $\bar{\mathrm{e}}$}{multiplicative characters, the inverse on integral units, the primitive character of the residue ring; an additive character and its reduction}
 \nt{$\chi_{\fc}$, $\chi^{(e)}_{\fc}$, $\chi^{\circ}$}{the local character of a split tame character in rank $0$, in rank $e$, and in rank $|\bn|$ (proof of Proposition~\ref{p:lift})}
@@ -1874,7 +1875,7 @@ auxPair} the auxiliary pair.
 \nt{$f$}{in this note also a datum (not the number $f(D)$ of infinite places, Convention~0.3)}
 \nt{$\theta$, $\thI{\sW}{\sV}{\omega}{\omega'}{f}$}{the theta functional; the theta integral over $[\U(\sV)]$}
 \nt{$\thL{\sW}{\sV}{\fc}{\fv}{\dL}$, $\thetaSmall{\sW}{\sV}{\fc}{\fv}{\dS}$}{the theta integrals on the large and on the small side}
-\nt{$\thetaOnRealData{\sW_1}{\sV}{\omega}{\omega'}{F}{\sx}{\mathsf{p}}$}{the theta functional on real data (Definition~\ref{d:threal})}
+\nt{$\thetaOnRealData{\sW_1}{\sV}{\omega}{\omega'}{F}{\sx}{\mathfrak{G}}$}{the theta functional on real data (Definition~\ref{d:threal})}
 \nt{$\LP{\fc}{e}$, $\Pi(\Sigma,\omega,e)$; $e$, $e_0$}{products of partial Hecke $L$-values; a natural number or an integer}
 \nt{$\fS$, $\fS_1$; $\cf{\fS}{T}{f}$; $T$, $T'$, $Y$}{splittings; the centre coefficient; matrix indices ($T'=\mathbf{j} T$ in the proof of Theorem~2), an adelic matrix}
 \nt{$\operatorname{rad}_{\fS}(\mathsf{c},\mathsf{w})$, $\operatorname{lev}_{\fS}(\sq,\sg)$; $\mathrm{sl}_{\fS}(\sx;\fv)$; $\operatorname{vac}_{\fS}(\sV)$}{the radical and Levi elements of the parabolic subgroup of a splitting; the real slice; the vacuum factor of the mixed model}

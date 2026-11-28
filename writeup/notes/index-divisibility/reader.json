@@ -5,18 +5,9 @@
  "unit": "149",
  "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
  "pdf": "index-divisibility.pdf",
- "pdf_sha256": "054373dbf012639276f9a1aefcc1bc2c44d77115aaa0f1b4324a7816525f2f92",
- "pages": 12,
+ "pdf_sha256": "171abd5ce383f36d141adf913ba83d1fedd15a2c6811101e177c964ca5e716b0",
+ "pages": 13,
  "items": [
-  {
-   "item": "d:index",
-   "title": "Definition 2.1",
-   "page": 2,
-   "dest": "theorem.2.1",
-   "declarations": [
-    "IndexDvd"
-   ]
-  },
   {
    "item": "t:1",
    "title": "Theorem 1",
@@ -48,6 +39,15 @@
    ]
   },
   {
+   "item": "d:index",
+   "title": "Definition 2.1",
+   "page": 3,
+   "dest": "theorem.2.1",
+   "declarations": [
+    "IndexDvd"
+   ]
+  },
+  {
    "item": "d:type",
    "title": "Definition 2.2",
    "page": 3,
@@ -59,7 +59,7 @@
   {
    "item": "i:1",
    "title": "Input 1",
-   "page": 4,
+   "page": 5,
    "dest": "section*.4",
    "declarations": [
     "shortbasis"
@@ -68,7 +68,7 @@
   {
    "item": "i:2",
    "title": "Input 2",
-   "page": 4,
+   "page": 5,
    "dest": "section*.5",
    "declarations": [
     "ratnear"
@@ -77,7 +77,7 @@
   {
    "item": "i:3",
    "title": "Input 3",
-   "page": 4,
+   "page": 5,
    "dest": "section*.6",
    "declarations": [
     "enc"
@@ -86,20 +86,11 @@
   {
    "item": "i:4",
    "title": "Input 4",
-   "page": 4,
+   "page": 5,
    "dest": "section*.7",
    "declarations": [
     "hermite",
     "valtop"
-   ]
-  },
-  {
-   "item": "l:comap",
-   "title": "Lemma 4.2",
-   "page": 7,
-   "dest": "theorem.4.2",
-   "declarations": [
-    "comap"
    ]
   },
   {
@@ -112,30 +103,12 @@
    ]
   },
   {
-   "item": "l:map",
-   "title": "Lemma 4.4",
-   "page": 7,
-   "dest": "theorem.4.4",
+   "item": "l:comap",
+   "title": "Lemma 4.2",
+   "page": 8,
+   "dest": "theorem.4.2",
    "declarations": [
-    "map"
-   ]
-  },
-  {
-   "item": "l:sup",
-   "title": "Lemma 4.5",
-   "page": 7,
-   "dest": "theorem.4.5",
-   "declarations": [
-    "sup"
-   ]
-  },
-  {
-   "item": "l:trans",
-   "title": "Lemma 4.3",
-   "page": 7,
-   "dest": "theorem.4.3",
-   "declarations": [
-    "trans"
+    "comap"
    ]
   },
   {
@@ -148,9 +121,36 @@
    ]
   },
   {
+   "item": "l:map",
+   "title": "Lemma 4.4",
+   "page": 8,
+   "dest": "theorem.4.4",
+   "declarations": [
+    "map"
+   ]
+  },
+  {
+   "item": "l:sup",
+   "title": "Lemma 4.5",
+   "page": 8,
+   "dest": "theorem.4.5",
+   "declarations": [
+    "sup"
+   ]
+  },
+  {
+   "item": "l:trans",
+   "title": "Lemma 4.3",
+   "page": 8,
+   "dest": "theorem.4.3",
+   "declarations": [
+    "trans"
+   ]
+  },
+  {
    "item": "p:prod",
    "title": "Proposition 4.7",
-   "page": 8,
+   "page": 9,
    "dest": "theorem.4.7",
    "declarations": [
     "prod"
@@ -229,7 +229,7 @@
    "in_unit": true,
    "item": "d:index",
    "where": "Definition 2.1",
-   "page": 2
+   "page": 3
   },
   {
    "key": "comap",
@@ -244,7 +244,7 @@
    "in_unit": true,
    "item": "l:comap",
    "where": "Lemma 4.2",
-   "page": 7
+   "page": 8
   },
   {
    "key": "ofle",
@@ -274,7 +274,7 @@
    "in_unit": true,
    "item": "l:trans",
    "where": "Lemma 4.3",
-   "page": 7
+   "page": 8
   },
   {
    "key": "map",
@@ -289,7 +289,7 @@
    "in_unit": true,
    "item": "l:map",
    "where": "Lemma 4.4",
-   "page": 7
+   "page": 8
   },
   {
    "key": "sup",
@@ -304,7 +304,7 @@
    "in_unit": true,
    "item": "l:sup",
    "where": "Lemma 4.5",
-   "page": 7
+   "page": 8
   },
   {
    "key": "comp",
@@ -349,7 +349,7 @@
    "in_unit": true,
    "item": "p:prod",
    "where": "Proposition 4.7",
-   "page": 8
+   "page": 9
   },
   {
    "key": "ofdetdvd",
@@ -439,7 +439,7 @@
    "in_unit": false,
    "item": "i:1",
    "where": "Input 1",
-   "page": 4
+   "page": 5
   },
   {
    "key": "ratnear",
@@ -454,7 +454,7 @@
    "in_unit": false,
    "item": "i:2",
    "where": "Input 2",
-   "page": 4
+   "page": 5
   },
   {
    "key": "enc",
@@ -469,7 +469,7 @@
    "in_unit": false,
    "item": "i:3",
    "where": "Input 3",
-   "page": 4
+   "page": 5
   },
   {
    "key": "hermite",
@@ -484,7 +484,7 @@
    "in_unit": false,
    "item": "i:4",
    "where": "Input 4",
-   "page": 4
+   "page": 5
   },
   {
    "key": "valtop",
@@ -499,7 +499,7 @@
    "in_unit": false,
    "item": "i:4",
    "where": "Input 4",
-   "page": 4
+   "page": 5
   }
  ]
 }

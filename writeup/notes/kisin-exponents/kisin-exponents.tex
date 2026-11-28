@@ -286,9 +286,9 @@ Definition~\ref{d:exp}, the cost \m{\cost{\nu}{n}} is Definition~\ref{d:cost}.
 
 \statement{arith}{\phantomsection\label{t:A}\textbf{Theorem A} (the depth step).\enspace
 \emph{In Setting~\ref{set:rings}, let \m{\nu\ge0} be an integer and let~$n$ be an integer with \m{n\ne0}. Then
-there are \m{g\in\Gamma'}, a unit~$w$ of~$\Ainf$ and elements \m{y,\mathsf{X}\in\Ainf} such that
+there are \m{g\in\Gamma'}, a unit~$w$ of~$\Ainf$ and elements \m{y,\mathsf{I}\in\Ainf} such that
 \[\begin{gathered}g\cdot\cE_\nu=w\,\cE_\nu,\qquad \cE_\nu\mid g\cdot s-s\ \text{ in $\Ainf$ for every }s\in\fS,\\
-\cE_\nu\mid y\,\mathsf{X}-p^{\cost{\nu}{n}},\qquad z\tau\cdot \mathsf{X}=w^{n}-1 .\end{gathered}\]}}
+\cE_\nu\mid y\,\mathsf{I}-p^{\cost{\nu}{n}},\qquad z\tau\cdot \mathsf{I}=w^{n}-1 .\end{gathered}\]}}
 \leanline{\lean{existsdepthstep}}
 
 \statement{arith}{\phantomsection\label{t:B}\textbf{Theorem B} (standard exponents are Frobenius pullbacks).\enspace
@@ -379,8 +379,8 @@ $(a,g)\cdot \mathsf{c}=\varphi^{a}(j_\Gamma(g)\mathsf{c})$; write $\varphi$ for 
 \emph{The chart.} A \kw{chart} consists of an integer \m{h\ge1}, the ring \m{\WW=W(\mathbb{F}_{p^h})} of Witt
 vectors of the field $\mathbb{F}_{p^h}=\{\mathsf{c}\in\mathfrak{o}_C^\flat: \mathsf{c}^{p^h}=\mathsf{c}\}$, a homomorphism of
 $\WW$-algebras \m{\WW[[X]]\to\Ainf} that sends~$X$ to a Teichmüller lift~$z$ which is not a unit, a natural
-number~$e_{\fc}$ and a unit~$\mathsf{A}$ of \m{\WW[[X]]} such that the image~$\cE$ of
-\m{X^{e_{\fc}}\mathsf{A}+p} is~$\xi$ times a unit of~$\Ainf$. Its ring~$\fS$ is the image of \m{\WW[[X]]}; it
+number~$e_{\fc}$ and a unit~$\mathsf{V}$ of \m{\WW[[X]]} such that the image~$\cE$ of
+\m{X^{e_{\fc}}\mathsf{V}+p} is~$\xi$ times a unit of~$\Ainf$. Its ring~$\fS$ is the image of \m{\WW[[X]]}; it
 contains $z$ and~$\cE$, is stable under~$\varphi$, and $\cE_\nu=\varphi^{\nu}(\cE)\in\fS$ for \m{\nu\ge0}. The
 integer $h$ is the \kw{residue degree}, $e_{\fc}$ the \kw{index}, and
 \[\fd=0\ \text{ if }e_{\fc}=1,\qquad \fd=v_p(e_{\fc})+1\ \text{ otherwise}.\]
@@ -635,17 +635,17 @@ Throughout this section the setting is Setting~\ref{set:rings}. By Input~\ref{i:
 \m{\gamma\cE-\cE=(w_0-1)\cE}; as $\cE\ne0$ and $\Ainf$ is a domain, \m{z\tau\mid w_0-1}. For every integer
 \m{n\ne0}, \m{w_0-1} divides \m{w_0^{n}-1} (for \m{n<0} write \m{w_0^{n}-1=-w_0^{n}(w_0^{-n}-1)}). Since
 \m{z\tau\mid\varphi^\nu(z\tau)} (Input~\ref{i:div}), \m{z\tau} divides
-\m{\varphi^\nu(w_0^{n}-1)=w^{n}-1}, where \m{w=\varphi^\nu(w_0)}. Let \m{g=\gamma} and let~$\mathsf{X}$ be the
-quotient, so that \m{z\tau \mathsf{X}=w^{n}-1}. Then $g\cE_\nu=\varphi^\nu(\gamma\cE)=w\cE_\nu$, because the actions
+\m{\varphi^\nu(w_0^{n}-1)=w^{n}-1}, where \m{w=\varphi^\nu(w_0)}. Let \m{g=\gamma} and let~$\mathsf{I}$ be the
+quotient, so that \m{z\tau \mathsf{I}=w^{n}-1}. Then $g\cE_\nu=\varphi^\nu(\gamma\cE)=w\cE_\nu$, because the actions
 of~$\varphi$ and of~$\GQp$ commute. Next $\theta_\nu([\varepsilon]^{p^\nu}-1)=\theta([\varepsilon]-1)=0$, so
 $\cE_\nu$ divides $\gamma z-z=([\varepsilon]^{p^\nu}-1)z$, and therefore \m{\gamma s-s} for every
 \m{s\in\fS}, by Input~\ref{i:gal} ($\gamma$ fixes~$\WW$).
 
-\emph{Reduction.} It remains to find~$y$ with $\cE_\nu\mid y\mathsf{X}-p^{\cost{\nu}{n}}$. It suffices that
-\m{\theta_\nu(\mathsf{X})} divides \m{p^{\cost{\nu}{n}}} in~$\mathfrak{o}_C$: then, $\theta$ being surjective, there is
-$y_0$ with $\theta(y_0)\theta_\nu(\mathsf{X})=p^{\cost{\nu}{n}}$, and \m{y=\varphi^\nu(y_0)} has
-$\theta_\nu(y\mathsf{X}-p^{\cost{\nu}{n}})=0$. Now \m{\theta_\nu(z\tau)\ne0} (Input~\ref{i:div}) and
-$\theta_\nu(z\tau)\,\theta_\nu(\mathsf{X})=\theta_\nu(w^{n}-1)=\theta(w_0^{n}-1)$. So it suffices to prove
+\emph{Reduction.} It remains to find~$y$ with $\cE_\nu\mid y\mathsf{I}-p^{\cost{\nu}{n}}$. It suffices that
+\m{\theta_\nu(\mathsf{I})} divides \m{p^{\cost{\nu}{n}}} in~$\mathfrak{o}_C$: then, $\theta$ being surjective, there is
+$y_0$ with $\theta(y_0)\theta_\nu(\mathsf{I})=p^{\cost{\nu}{n}}$, and \m{y=\varphi^\nu(y_0)} has
+$\theta_\nu(y\mathsf{I}-p^{\cost{\nu}{n}})=0$. Now \m{\theta_\nu(z\tau)\ne0} (Input~\ref{i:div}) and
+$\theta_\nu(z\tau)\,\theta_\nu(\mathsf{I})=\theta_\nu(w^{n}-1)=\theta(w_0^{n}-1)$. So it suffices to prove
 \begin{equation}\label{e:goal}
 \theta(w_0^{n}-1)\ \mid\ p^{\,v_p(n)+\fd+3\nu}\cdot\theta_\nu(z\tau)\qquad\text{in }\mathfrak{o}_C .
 \end{equation}
@@ -936,7 +936,7 @@ $\mu(\varphi^{-\nu}x)-\mathsf{c}\in\Fil^{n}\BdR$, then there is \m{c'\in F} with
 \end{proposition}
 \leanline{\lean{existsreachesdepthsucc}}
 \begin{proof}
-\emph{The case \m{n\ne0}.} Take \m{g,w,y_0,\mathsf{X}} from Theorem~A for \m{(\nu,n)}, and \m{m=1}, \m{t_1=g},
+\emph{The case \m{n\ne0}.} Take \m{g,w,y_0,\mathsf{I}} from Theorem~A for \m{(\nu,n)}, and \m{m=1}, \m{t_1=g},
 \m{y=-y_0}. Let \m{V=\mu(\varphi^{-\nu}x)} and \m{V-\mathsf{c}\in\Fil^{n}\BdR}. Put
 $\pi_\nu=\varphi^{-\nu}(\cE_\nu)$, a uniformizer of~$B^{+}_{\mathrm{dR}}$ in~$F_\nu$, and
 \m{V-\mathsf{c}=\pi_\nu^{\,n}V_0}; then \m{V_0\in F_\nu\cap\Fil^{0}\BdR}, by Lemma~\ref{l:loc}(i). With
@@ -944,12 +944,12 @@ $\pi_\nu=\varphi^{-\nu}(\cE_\nu)$, a uniformizer of~$B^{+}_{\mathrm{dR}}$ in~$F_
 \[gV-V=\pi_\nu^{\,n}\bigl(\hat w^{n}\,gV_0-V_0\bigr)
 =\pi_\nu^{\,n}\bigl((\hat w^{n}-1)V_0+\hat w^{n}(gV_0-V_0)\bigr).\]
 Here \m{gV_0-V_0\in\Fil^{1}\BdR} by Input~\ref{i:val}(b), applied to the single element~$1$ and to the
-divisibility \m{\cE_\nu\mid gs-s} of Theorem~A; and $\hat w^{n}-1=\varphi^{-\nu}(z\tau)\,\varphi^{-\nu}(\mathsf{X})$.
+divisibility \m{\cE_\nu\mid gs-s} of Theorem~A; and $\hat w^{n}-1=\varphi^{-\nu}(z\tau)\,\varphi^{-\nu}(\mathsf{I})$.
 As \m{\varphi^{-\nu}(z\tau)} is a unit of~$B^{+}_{\mathrm{dR}}$, Lemma~\ref{l:loc}(f) gives
-\[\mu\bigl(\varphi^{-\nu}((z\tau)^{-1}(gx-x))\bigr)\ \equiv\ \pi_\nu^{\,n}\varphi^{-\nu}(\mathsf{X})V_0
+\[\mu\bigl(\varphi^{-\nu}((z\tau)^{-1}(gx-x))\bigr)\ \equiv\ \pi_\nu^{\,n}\varphi^{-\nu}(\mathsf{I})V_0
 \pmod{\Fil^{n+1}\BdR}.\]
 Multiply by \m{\varphi^{-\nu}(y_0)} and use
-$\varphi^{-\nu}(y_0\mathsf{X})\equiv p^{\cost{\nu}{n}}$ modulo \m{\Fil^{1}\BdR}: the value of~$\mu$ at
+$\varphi^{-\nu}(y_0\mathsf{I})\equiv p^{\cost{\nu}{n}}$ modulo \m{\Fil^{1}\BdR}: the value of~$\mu$ at
 $\varphi^{-\nu}(y_0(z\tau)^{-1}(gx-x))$ is congruent to \m{p^{\cost{\nu}{n}}(V-\mathsf{c})}. So the element of the
 statement has value congruent to $p^{\cost{\nu}{n}}V-p^{\cost{\nu}{n}}(V-\mathsf{c})=p^{\cost{\nu}{n}}\mathsf{c}$, and
 \m{c'=p^{\cost{\nu}{n}}\mathsf{c}} serves.
@@ -1245,11 +1245,11 @@ By Lemma~\ref{l:der}, $p^{c+v_p(n+1)}z^{n}\in\liftId{S}{r}{1}{i^{p}}$, and the i
 to it, because $c+v_p(n+1)+v_p(n!)=c+v_p((n+1)!)$.
 
 (b) By induction on~$n$; for \m{n=0} the element \m{p^{b}z^{\mathsf{k}}} is a multiple of \m{p^{c}z^{a}}. For the
-step, let $f=p^{c}z^{a}\cE^{n+1}\in\liftId{S}{r}{1}{i}$. Take \m{g,w,y,\mathsf{X}} from Theorem~A for
-\m{(0,n+1)}, and write \m{y\mathsf{X}-p^{\cost{0}{n+1}}=\cE b_0}, \m{gz=z(1+\tau\cE \mathsf{v})} (Input~\ref{i:gal}) and
+step, let $f=p^{c}z^{a}\cE^{n+1}\in\liftId{S}{r}{1}{i}$. Take \m{g,w,y,\mathsf{I}} from Theorem~A for
+\m{(0,n+1)}, and write \m{y\mathsf{I}-p^{\cost{0}{n+1}}=\cE b_0}, \m{gz=z(1+\tau\cE \mathsf{v})} (Input~\ref{i:gal}) and
 $(1+\tau\cE \mathsf{v})^{a}=1+\tau\cE vt'$. Then
 \[gf-f=p^{c}z^{a}\cE^{n+1}\bigl((1+\tau\cE vt')w^{n+1}-1\bigr)
-=p^{c}z^{a}\cE^{n+1}\,\tau\,\bigl(z\mathsf{X}+\cE vt'w^{n+1}\bigr),\]
+=p^{c}z^{a}\cE^{n+1}\,\tau\,\bigl(z\mathsf{I}+\cE vt'w^{n+1}\bigr),\]
 and a direct computation gives
 \[\begin{gathered}zy\cdot(gf-f)=z\tau\,\cE\,\bigl(s_1+\mathfrak{b}_1f\bigr),\\
 s_1=p^{c+\cost{0}{n+1}}z^{a+1}\cE^{n},\qquad \mathfrak{b}_1=zb_0+yvt'w^{n+1}.\end{gathered}\]
@@ -1389,10 +1389,10 @@ is~$F_\nu$ and \texttt{localFieldOf} is~$F$; \texttt{coord₀} is \m{\operatorna
 \nt{$A_{\max}$, $B^{+}$, $B_{\max}$}{Colmez's period rings (Setting~\ref{set:rings}): the $p$-adic completion of \m{\Ainf[X]/(pX-\xi)}, \m{A_{\max}[1/p]}, \m{B^{+}[1/([\varepsilon]-1)]}}
 \nt{$\Gamma$, $j_\Gamma$, $\mathrm{cyc}$}{a group over~$\GQp$, its map, the cyclotomic character}
 \nt{$\fc$, $\Gamma'$}{the Kummer chart and its subgroup}
-\nt{$h$, $\WW$, $\mathbb{F}_{p^h}$, $X$, $\mathsf{A}$}{the residue degree, \m{W(\mathbb{F}_{p^h})}, the field, the variable and the unit series of the chart}
+\nt{$h$, $\WW$, $\mathbb{F}_{p^h}$, $X$, $\mathsf{V}$}{the residue degree, \m{W(\mathbb{F}_{p^h})}, the field, the variable and the unit series of the chart}
 \nt{$\cE$}{in Setting~\ref{set:rings} and below also the Eisenstein element of the chart (not the polar functions, Convention~0.8)}
 \nt{$\fS$, $z$, $\cE_\nu$}{the ring of the chart, its coordinate, \m{\varphi^\nu(\cE)}}
-\nt{$e_{\fc}$, $\fd$}{the index of the chart; $0$ or \m{v_p(e_{\fc})+1}}
+\nt{$e_{\fc}$, $\fd$}{the index of the chart; the different exponent, $0$ or \m{v_p(e_{\fc})+1}}
 \nt{$F$, $F_\nu$, $\fS_B$}{the field fixed by~$\Gamma'$, the value fields, the ring of Setting~\ref{set:rings}}
 \nt{$\operatorname{co}_0$, $\operatorname{co}_a$}{coordinates \m{\Ainf\to\fS}}
 \nt{$\fo$, $\omega$}{the coefficient ring and its root of unity}
@@ -1432,7 +1432,7 @@ is~$F_\nu$ and \texttt{localFieldOf} is~$F$; \texttt{coord₀} is \m{\operatorna
 \nt{$x$}{in Section~\ref{s:setting} and below also an element of a ring or module (not the scale of the data, Convention~0.3)}
 \nt{$s$}{in Section~\ref{s:setting} and below also an element of a ring or module (not the complex variable of \m{\zeta(s)}, Convention~0.2)}
 \nt{$f$}{in the proof of Lemma~\ref{l:down} also an element of~$\Ainf$ (not the number of infinite places, Convention~0.3)}
-\nt{$x'$, $x_0$, $x_1$, $y$, $y'$, $y_0$, $\mathsf{X}$, $s'$, $t$, $t_0$, $t'$, $G$, $P_0$, $\alpha$, $\mathfrak{b}$, $s_1$, $\mathfrak{b}_1$, $a_k$, $b_k$, $b_0$, $c_k$, $v_k$, $w_a$, $e_k$}{elements of rings and modules; $\mathsf{f}$ is a map, $\mathsf{t}$ an element of a lattice}
+\nt{$x'$, $x_0$, $x_1$, $y$, $y'$, $y_0$, $\mathsf{I}$, $s'$, $t$, $t_0$, $t'$, $G$, $P_0$, $\alpha$, $\mathfrak{b}$, $s_1$, $\mathfrak{b}_1$, $a_k$, $b_k$, $b_0$, $c_k$, $v_k$, $w_a$, $e_k$}{elements of rings and modules; $\mathsf{f}$ is a map, $\mathsf{t}$ an element of a lattice}
 \nt{$V$, $V_0$, $\pi_\nu$, $\varrho$, $\sigma_\nu$}{elements of~$\BdR$, a uniformizer, a root of unity, a sum}
 \nt{$\mathsf{D}$, $\mathsf{D}_k$, $\mathsf{H}$, $\mathsf{R}(g)$}{coordinates in a Hodge basis, the Hodge matrix, the matrix of~$g$}
 \nt{$M$, $M_1$, $M_2$, $Q$, $N_A$, $N_L$, $N_{L''}$, $I$, $J$}{submodules and ideals}

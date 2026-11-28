@@ -309,11 +309,11 @@ be bijections with \m{s=\blockSigns{j}{\cdot}}, let \m{d\ge0} be an integer with
 \m{2|\ix l|+2\le|\ix n|}, and let \m{\iota=(\iota_\tau)} be a family of finite sets indexed by the infinite places
 of~$E$. Then there is a real number~$C$ such that for every modulus~$\mathfrak{m}$, every character~$\alpha$, weight~$\gamma$
 and character~$\chi$ of \m{\OEr/\mathfrak{m}} for which $\alpha$ is tame for \m{(\mathfrak{m},\gamma,\chi)} and
-\m{\gamma_\tau=|\ix l|-|\iota_\tau|} for all~$\tau$, there is \m{\mathbf{c}\in\CC} with
-\[|\mathbf{c}|^2=\frac{C}{\LP{\mathfrak{m}}{\alpha^{-1}\upsilon^{|\ix b|+d}}{d}}\]
+\m{\gamma_\tau=|\ix l|-|\iota_\tau|} for all~$\tau$, there is \m{\mathbf{B}\in\CC} with
+\[|\mathbf{B}|^2=\frac{C}{\LP{\mathfrak{m}}{\alpha^{-1}\upsilon^{|\ix b|+d}}{d}}\]
 such that for every family \m{\eta=(\eta_{\tau k})} of complex \m{\ix p\times\ix m} matrices, \m{k\in\iota_\tau}, for all
 partners $\dL$, $\Psi$ for \m{(\sigma,\chi^{-1})}, every character~$\beta$ and every \m{g\in\UU(W)(\AAA)}:
-\[\mathbf{c}\cdot\clsum{h}{\KK{\ix a}}\tk{W}{I_{\ix a}}{\alpha}{\beta}{\mathfrak{m}}{\dL}{\sdp{\mathbf{e}}{\eta}^{j}}(g,h)
+\[\mathbf{B}\cdot\clsum{h}{\KK{\ix a}}\tk{W}{I_{\ix a}}{\alpha}{\beta}{\mathfrak{m}}{\dL}{\sdp{\mathbf{e}}{\eta}^{j}}(g,h)
 =\int_{[\UU(V')]}\tk{V'}{W}{\alpha/\beta}{\alpha}{\mathfrak{m}}{\Psi}{\mpoly{\mathbf{f}}{j}{\eta}}(x,g)\,dx .\]
 Here \m{\sdp{\mathbf{e}}{\eta}^{j}} is the polynomial \m{\sdp{\mathbf{e}}{\eta}} with the column index \m{c\in\ix m} of its variables
 replaced by \m{j(c)\in\ix n}.}}
@@ -580,8 +580,8 @@ place~$w$ as above $y$ is an eigenvector of all \m{H_{O,w}(X)}, with eigenvalue
 \lean{conjKernel}\sep \lean{descent}\sep \lean{heckePolyOnForms}\sep \lean{testValue}\sep \lean{Lifts}}
 
 \begin{remark}[two small facts]\label{r:auxfacts}
-(i) For coordinate vectors $\mathfrak{a}$ and~$b$ of weights $\kappa^{+}_O$ and~$\kappa^{-}_O$, the map \m{\tensorPoly{O}} sends the
-function \m{(l,l')\mapsto \mathfrak{a}_l\,b_{l'}} to the product of the polynomial of~$\mathfrak{a}$ in the positive letters and the
+(i) For coordinate vectors $\mathbf{Y}$ and~$b$ of weights $\kappa^{+}_O$ and~$\kappa^{-}_O$, the map \m{\tensorPoly{O}} sends the
+function \m{(l,l')\mapsto \mathbf{Y}_l\,b_{l'}} to the product of the polynomial of~$\mathbf{Y}$ in the positive letters and the
 polynomial of~$b$ in the negative letters; this is the definition, extended bilinearly. (ii) If a form~$y$ in
 \m{\FormV{O}} is, at a place~$w$ as in Definition~\ref{d:auxobj}\,(8), an eigenvector of the Hecke polynomial of the
 right regular representation with eigenvalue \m{p(X)}, then \m{H_{O,w}(X)y=p(X)y}: the operator on the forms is the
@@ -680,8 +680,8 @@ matrices, \m{k\in\iota_\tau}. The \kw{product of stacked determinants} is
 a polynomial in the variables \m{x_{\tau,i,c}}, \m{i\in\ix N}, \m{c\in\ix L}.
 \item For families \m{c=(c_\tau)} of complex \m{\ix N\times\ix N} matrices and \m{g=(g_\tau)} of complex
 \m{\ix L\times\ix L} matrices, \m{\sub{c}{g}} is the substitution \m{x_\tau\mapsto c_\tau\transp x_\tau g_\tau\transp} on
-the polynomials in these variables: \m{x_{\tau,\mathfrak{a},b}\mapsto\sum_{i,j}c_\tau(i,\mathfrak{a})\,g_\tau(b,j)\,x_{\tau,i,j}}.
-\item Let \m{p\ge0} be an integer. For a polynomial~$F$ in the variables \m{x_{\tau,\mathfrak{a},b}}, with \m{\mathfrak{a}\in\ix N} and $b$
+the polynomials in these variables: \m{x_{\tau,\mathbf{Y},b}\mapsto\sum_{i,j}c_\tau(i,\mathbf{Y})\,g_\tau(b,j)\,x_{\tau,i,j}}.
+\item Let \m{p\ge0} be an integer. For a polynomial~$F$ in the variables \m{x_{\tau,\mathbf{Y},b}}, with \m{\mathbf{Y}\in\ix N} and $b$
 in the disjoint union of \m{\{0,\dots,p-1\}} and~$\ix L$, \m{\infc(F)} is $F$ regarded as a polynomial in the
 variables of the first $p$ columns, with coefficients in the polynomials in the variables of the columns~$\ix L$.
 \item For a weight~$\kappa$, such a polynomial~$F$ and a standard filling~$l$ of weight~$\kappa$ with
@@ -878,11 +878,11 @@ sum of those of $V$ and~$V'$, that \m{|\ix a|=|\ix b|+2d}, that \m{2q_W+2\le|\ix
 \m{|\ix n|\le2\kappa_\tau+2q_W} for all~$\tau$ and $v$ a vector of the Fock space of \m{(V',W)} with finite moments.
 Then there are a real number~$C_0$ and a vector~$x_0$ of the Fock space of \m{(W,V)} with finite moments such that
 for every modulus~$\mathfrak{m}$, character~$\nu$ and character~$\chi$ of \m{\OEr/\mathfrak{m}} with $\nu$ tame for
-\m{(\mathfrak{m},\kappa,\chi)} there is \m{\mathbf{c}_0\ne0} with \m{|\mathbf{c}_0|^2=C_0\cdot\LP{\mathfrak{m}}{\nu}{d}} and, for all partners
+\m{(\mathfrak{m},\kappa,\chi)} there is \m{\mathbf{B}_0\ne0} with \m{|\mathbf{B}_0|^2=C_0\cdot\LP{\mathfrak{m}}{\nu}{d}} and, for all partners
 $\dL$, $\Psi$ for \m{(\sigma,\chi)} and all \m{g\in\UU(W)(\AAA)}, with
 \m{\alpha_0=\nu^{-1}\upsilon^{\lfloor|\ix n|/2\rfloor}},
 \[\int_{[\UU(V)]}\theta\bigl(\omega_{\alpha_0,1}(g,h)(x_0\otimes\dL)\bigr)\,dh
-=\mathbf{c}_0\cdot\int_{[\UU(V')]}\theta\bigl(\omega_{\alpha_0,\alpha_0}(h,g)(v\otimes\Psi)\bigr)\,dh .\]
+=\mathbf{B}_0\cdot\int_{[\UU(V')]}\theta\bigl(\omega_{\alpha_0,\alpha_0}(h,g)(v\otimes\Psi)\bigr)\,dh .\]
 (b) For a multiplicative character~$\chi$ of a commutative ring and any function~$f$, the functions
 \m{\dL(x_1\mid x_2)=\chi^{-1}(\det x_2)\,f(x_2^{-1}x_1)} and
 \m{\Psi\bigl(\begin{smallmatrix}y_1\\y_2\end{smallmatrix}\bigr)=\chi^{-1}(\det y_1)\,f(-y_2y_1^{-1})}, with $x_2$ and~$y_1$
@@ -995,8 +995,8 @@ Together: the identity of the proposition holds for \m{\eta=\eta^0k\transp}, for
 For the right side this is the definition of the matched polynomial, with \m{Y_\tau=y^{++}_\tau} and the fixed
 factor \m{\prod_\tau\det(y^{--}_\tau)^{d_\tau+|\ix n|-2|\ix l|}}. For the left side, a polynomial is determined by its
 values, and at every point~$\zeta$ of the space of variables Lemma~\ref{l:detcols} gives matrices
-\m{Z_\tau(\zeta)} and numbers \m{\mathbf{c}_\tau(\zeta)} with
-\m{\stackedDet{\tau}{\eta_{\tau k}}{\mathbf{e}}(\zeta)=\mathbf{c}_\tau(\zeta)\det(\eta_{\tau k}Z_\tau(\zeta)\transp)} for all~$\eta$. So the
+\m{Z_\tau(\zeta)} and numbers \m{\mathbf{B}_\tau(\zeta)} with
+\m{\stackedDet{\tau}{\eta_{\tau k}}{\mathbf{e}}(\zeta)=\mathbf{B}_\tau(\zeta)\det(\eta_{\tau k}Z_\tau(\zeta)\transp)} for all~$\eta$. So the
 difference of the two sides is \m{\mathbf{M}\bigl(\prod_{\tau,k}\det(\eta_{\tau k}Y_\tau)\bigr)} for one linear form~$\mathbf{M}$ on the
 algebra of pairs of a function of~$\zeta$ and a polynomial, with \m{Y_\tau} the pair \m{(Z_\tau\transp,y^{++}_\tau)}. By
 Step~2, $\mathbf{M}$ vanishes on these products for the families \m{\eta^0\mathbf{u}\transp}, $\mathbf{u}$ unitary, which are the values
@@ -1105,12 +1105,12 @@ character below. It gives $C_0$ and~$x_0$. Put \m{C=|\varkappa(x_0)|^2/C_0}.
 Let $\mathfrak{m}$, $\alpha$, $\gamma$, $\chi$ be as in the statement. The character
 \m{\nu=\alpha^{-1}\upsilon^{|\ix b|+d}} is tame for $\mathfrak{m}$ and~$\chi^{-1}$, and
 \m{\nu^{-1}\upsilon^{\lfloor|\ix n|/2\rfloor}=\alpha}, because \m{|\ix n|=|\ix a|+|\ix b|=2(|\ix b|+d)}. Input~9\,(a)
-gives \m{\mathbf{c}_0\ne0} with \m{|\mathbf{c}_0|^2=C_0\,\LP{\mathfrak{m}}{\nu}{d}}; put \m{\mathbf{c}=\varkappa(x_0)/\mathbf{c}_0}, so that $|\mathbf{c}|^2$ is as
+gives \m{\mathbf{B}_0\ne0} with \m{|\mathbf{B}_0|^2=C_0\,\LP{\mathfrak{m}}{\nu}{d}}; put \m{\mathbf{B}=\varkappa(x_0)/\mathbf{B}_0}, so that $|\mathbf{B}|^2$ is as
 stated. Fix~$\eta$, partners $\dL$, $\Psi$ for \m{(\sigma,\chi^{-1})}, $\beta$ and~$g$. For \m{g'\in G_\infty(\blockSigns{j}{\cdot})},
 regarded as an adelic point with trivial finite part, and a vector~$w$ of the Fock space, let
 \begin{align*}
 \lambda_{g'}(w)&=\int_{[\UU(I_{\ix a})]}\theta\bigl(\omega_{\alpha,1}(gg',h)(w\otimes\dL)\bigr)\,dh,\\
-\lambda'(Q)&=\mathbf{c}_0\int_{[\UU(V')]}\tk{V'}{W}{\alpha}{\alpha}{\mathfrak{m}}{\Psi}{Q}(x,g)\,dx .
+\lambda'(Q)&=\mathbf{B}_0\int_{[\UU(V')]}\tk{V'}{W}{\alpha}{\alpha}{\mathfrak{m}}{\Psi}{Q}(x,g)\,dx .
 \end{align*}
 The forms~$\lambda_{g'}$ are continuous, and \m{\lambda'} is defined because the kernels are rapidly decreasing
 (Lemma~\ref{l:rapid}; a matrix in the support of~$\Psi$ consists of columns of an invertible matrix). Hypothesis
@@ -1118,16 +1118,16 @@ The forms~$\lambda_{g'}$ are continuous, and \m{\lambda'} is defined because the
 translation. Hypothesis (H2), for \m{v=x_0}: if \m{\omega^{\infty}_{\gamma,0}(1,g')v_{Q_0}=v_Q}, then by the exchange
 identity at the point~$gg'$
 \begin{align*}
-\lambda_{g'}(x_0)&=\mathbf{c}_0\int_{[\UU(V')]}\theta\bigl(\omega_{\alpha,\alpha}(x,gg')(v_{Q_0}\otimes\Psi)\bigr)dx\\
-&=\mathbf{c}_0\int_{[\UU(V')]}\theta\bigl(\omega_{\alpha,\alpha}(x,g)(v_{Q}\otimes\Psi)\bigr)dx=\lambda'(Q).
+\lambda_{g'}(x_0)&=\mathbf{B}_0\int_{[\UU(V')]}\theta\bigl(\omega_{\alpha,\alpha}(x,gg')(v_{Q_0}\otimes\Psi)\bigr)dx\\
+&=\mathbf{B}_0\int_{[\UU(V')]}\theta\bigl(\omega_{\alpha,\alpha}(x,g)(v_{Q}\otimes\Psi)\bigr)dx=\lambda'(Q).
 \end{align*}
 Proposition~\ref{p:real} gives
 \m{\varkappa(x_0)\,\lambda_1\bigl(\posFockVector{j}(\sdp{\mathbf{e}}{\eta})\bigr)=\lambda'\bigl(\mpoly{\mathbf{f}}{j}{\eta}\bigr)}. The vector
 \m{\posFockVector{j}(\sdp{\mathbf{e}}{\eta})} is fixed by the definite group at infinity (Lemma~\ref{l:realweil} with \m{k=1}), and
 the kernel is invariant under right translation of~$h$ by \m{\KK{\ix a}}: by Input~8\,(d) the translation acts on
 the datum through~$\chi$, and the partner~$\dL$ absorbs it (Input~9\,(b)). So by Input~8\,(h) the integral
-\m{\lambda_1} is the class sum, and after division by~$\mathbf{c}_0$
-\[\mathbf{c}\cdot\clsum{h}{\KK{\ix a}}\tk{W}{I_{\ix a}}{\alpha}{1}{\mathfrak{m}}{\dL}{\sdp{\mathbf{e}}{\eta}^{j}}(g,h)
+\m{\lambda_1} is the class sum, and after division by~$\mathbf{B}_0$
+\[\mathbf{B}\cdot\clsum{h}{\KK{\ix a}}\tk{W}{I_{\ix a}}{\alpha}{1}{\mathfrak{m}}{\dL}{\sdp{\mathbf{e}}{\eta}^{j}}(g,h)
 =\int_{[\UU(V')]}\tk{V'}{W}{\alpha}{\alpha}{\mathfrak{m}}{\Psi}{\mpoly{\mathbf{f}}{j}{\eta}}(x,g)\,dx .\]
 Twisting by~$\beta$ in the second place on the left and by~$\beta^{-1}$ in the first place on the right multiplies
 both sides by \m{\beta(\det g)^{-1}} (Input~8\,(c)), which gives the statement.
@@ -1141,7 +1141,7 @@ $m$ is even and \m{m\ge1}, and \m{\gamma_\tau=-c_\tau}. Take the family~$\eta$ i
 over~$x_\tau$ is~$x_\tau$, so \m{\sdp{\mathbf{e}}{\eta}=\prod_\tau\det(x_\tau)^{c_\tau}}, and the matched polynomial is~$1$. Take
 the partners of Input~9\,(b) for \m{f=1}: \m{\dL=\chi\circ\det} and \m{\Psi=1}. Take \m{\beta=\alpha}. The right side of
 Theorem~A is the integral of the constant~$1$ over the quotient of the trivial group, a positive number~$\varrho_0$.
-So Theorem~B holds with \m{\boldsymbol{\gamma}=\mathbf{c}/\varrho_0} and the constant \m{C/\varrho_0^2}.
+So Theorem~B holds with \m{\boldsymbol{\gamma}=\mathbf{B}/\varrho_0} and the constant \m{C/\varrho_0^2}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem C \textup{(}the characters are not recomputed\textup{)}]
@@ -1216,7 +1216,7 @@ Lean truncates at zero; under the hypotheses of the statements they are not nega
 and in the negation of the first space, and in the proof of Proposition~\ref{p:sum} the exact form of the
 translation rule, are carried out in the formal text by simplification; they are described here and were not
 recomputed. In Step~3 of the proof of Proposition~\ref{p:real} the linear form~$\mathbf{M}$ is defined in the formal text on
-pairs, after multiplication by the pair of the product of the numbers \m{\mathbf{c}_\tau(\zeta)^{d_\tau}} and of the fixed
+pairs, after multiplication by the pair of the product of the numbers \m{\mathbf{B}_\tau(\zeta)^{d_\tau}} and of the fixed
 factor of the matched polynomial; the proof above says this in words.
 \item \emph{Letters that differ from the formal text.} The partner on the large side is a capital phi in the formal
 text and~$\dL$ here, as in the notes on the unit \emph{Exchange}; the finite set of places is a capital phi there
@@ -1276,7 +1276,7 @@ the partners, {\leanfont lValueProd} the product of $L$-values, {\leanfont upsil
 \nt{$\upsilon$}{the character of the Weil data}
 \nt{$\ix r,\ix n,\ix N,\ix m,\ix a,\ix b,\ix c,\ix p,\ix l,\ix L,\ix k$, $\ix n'$}{finite index sets; \m{|\ix n|}
 the number of elements}
-\nt{$\mathfrak{m}$, $\mathfrak{n}$}{moduli}
+\nt{$\mathfrak{m}$, $\mathfrak{n}$}{a modulus, moduli}
 \nt{$\lpl$, $\mathfrak{M}_\lpl$, $\mathfrak{Q}_\lpl$}{level places; the products of the chosen and of the
 twist primes}
 \nt{$\alpha,\beta,\beta',\nu,\nu'$, $a$, $c$}{characters of the norm-one ideles}
@@ -1337,7 +1337,7 @@ renamed columns}
 \nt{$m$, $p$, $h$, $i$, $k$, $l$}{integers, indices, fillings; $h$ also a point of a group in Setting~\ref{set:bg}}
 \nt{$d$}{in this note also an integer (not the second component of $P$, Convention~0.1)}
 \nt{$x$}{in this note also a point of a group or a vector, never the scale $x(D)$ (Convention~0.3)}
-\nt{$C$, $C_0$, $C_1$, $C_2$, $\mathbf{c}$, $\mathbf{c}_0$, $\boldsymbol{\gamma}$, $\boldsymbol{\gamma}_1$, $\boldsymbol{\gamma}_2$, $\varkappa$, $\varkappa'$, $n_0$,
+\nt{$C$, $C_0$, $C_1$, $C_2$, $\mathbf{B}$, $\mathbf{B}_0$, $\boldsymbol{\gamma}$, $\boldsymbol{\gamma}_1$, $\boldsymbol{\gamma}_2$, $\varkappa$, $\varkappa'$, $n_0$,
 $\varrho_0$}{constants}
 \nt{$\mathcal{H}_1$, $\mathcal{L}$, $\lambda$, $\lambda_g$, $\lambda'$, $Q_0$, $Q$, $v$, $v^0$, $x_0$}{Fock space,
 invariant forms, linear forms, polynomials, vectors of Proposition~\ref{p:real}}
@@ -1346,7 +1346,7 @@ invariant forms, linear forms, polynomials, vectors of Proposition~\ref{p:real}}
 \nt{$r$}{in Definition~\ref{d:real} and Proposition~\ref{p:real} also a map \m{\ix a\to\ix n} (not the rank $r(D)$ of the rows, Convention~0.3)}
 \nt{$X$, $X'$, $Y$, $Z$, $U_1$, $U_2$, $A$, $B$, $K$, $F$, $F'$, $\Xi$, $\zeta$, $\epsilon$}{matrices, polynomials,
 functions, points}
-\nt{$\mathcal{S}$, $\mathbf{M}$ (linear form), $\pi$, $y$, $\mathfrak{a}$, $b$, $\mathbf{u}$, $g$, $x'$, $x''$, $y_1$, $y_2$, $\tilde k$}{an
+\nt{$\mathcal{S}$, $\mathbf{M}$ (linear form), $\pi$, $y$, $\mathbf{Y}$, $b$, $\mathbf{u}$, $g$, $x'$, $x''$, $y_1$, $y_2$, $\tilde k$}{an
 algebra; a linear form; a representation; vectors, matrices, blocks; $\mathbf{u}$ and $g$ also points of groups in Definition~\ref{d:levels}}
 \nt{$L$}{in ``$L$-function'' and ``$L$-value''}
 \end{multicols}
